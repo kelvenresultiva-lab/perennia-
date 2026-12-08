@@ -407,3 +407,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 08/12: PUBLICADO — Sobre: foto da hero mais baixa (top 70px; 40px no celular), alto fundido ao verde e ancorada no topo em telas largas (sobre-hero-ajuste.css, só na Sobre).
 - 08/12: PUBLICADO — celular: tirado o deslocamento de 40px da foto nas heros de Sobre, Serviços e Soluções (separava a foto do degradê e criava uma emenda); o degradê original volta. Desktop mantém a foto mais baixa.
 - 08/12: PUBLICADO — heros das internas no CELULAR: foto desce 52px dentro da própria caixa (background-position) e se dissolve no verde em cima e embaixo (mask), regra em cabecalho-fixo.css (?v=0812m).
+- 08/12: PUBLICADO — Perennia 360° no celular: caixa da foto mais alta (940/1400), foto menos deslocada e degradê começando mais embaixo; a sócia aparece inteira no sofá (cabecalho-fixo.css ?v=0812n).

@@ -168,3 +168,10 @@ html body .ks-nav:after{content:none!important;display:none!important}
     -webkit-mask-image:linear-gradient(180deg,transparent 0,transparent 36px,#000 112px,#000 60%,rgba(0,0,0,.75) 74%,rgba(0,0,0,.35) 88%,transparent 100%);
     mask-image:linear-gradient(180deg,transparent 0,transparent 36px,#000 112px,#000 60%,rgba(0,0,0,.75) 74%,rgba(0,0,0,.35) 88%,transparent 100%)}
 }
+
+/* 08/12: Perennia 360° no CELULAR — a foto é alta (940x1674) e estava muito cortada: caixa mais alta, foto menos deslocada, degradê começando mais embaixo */
+@media(max-width:700px){
+  html body .hero.perennia-hero.sb2-hero.p3-hero:not(.sv-hero) .perennia-visual{aspect-ratio:940/1400!important;background-size:100% auto!important;background-position:center 34px!important;
+    -webkit-mask-image:linear-gradient(180deg,transparent 0,transparent 26px,#000 96px,#000 66%,rgba(0,0,0,.7) 80%,rgba(0,0,0,.3) 91%,transparent 100%);
+    mask-image:linear-gradient(180deg,transparent 0,transparent 26px,#000 96px,#000 66%,rgba(0,0,0,.7) 80%,rgba(0,0,0,.3) 91%,transparent 100%)}
+}
