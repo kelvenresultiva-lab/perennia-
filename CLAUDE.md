@@ -443,3 +443,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 08/12: Método Legacy (solucoes.html) virou a "estrada" dourada da home (selo Perennia parado, faixa com chevrons, nós verdes com ícones dourados, curva em U; no celular a serpentina vertical). CSS em public/solucoes-legacy-road.css (cópia das regras ks-road da perennia-karine.css).
 - 08/12: Legacy (solucoes.html): os dois parágrafos de abertura viraram um só.
 - 08/12: Perennia Expert (solucoes.html): os 4 cards viraram blocos "painel verde pontilhado + cartão branco com selo P e checks", alternando lados (aba dourada atrás). CSS em public/solucoes-expert.css. Subtítulos curtos criados por mim a partir dos rótulos; chips de Áreas viraram rodapé do cartão 2.
+- 08/12: Expert com fundo branco (títulos escuros, dip/notch escondidos), mais folga entre texto do painel e cartão branco (padding 340px) e textos/elementos menores no celular.
