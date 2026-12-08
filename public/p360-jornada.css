@@ -15,4 +15,3 @@ html body .oq-jornada .lg-card[data-word]:after{height:1.05em!important;line-hei
 html body .oq-jornada .lg-card[data-word]:after{content:none!important;display:none!important}
 html body .oq-jornada .lg-card .jr-word{position:absolute;left:12px;right:12px;bottom:0;width:calc(100% - 24px);height:auto;display:block;pointer-events:none;overflow:hidden}
 html body .oq-jornada .lg-card .jr-word text{font:800 40px "Rethink Sans",Arial,sans-serif}
-html body .oq-jornada .lg-card .jr-word text{font-weight:900!important;letter-spacing:-.02em}
