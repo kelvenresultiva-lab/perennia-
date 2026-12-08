@@ -1,0 +1,37 @@
+/* 08/12: foto dos prédios (vista de baixo) em todas as heros, com degradê. --hf = cor do degradê (teste: preto x verde-escuro) */
+:root{--hf:6,6,6}
+html.hf-preto{--hf:6,6,6}
+html body .hero.perennia-hero .perennia-visual{top:0!important;margin-top:0!important;-webkit-mask-image:none!important;mask-image:none!important;background-size:cover!important;background-repeat:no-repeat!important;background-position:center 40%!important;
+  background-image:linear-gradient(90deg,rgba(var(--hf),.96) 0%,rgba(var(--hf),.88) 32%,rgba(var(--hf),.45) 62%,rgba(var(--hf),.30) 100%),linear-gradient(180deg,rgba(var(--hf),.55) 0%,rgba(var(--hf),0) 28%,rgba(var(--hf),0) 70%,rgba(var(--hf),.7) 100%),url("assets/hero-predios-verde.webp")!important}
+html body .hero.perennia-hero:before{background:none!important}
+@media(max-width:700px){
+  html body .hero.perennia-hero .perennia-visual{background-position:center center!important;
+    background-image:linear-gradient(180deg,rgba(var(--hf),.55) 0%,rgba(var(--hf),.15) 30%,rgba(var(--hf),.35) 65%,rgba(var(--hf),1) 100%),url("assets/hero-predios-verde.webp")!important}
+  html body .hero.perennia-hero{background:rgb(var(--hf))!important}
+}
+html body .hero.perennia-hero:after{background:linear-gradient(rgba(var(--hf),0) 72%,rgb(var(--hf)) 100%)!important}
+html body .hero.perennia-hero{background-color:rgb(var(--hf))!important}
+
+/* 08/12: selo giratório da hero removido (a pedido) */
+html body .hero.perennia-hero .ks-seal{display:none!important}
+
+/* 08/12: foto verde dos prédios — degradê leve no verde da própria foto, só para ler o texto (a imagem aparece como no modelo) */
+html body .hero.perennia-hero .perennia-visual{background-position:center center!important;
+  background-image:linear-gradient(90deg,rgba(7,26,18,.82) 0%,rgba(7,26,18,.6) 30%,rgba(7,26,18,.12) 58%,rgba(7,26,18,0) 100%),linear-gradient(180deg,rgba(7,26,18,.4) 0%,rgba(7,26,18,0) 22%,rgba(7,26,18,0) 78%,rgba(7,26,18,.6) 100%),url("assets/hero-predios-verde.webp")!important}
+html body .hero.perennia-hero{background-color:#071A12!important}
+html body .hero.perennia-hero:after{background:linear-gradient(rgba(7,26,18,0) 80%,#071A12 100%)!important}
+@media(max-width:700px){html body .hero.perennia-hero .perennia-visual{background-position:58% center!important;
+  background-image:linear-gradient(180deg,rgba(7,26,18,.4) 0%,rgba(7,26,18,0) 30%,rgba(7,26,18,.2) 70%,#071A12 100%),url("assets/hero-predios-verde.webp")!important}}
+
+/* 08/12: MAIS degradê sobre a foto verde */
+html body .hero.perennia-hero .perennia-visual{
+  background-image:linear-gradient(90deg,rgba(7,26,18,.96) 0%,rgba(7,26,18,.85) 30%,rgba(7,26,18,.45) 58%,rgba(7,26,18,.2) 100%),linear-gradient(180deg,rgba(7,26,18,.6) 0%,rgba(7,26,18,0) 28%,rgba(7,26,18,0) 65%,rgba(7,26,18,.85) 100%),url("assets/hero-predios-verde.webp")!important}
+@media(max-width:700px){html body .hero.perennia-hero .perennia-visual{
+  background-image:linear-gradient(180deg,rgba(7,26,18,.65) 0%,rgba(7,26,18,.2) 30%,rgba(7,26,18,.5) 65%,#071A12 100%),url("assets/hero-predios-verde.webp")!important}}
+
+/* 08/12: curva abaixo da hero na mesma cor do fim do degradê (sem emenda) */
+html body #cuidado>.ks-hero-curve path,html body .sb2-hero~.in-sheet>.in-sec:first-child>.ks-hero-curve path,html body .ks-hero-curve path{fill:#071A12!important}
+html body #cuidado>.ks-hero-curve,html body .sb2-hero~.in-sheet>.in-sec:first-child>.ks-hero-curve{top:0!important}
+html body .hero.perennia-hero+#cuidado,html body .sb2-hero~.in-sheet{margin-top:-2px!important}
+html body .hero.perennia-hero+#cuidado,html body .sb2-hero~.in-sheet>.in-sec:first-child{box-shadow:inset 0 8px 0 #071A12!important}
+html body .hero.perennia-hero{z-index:2!important;box-shadow:0 3px 0 #071A12!important}
