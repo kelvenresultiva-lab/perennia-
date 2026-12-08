@@ -427,3 +427,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 08/12: Curva do rodapé da hero de Soluções espelhada (pedido "do outro lado") — desce pela DIREITA (transform:scaleX(-1)). ?v=0812h.
 - 08/12: Distâncias coerentes em Soluções — de conteúdo a conteúdo entre seções brancas ≈200px no computador (210/202/204) e ≈195px no celular (210/190/192). Ajuste: Gestão padding-bottom 90 (cel 70), Compliance padding-top 300 (cel 250). ?v=0812i.
 - 08/12: Perennia 360°, "Nossa jornada de valor": no lugar do número grande (01–04) cada cartão mostra o NOME do movimento em marca d'água esmaecida embaixo (estilo EXPERT/GESTÃO), ocupando a largura do cartão. data-word nos article.lg-card + p360-jornada.css?v=0812b.
+- 08/12: Nomes em marca d'água da jornada (Perennia 360°) aumentados — peso 800, letras mais juntas, ocupando o cartão de ponta a ponta. p360-jornada.css?v=0812c.
