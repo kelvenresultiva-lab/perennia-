@@ -402,3 +402,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 07/12: Sobre, trajetória 2027: "Joana e Patrícia unem suas experiências" (sem Renata).
 - 07/12: Sobre, quem somos: "atendemos centenas de empresas" (era milhares).
 - 08/12: novo cabeçalho fixo em todas as páginas (verde-escuro, 64px, P dourado; home em caixa alta e suspenso sobre a hero com fundo ao rolar; menu Início/Sobre/Perennia 360°/Soluções/Serviços especializados — sem Método Legacy). CSS das internas em cabecalho-fixo.css. Hero da home com a foto verde dos prédios (assets/hero-predios-verde.webp) + degradê, via hero-foto.css (só na home). Soluções ganhou hero com a foto das sócias (sobre-hero.css + solucoes-hero.css). perennia-karine.css ?v=0812z.
+- 08/12: PUBLICADO — Serviços: foto da hero mais baixa (top 70px; 40px no celular) com o alto fundido ao verde (servicos-hero.css).

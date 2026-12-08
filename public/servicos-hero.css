@@ -1,0 +1,3 @@
+/* 08/12: Serviços especializados — sócia um pouco mais para baixo (cabeça livre do cabeçalho), alto da foto fundido ao verde */
+@media(min-width:701px){html body .sb2-hero.sv-hero .perennia-visual{top:70px!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 120px);mask-image:linear-gradient(180deg,transparent 0,#000 120px)}}
+@media(max-width:700px){html body .sb2-hero.sv-hero .perennia-visual{margin-top:40px!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 80px);mask-image:linear-gradient(180deg,transparent 0,#000 80px)}}
