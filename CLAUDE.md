@@ -405,3 +405,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 08/12: PUBLICADO — Serviços: foto da hero mais baixa (top 70px; 40px no celular) com o alto fundido ao verde (servicos-hero.css).
 - 08/12: PUBLICADO — Serviços: em telas largas a foto da hero fica ancorada no topo (cabeça da sócia livre do cabeçalho).
 - 08/12: PUBLICADO — Sobre: foto da hero mais baixa (top 70px; 40px no celular), alto fundido ao verde e ancorada no topo em telas largas (sobre-hero-ajuste.css, só na Sobre).
+- 08/12: PUBLICADO — celular: tirado o deslocamento de 40px da foto nas heros de Sobre, Serviços e Soluções (separava a foto do degradê e criava uma emenda); o degradê original volta. Desktop mantém a foto mais baixa.
