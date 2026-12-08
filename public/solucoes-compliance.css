@@ -118,3 +118,6 @@ html body #metodo-legacy>.ks-hero-curve path{fill:#04210b!important}
 @media(max-width:700px){html body #metodo-legacy>.ks-hero-curve{height:54px}}
 @media(max-width:700px){html body #metodo-legacy.lg-sec{padding-top:125px!important}}
 html body #metodo-legacy>.ks-hero-curve{transform:scaleX(-1)}
+/* 08/12 — distâncias coerentes entre seções (≈200px de conteúdo a conteúdo no computador) */
+@media(min-width:1001px){html body section.in-sec.gs-sec#gestao{padding-bottom:90px!important}html body .in-sec#compliance.cp-sec{padding-top:300px!important}}
+@media(max-width:700px){html body section.in-sec.gs-sec#gestao{padding-bottom:70px!important}html body .in-sec#compliance.cp-sec{padding-top:250px!important}}
