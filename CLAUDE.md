@@ -398,3 +398,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 07/12: home, círculo 360: rótulos "Fiscal e tributário" e "Legal e Societário".
 - 07/12: FAQ (Sobre e Perennia 360): resposta de "O diagnóstico substitui a contabilidade da empresa?" trocada pelo texto da cliente ("Não. A Perennia não é contabilidade...").
 - 07/12: Sobre, sócias: Joana sem a linha de função; Formação e trajetória + CEO da JL Contabilidade (2003–2025), Presidente do Conselho Empresarial da Mulher da ACIC de Contagem, Conselheira do CONTAC. Patrícia: função "Contadora", nova lista Formação e trajetória (Co-founder da JL Contabilidade; Diretora técnica contábil 01/1995 a 12/2025) acima das Áreas de especialidade (mantidas); "(enviar biografia)" removido.
+- 07/12: Sobre, Joana: "referência em soluções contábeis em Minas Gerais" (tirado "e financeiras").
