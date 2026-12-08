@@ -432,3 +432,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 08/12: Nomes da jornada (Perennia 360°) agora são SVG (svg.jr-word, textLength=300 + lengthAdjust=spacing): mesma altura em todos e esticados de ponta a ponta do cartão (palavras curtas ganham espaçamento entre letras). O :after com attr(data-word) foi desligado. p360-jornada.css?v=0812e.
 - 08/12: Nomes da jornada mais grossos (peso 900) e com lengthAdjust="spacingAndGlyphs": as letras se alargam em vez de abrir vãos, ficam juntas e preenchem o cartão. p360-jornada.css?v=0812f.
 - 08/12: DESFEITO o "mais grosso" dos nomes da jornada — voltou para peso 800 + lengthAdjust="spacing" (letras espaçadas de ponta a ponta). p360-jornada.css?v=0812g.
+- 08/12: Nomes da jornada um pouco mais juntos — ORGANIZAR/PROTEGER/DIRECIONAR com textLength 262/249/267 (meio caminho entre o natural e 300) e centralizados; DIAGNOSTICAR segue 300.
