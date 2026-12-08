@@ -1,0 +1,11 @@
+/* Perennia 360° — Nossa jornada de valor: no lugar do "01" grande, o nome do movimento em marca d'água (estilo EXPERT/GESTÃO) */
+html body .oq-jornada .lg-card{container-type:inline-size}
+html body .oq-jornada .lg-card:after{content:attr(data-word)!important;left:0!important;right:0!important;bottom:0!important;top:auto!important;text-align:center;font:600 calc((100cqw - 24px)/8.2)/1.32 "Rethink Sans",Arial,sans-serif!important;letter-spacing:.02em!important;height:.92em;overflow:hidden;white-space:nowrap;color:transparent!important;background:linear-gradient(180deg,rgba(15,46,31,.20),rgba(15,46,31,0) 85%)!important;-webkit-background-clip:text!important;background-clip:text!important;opacity:1!important;pointer-events:none}
+/* cada nome ocupa a largura do cartão */
+html body .oq-jornada .lg-card[data-word="DIAGNOSTICAR"]{--n:12}
+html body .oq-jornada .lg-card[data-word="ORGANIZAR"]{--n:9}
+html body .oq-jornada .lg-card[data-word="PROTEGER"]{--n:8}
+html body .oq-jornada .lg-card[data-word="DIRECIONAR"]{--n:10}
+html body .oq-jornada .lg-card:after{font-size:calc((100cqw - 16px)/(var(--n,10)*.68))!important;font-weight:700!important;letter-spacing:-.01em!important;line-height:1.25!important;height:.86em;background:linear-gradient(180deg,rgba(15,46,31,.26),rgba(15,46,31,0) 88%)!important}
+html body .oq-jornada .lg-card[data-word]:after{-webkit-background-clip:text!important;background-clip:text!important}
+html body .oq-jornada .lg-card[data-word]:after{height:1.05em!important;line-height:1.12!important;bottom:0!important;background-image:linear-gradient(180deg,rgba(15,46,31,.30) 10%,rgba(15,46,31,0) 92%)!important;-webkit-background-clip:text!important;background-clip:text!important}
