@@ -396,3 +396,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 28/11: Serviços — Como contratar (section.cc2) com fundo BRANCO (pedido); painel branco mantido com contorno fino e sombra suave; 'Perennia' gigante dourado, selos e cards sem mudança (CSS v=2811b)
 - 28/11: Serviços — rodapé SEM o ombro (ft-notch-shape oculto, sem filete no topo): borda reta e selo do P com aro BRANCO (7px; 6px no celular) apoiado na divisa, ~metade acima (ref. do usuário). Só nesta página via body:has(section#como-contratar.cc2) (CSS v=2811c)
 - 07/12: home, círculo 360: rótulos "Fiscal e tributário" e "Legal e Societário".
+- 07/12: FAQ (Sobre e Perennia 360): resposta de "O diagnóstico substitui a contabilidade da empresa?" trocada pelo texto da cliente ("Não. A Perennia não é contabilidade...").
