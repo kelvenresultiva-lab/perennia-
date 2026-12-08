@@ -153,3 +153,8 @@ html body #compliance .cp2-seal{background:#0F2E1F!important;box-shadow:0 0 0 6p
 @media(max-width:700px){#compliance .cp2-rh img{height:22px}#compliance .cp2-rt b{font-size:9px}#compliance .cp2-pl li{font-size:5.5px}#compliance .cp2-scr.cp2-rep{padding:8px 10px 7px;gap:5px}#compliance .cp2-seal img{width:24px}}
 @media(min-width:701px){#compliance .cp2-rh img{height:40px}#compliance .cp2-rt b{font-size:13px}#compliance .cp2-rt em{font-size:7px}#compliance .cp2-grid{aspect-ratio:1.7}#compliance .cp2-pl ul{gap:6px}#compliance .cp2-pl li{font-size:7.8px}#compliance .cp2-pl li span{width:11px;height:11px}#compliance .cp2-mx small,#compliance .cp2-pl small{font-size:6.2px}#compliance .cp2-tag{font-size:6.2px;padding:4px 8px}#compliance .cp2-rf img{height:17px}}
 @media(max-width:700px){#compliance .cp2-rf{display:none}#compliance .cp2-grid{aspect-ratio:2}#compliance .cp2-ax{display:none}#compliance .cp2-rt em{display:none}}
+/* 08/12 — tablet volta ao desenho v2, mas com logo Perennia e textos de consultoria (relatório, não plataforma) */
+#compliance .cp2-plogo{display:block;width:100%;max-width:62px;height:auto;margin:0 auto 12px}
+#compliance .cp2-rtag{padding:3px 8px;border-radius:20px;background:#0F2E1F;color:#E6CF9E;font-size:5.8px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;white-space:nowrap}
+@media(max-width:700px){#compliance .cp2-plogo{max-width:44px;margin-bottom:8px}#compliance .cp2-rtag{font-size:5px;padding:2px 6px}}
+@media(max-width:700px){#compliance .cp2-rtag,#compliance .cp2-lg{display:none}#compliance .cp2-top small,#compliance .cp2-top b,#compliance .cp2-ch-h small{white-space:nowrap}#compliance .cp2-side li{font-size:5.5px}}
