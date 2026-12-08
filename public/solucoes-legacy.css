@@ -1,0 +1,40 @@
+/* Método LEGACY (Soluções) — formato do modelo 27: título central, 4 pilares em linha, frase + botão abaixo */
+html body #metodo-legacy.lg-sec{background:#071A12 radial-gradient(60% 70% at 50% 0%,#123524 0%,#071A12 70%)!important;color:#EDE6D6!important;padding:110px 0 120px!important}
+html body #metodo-legacy.lg-sec:before{display:none!important}
+html body #metodo-legacy .cp-dip path{fill:#071A12!important}
+html body #metodo-legacy .lg-wrap.lg-v2{display:block!important;width:min(1240px,calc(100% - 48px))!important;max-width:none!important;margin:0 auto!important;padding:0!important}
+
+#metodo-legacy .lg-head{max-width:860px;margin:0 auto;text-align:center}
+html body #metodo-legacy .lg-pill{background:rgba(216,190,142,.08)!important;color:#D8BE8E!important;box-shadow:inset 0 0 0 1px rgba(216,190,142,.35)!important;border-radius:999px;padding:8px 18px;margin-bottom:26px}
+html body #metodo-legacy .lg-h1{text-align:center!important;color:#F6F1E6!important;font-size:clamp(30px,3.4vw,48px);line-height:1.12}
+html body #metodo-legacy .lg-h1 em{display:inline;color:#E6CF9E!important}
+#metodo-legacy .lg-head p{margin:20px auto 0;max-width:760px;font-size:16px;line-height:1.7;color:rgba(237,230,214,.72)}
+#metodo-legacy .lg-head p+p{margin-top:12px}
+
+#metodo-legacy .lg-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:64px}
+html body #metodo-legacy .lg-grid .lg-card{flex:none!important;min-height:0!important;margin:0;padding:30px 26px 32px!important;border-radius:16px;overflow:hidden;background:linear-gradient(160deg,#143826 0%,#0D2A1C 55%,#09200F 100%)!important;box-shadow:0 0 0 1px rgba(216,190,142,.18),0 30px 50px -34px rgba(0,0,0,.8)!important;transition:transform .35s,box-shadow .35s}
+html body #metodo-legacy .lg-grid .lg-card:hover{transform:translateY(-4px);box-shadow:0 0 0 1px rgba(216,190,142,.45),0 34px 60px -30px rgba(0,0,0,.85)!important}
+html body #metodo-legacy .lg-grid .lg-card:before,html body #metodo-legacy .lg-grid .lg-card:after{display:none!important}
+html body #metodo-legacy .lg-grid .lg-card .in-ico{width:48px!important;height:48px!important;border-radius:12px!important;margin:0 0 26px!important;background:rgba(216,190,142,.10)!important;box-shadow:inset 0 0 0 1px rgba(216,190,142,.35)!important}
+html body #metodo-legacy .lg-grid .lg-card .in-ico svg{stroke:#E6CF9E!important}
+html body #metodo-legacy .lg-grid .lg-card .in-label{color:#C9A86A!important;font-size:11px;letter-spacing:.24em;margin-bottom:10px}
+html body #metodo-legacy .lg-grid .lg-card h3{color:#F6F1E6!important;font-size:20px;margin:0 0 12px}
+html body #metodo-legacy .lg-grid .lg-card p{padding-left:0!important;color:rgba(237,230,214,.7)!important;font-size:14.5px;line-height:1.6}
+html body #metodo-legacy .lg-grid .lg-card p:before{display:none!important}
+
+#metodo-legacy .lg-foot{margin:56px auto 0;max-width:780px;text-align:center}
+html body #metodo-legacy .lg-foot .lg-note{margin:0 auto!important;max-width:none;font-size:18px;line-height:1.6;color:rgba(237,230,214,.75)!important;text-align:center}
+html body #metodo-legacy .lg-foot .lg-note strong{display:block;margin-bottom:6px;font-size:clamp(22px,2.2vw,28px);font-weight:500;color:#F6F1E6!important}
+html body #metodo-legacy .lg-foot .lg-btn{margin-top:32px!important}
+
+@media(max-width:1100px){#metodo-legacy .lg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+html body #metodo-legacy.lg-sec{padding:80px 0 100px!important}
+html body #metodo-legacy .lg-wrap.lg-v2{width:calc(100% - 40px)!important}
+#metodo-legacy .lg-head p{font-size:15px}
+#metodo-legacy .lg-grid{grid-template-columns:1fr;gap:14px;margin-top:44px}
+html body #metodo-legacy .lg-grid .lg-card{padding:24px 22px 26px!important}
+html body #metodo-legacy .lg-grid .lg-card .in-ico{margin-bottom:18px!important}
+#metodo-legacy .lg-foot{margin-top:40px}
+html body #metodo-legacy .lg-foot .lg-note{font-size:15.5px}
+}
