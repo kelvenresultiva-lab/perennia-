@@ -50,7 +50,7 @@
 /* fundo branco (08/12) */
 html body .in-sec#expert.ex-sec{background:#FFFFFF!important;box-shadow:none!important}
 html body .in-sec#expert.ex-sec:before,html body .in-sec#expert.ex-sec:after{display:none!important}
-#expert .cp-endcap,#expert .cp-dip,#expert .sx-notch{display:none!important}
+#expert .sx-notch{display:none!important}
 html body #expert .in-kicker{color:#8C6B3C!important}
 html body #expert .in-sol-name{color:#14301F!important}
 html body #expert .in-h2{color:#14301F!important}
@@ -77,3 +77,10 @@ html body #expert .in-lead{color:#3F4D45!important}
 #expert .exb-ck svg{width:12px;height:12px}
 #expert .exb-foot{font-size:12.5px;padding-top:12px}
 }
+/* transições (08/12): Advisor→Expert só com o botão de rolar, como as outras; Expert→rodapé com a língua branca descendo no verde */
+html body section#advisor .sx-notch{display:none!important}
+html body section#expert .cp-endcap{display:block!important;background:#06170D!important}
+html body section#expert .cp-dip{display:block!important;z-index:3}
+html body section#expert .cp-dip path{fill:#FFFFFF!important}
+html body section#expert .ks-scroll-cue{display:block!important;z-index:4}
+html body section#expert .ks-scroll-cue svg rect,html body section#expert .ks-scroll-cue svg path{stroke:#8C6B3C!important}
