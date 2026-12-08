@@ -121,3 +121,35 @@ html body #metodo-legacy>.ks-hero-curve{transform:scaleX(-1)}
 /* 08/12 — distâncias coerentes entre seções (≈200px de conteúdo a conteúdo no computador) */
 @media(min-width:1001px){html body section.in-sec.gs-sec#gestao{padding-bottom:90px!important}html body .in-sec#compliance.cp-sec{padding-top:300px!important}}
 @media(max-width:700px){html body section.in-sec.gs-sec#gestao{padding-bottom:70px!important}html body .in-sec#compliance.cp-sec{padding-top:250px!important}}
+
+/* 08/12 — tablet v3: tela vira RELATÓRIO DE CONSULTORIA (logo Perennia, matriz de riscos, plano de adequação, parecer) — não parece plataforma */
+#compliance .cp2-scr.cp2-rep{display:flex!important;flex-direction:column;gap:7px;padding:11px 14px 9px;background:#FBF9F3 linear-gradient(180deg,#FFFFFF 0,#FBF9F3 60%)}
+#compliance .cp2-rh{display:flex;justify-content:space-between;align-items:center;padding-bottom:6px;border-bottom:1px solid #E8E1CF}
+#compliance .cp2-rh img{height:30px;width:auto;display:block}
+#compliance .cp2-tag{padding:3px 7px;border-radius:20px;background:#0F2E1F;color:#E6CF9E;font-size:5.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+#compliance .cp2-rt small{display:block;font-size:5.5px;letter-spacing:.16em;text-transform:uppercase;color:#A9844B;font-weight:600}
+#compliance .cp2-rt b{display:block;margin-top:2px;font-size:11px;line-height:1.15;font-weight:600;color:#0F2E1F}
+#compliance .cp2-rt em{display:block;margin-top:2px;font-size:6px;font-style:italic;color:#6B7A71}
+#compliance .cp2-rb{flex:1;display:grid;grid-template-columns:.85fr 1.15fr;gap:8px;min-height:0}
+#compliance .cp2-mx,#compliance .cp2-pl{padding:7px 8px;border-radius:8px;background:#FFFFFF;box-shadow:inset 0 0 0 1px #E8E1CF;min-width:0}
+#compliance .cp2-mx small,#compliance .cp2-pl small{display:block;margin-bottom:5px;font-size:5.5px;letter-spacing:.12em;text-transform:uppercase;color:#0F2E1F;font-weight:700}
+#compliance .cp2-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5px;aspect-ratio:1.25}
+#compliance .cp2-grid i{border-radius:2px}
+#compliance .cp2-grid i.h{background:#0F2E1F}
+#compliance .cp2-grid i.m{background:#C9A86A}
+#compliance .cp2-grid i.l{background:#E9E2CF}
+#compliance .cp2-ax{display:block;margin-top:4px;font-size:5px;color:#8A968F}
+#compliance .cp2-pl ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+#compliance .cp2-pl li{display:flex;align-items:center;gap:5px;font-size:6.5px;color:#2F4438;white-space:nowrap}
+#compliance .cp2-pl li span{flex:none;display:grid;place-items:center;width:9px;height:9px;border-radius:50%;background:#1F5A3A}
+#compliance .cp2-pl li span svg{width:70%;height:70%;fill:none;stroke:#F6EBD2;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+#compliance .cp2-pl li span.p{background:none;box-shadow:inset 0 0 0 1.2px #C9A86A}
+#compliance .cp2-rf{display:flex;align-items:center;gap:6px;padding-top:5px;border-top:1px solid #E8E1CF}
+#compliance .cp2-sig{width:34px;height:8px;border-bottom:1px solid #0F2E1F;background:radial-gradient(60% 40% at 30% 60%,transparent 55%,#0F2E1F 57%,transparent 62%)}
+#compliance .cp2-rf small{flex:1;font-size:5.5px;letter-spacing:.1em;text-transform:uppercase;color:#6B7A71}
+#compliance .cp2-rf img{height:14px;width:auto}
+#compliance .cp2-seal img{width:30px;height:auto;display:block;filter:drop-shadow(0 1px 0 rgba(255,255,255,.3))}
+html body #compliance .cp2-seal{background:#0F2E1F!important;box-shadow:0 0 0 6px rgba(201,168,106,.85),0 0 0 8px rgba(255,255,255,.9),0 16px 28px -10px rgba(0,0,0,.5)!important}
+@media(max-width:700px){#compliance .cp2-rh img{height:22px}#compliance .cp2-rt b{font-size:9px}#compliance .cp2-pl li{font-size:5.5px}#compliance .cp2-scr.cp2-rep{padding:8px 10px 7px;gap:5px}#compliance .cp2-seal img{width:24px}}
+@media(min-width:701px){#compliance .cp2-rh img{height:40px}#compliance .cp2-rt b{font-size:13px}#compliance .cp2-rt em{font-size:7px}#compliance .cp2-grid{aspect-ratio:1.7}#compliance .cp2-pl ul{gap:6px}#compliance .cp2-pl li{font-size:7.8px}#compliance .cp2-pl li span{width:11px;height:11px}#compliance .cp2-mx small,#compliance .cp2-pl small{font-size:6.2px}#compliance .cp2-tag{font-size:6.2px;padding:4px 8px}#compliance .cp2-rf img{height:17px}}
+@media(max-width:700px){#compliance .cp2-rf{display:none}#compliance .cp2-grid{aspect-ratio:2}#compliance .cp2-ax{display:none}#compliance .cp2-rt em{display:none}}
