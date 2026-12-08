@@ -117,3 +117,4 @@ html body #metodo-legacy>.ks-hero-curve{display:block!important;position:absolut
 html body #metodo-legacy>.ks-hero-curve path{fill:#04210b!important}
 @media(max-width:700px){html body #metodo-legacy>.ks-hero-curve{height:54px}}
 @media(max-width:700px){html body #metodo-legacy.lg-sec{padding-top:125px!important}}
+html body #metodo-legacy>.ks-hero-curve{transform:scaleX(-1)}
