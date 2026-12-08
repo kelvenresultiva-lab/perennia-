@@ -408,3 +408,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 08/12: PUBLICADO — celular: tirado o deslocamento de 40px da foto nas heros de Sobre, Serviços e Soluções (separava a foto do degradê e criava uma emenda); o degradê original volta. Desktop mantém a foto mais baixa.
 - 08/12: PUBLICADO — heros das internas no CELULAR: foto desce 52px dentro da própria caixa (background-position) e se dissolve no verde em cima e embaixo (mask), regra em cabecalho-fixo.css (?v=0812m).
 - 08/12: PUBLICADO — Perennia 360° no celular: caixa da foto mais alta (940/1400), foto menos deslocada e degradê começando mais embaixo; a sócia aparece inteira no sofá (cabecalho-fixo.css ?v=0812n).
+- 08/12: PUBLICADO — 360° no celular: texto subiu para cima do degradê da foto (perennia-inner margin-top -130px, degradê começando em 54%, sombra leve no texto). cabecalho-fixo.css ?v=0812o.

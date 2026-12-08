@@ -175,3 +175,11 @@ html body .ks-nav:after{content:none!important;display:none!important}
     -webkit-mask-image:linear-gradient(180deg,transparent 0,transparent 26px,#000 96px,#000 66%,rgba(0,0,0,.7) 80%,rgba(0,0,0,.3) 91%,transparent 100%);
     mask-image:linear-gradient(180deg,transparent 0,transparent 26px,#000 96px,#000 66%,rgba(0,0,0,.7) 80%,rgba(0,0,0,.3) 91%,transparent 100%)}
 }
+/* 08/12: 360° no celular — texto sobe para cima do degradê da foto */
+@media(max-width:700px){
+  html body .hero.perennia-hero.sb2-hero.p3-hero:not(.sv-hero) .perennia-inner{margin-top:-130px!important}
+  html body .hero.perennia-hero.sb2-hero.p3-hero:not(.sv-hero) .perennia-visual{
+    -webkit-mask-image:linear-gradient(180deg,transparent 0,transparent 26px,#000 96px,#000 54%,rgba(0,0,0,.55) 70%,rgba(0,0,0,.2) 85%,transparent 100%)!important;
+    mask-image:linear-gradient(180deg,transparent 0,transparent 26px,#000 96px,#000 54%,rgba(0,0,0,.55) 70%,rgba(0,0,0,.2) 85%,transparent 100%)!important}
+  html body .hero.perennia-hero.sb2-hero.p3-hero:not(.sv-hero) .perennia-copy h1,html body .hero.perennia-hero.sb2-hero.p3-hero:not(.sv-hero) .perennia-copy p{text-shadow:0 2px 14px rgba(4,24,11,.55)}
+}
