@@ -11,3 +11,7 @@ html body .oq-jornada .lg-card[data-word]:after{-webkit-background-clip:text!imp
 html body .oq-jornada .lg-card[data-word]:after{height:1.05em!important;line-height:1.12!important;bottom:0!important;background-image:linear-gradient(180deg,rgba(15,46,31,.30) 10%,rgba(15,46,31,0) 92%)!important;-webkit-background-clip:text!important;background-clip:text!important}
 /* maior (pedido) */ html body .oq-jornada .lg-card[data-word]:after{font-size:calc((100cqw - 4px)/(var(--n,10)*.6))!important;letter-spacing:-.035em!important;font-weight:800!important}
 /* mesmo tamanho em todos (base: DIAGNOSTICAR, a mais longa) */ html body .oq-jornada .lg-card[data-word]{--n:12!important}
+/* 08/12 — nome esticado de ponta a ponta (SVG com textLength), mesmo tamanho em todos */
+html body .oq-jornada .lg-card[data-word]:after{content:none!important;display:none!important}
+html body .oq-jornada .lg-card .jr-word{position:absolute;left:12px;right:12px;bottom:0;width:calc(100% - 24px);height:auto;display:block;pointer-events:none;overflow:hidden}
+html body .oq-jornada .lg-card .jr-word text{font:800 40px "Rethink Sans",Arial,sans-serif}

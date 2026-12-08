@@ -429,3 +429,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 08/12: Perennia 360°, "Nossa jornada de valor": no lugar do número grande (01–04) cada cartão mostra o NOME do movimento em marca d'água esmaecida embaixo (estilo EXPERT/GESTÃO), ocupando a largura do cartão. data-word nos article.lg-card + p360-jornada.css?v=0812b.
 - 08/12: Nomes em marca d'água da jornada (Perennia 360°) aumentados — peso 800, letras mais juntas, ocupando o cartão de ponta a ponta. p360-jornada.css?v=0812c.
 - 08/12: Nomes da jornada (Perennia 360°) com o MESMO tamanho nos 4 cartões (base DIAGNOSTICAR, --n:12 para todos). p360-jornada.css?v=0812d.
+- 08/12: Nomes da jornada (Perennia 360°) agora são SVG (svg.jr-word, textLength=300 + lengthAdjust=spacing): mesma altura em todos e esticados de ponta a ponta do cartão (palavras curtas ganham espaçamento entre letras). O :after com attr(data-word) foi desligado. p360-jornada.css?v=0812e.
