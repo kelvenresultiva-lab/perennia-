@@ -158,3 +158,11 @@ html body #compliance .cp2-seal{background:#0F2E1F!important;box-shadow:0 0 0 6p
 #compliance .cp2-rtag{padding:3px 8px;border-radius:20px;background:#0F2E1F;color:#E6CF9E;font-size:5.8px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;white-space:nowrap}
 @media(max-width:700px){#compliance .cp2-plogo{max-width:44px;margin-bottom:8px}#compliance .cp2-rtag{font-size:5px;padding:2px 6px}}
 @media(max-width:700px){#compliance .cp2-rtag,#compliance .cp2-lg{display:none}#compliance .cp2-top small,#compliance .cp2-top b,#compliance .cp2-ch-h small{white-space:nowrap}#compliance .cp2-side li{font-size:5.5px}}
+/* 08/12 — selo circular (PERENNIA · MÉTODO LEGACY · CONSULTORIA EMPRESARIAL) com o P no centro, parado (sem girar) */
+html body #compliance .cp2-seal.cp2-seal-ring{width:128px!important;height:128px!important;top:-40px!important;left:-58px!important;background:radial-gradient(circle,#123524 0%,#0A2216 70%)!important;box-shadow:0 0 0 1px rgba(216,190,142,.45),0 18px 34px -12px rgba(0,0,0,.6)!important;border-radius:50%}
+#compliance .cp2-seal-ring svg{position:absolute;inset:0;width:100%;height:100%}
+#compliance .cp2-seal-ring text{font:700 13.5px "Rethink Sans",Arial,sans-serif;letter-spacing:.16em;fill:#F3ECDD}
+#compliance .cp2-seal-ring:before{content:"";position:absolute;inset:27%;border-radius:50%;background:#0F2E1F;box-shadow:inset 0 0 0 1px rgba(216,190,142,.5)}
+#compliance .cp2-seal-ring img{position:relative;width:26px!important;height:auto}
+@media(max-width:700px){html body #compliance .cp2-seal.cp2-seal-ring{width:92px!important;height:92px!important;top:14px!important;left:-14px!important}#compliance .cp2-seal-ring img{width:19px!important}}
+html body #compliance .cp2-seal.cp2-seal-ring{box-shadow:0 0 0 2px #C9A86A,0 0 0 7px rgba(255,255,255,.92),0 20px 36px -12px rgba(0,0,0,.6)!important}
