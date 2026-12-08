@@ -417,3 +417,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 
 - 08/12: Método LEGACY com fundo BRANCO (pedido); título verde-escuro/dourado, cartões dos pilares continuam verde-escuro. Bloco no fim de solucoes-legacy.css (?v=0812b).
 - 08/12: DESFEITO o formato de 4 pilares em linha (pedido) — Método LEGACY voltou ao desenho anterior (texto à esquerda, carrossel de pilares à direita); solucoes-legacy.css removido.
+- 08/12: Perennia Compliance (solucoes.html) no formato do modelo 28 — seção branca, painel verde arredondado, foto da sócia flutuando inclinada no topo com selo dourado, pill/título/texto/entregas/botão à esquerda, coluna creme saindo do painel com os 6 serviços em cartões brancos (ícone verde + número). Estilos em solucoes-compliance.css; backup do HTML anterior no scratchpad (bk-solucoes-antes-compliance.html).
