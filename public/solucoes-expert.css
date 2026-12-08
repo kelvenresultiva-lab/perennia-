@@ -84,3 +84,8 @@ html body section#expert .cp-dip{display:block!important;z-index:3}
 html body section#expert .cp-dip path{fill:#FFFFFF!important}
 html body section#expert .ks-scroll-cue{display:block!important;z-index:4}
 html body section#expert .ks-scroll-cue svg rect,html body section#expert .ks-scroll-cue svg path{stroke:#8C6B3C!important}
+/* celular: texto do painel centralizado e mais longe do selo (08/12) */
+@media(max-width:900px){
+#expert .exb-panel,#expert .exb-rev .exb-panel{align-items:center;text-align:center;padding-bottom:112px}
+#expert .exb-panel:before,#expert .exb-rev .exb-panel:before{left:50%;right:auto;transform:translateX(-50%)}
+}
