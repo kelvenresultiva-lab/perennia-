@@ -166,3 +166,4 @@ html body #compliance .cp2-seal.cp2-seal-ring{width:128px!important;height:128px
 #compliance .cp2-seal-ring img{position:relative;width:26px!important;height:auto}
 @media(max-width:700px){html body #compliance .cp2-seal.cp2-seal-ring{width:92px!important;height:92px!important;top:14px!important;left:-14px!important}#compliance .cp2-seal-ring img{width:19px!important}}
 html body #compliance .cp2-seal.cp2-seal-ring{box-shadow:0 0 0 2px #C9A86A,0 0 0 7px rgba(255,255,255,.92),0 20px 36px -12px rgba(0,0,0,.6)!important}
+html body #compliance .cp2-seal-ring text{fill:#FFFFFF!important;font-size:15px!important;font-weight:700!important;paint-order:stroke;stroke:rgba(255,255,255,.25);stroke-width:.3px}
