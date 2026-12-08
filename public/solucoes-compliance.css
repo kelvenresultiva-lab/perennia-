@@ -88,3 +88,7 @@ html body #compliance .cp2-seal{top:40px!important;left:-14px!important;z-index:
 @media(min-width:1001px){html body .in-sec#compliance.cp-sec{padding-top:210px!important}#compliance .cp2-device{width:min(470px,100%);margin:-190px 0 30px -10px}html body #compliance .cp2-seal{top:70px!important;left:-20px!important}}
 @media(max-width:700px){html body .in-sec#compliance.cp-sec{padding-top:140px!important}}
 @media(min-width:701px) and (max-width:1000px){html body .in-sec#compliance.cp-sec{padding-top:180px!important}}
+/* 08/12 — Perennia Gestão com fundo todo branco (antes metade de baixo verde) */
+html body section.in-sec.gs-sec#gestao{background:#FFFFFF!important;box-shadow:none!important}
+html body section.in-sec.gs-sec#gestao:before,html body section.in-sec.gs-sec#gestao:after{display:none!important}
+html body #gestao .ks-scroll-cue{color:#A9844B!important}
