@@ -2780,3 +2780,7 @@ html body .ks-nav-links a:hover,html body .ks-nav-links a[aria-current="page"]{c
   html body .ks-menu-t:checked~.ks-nav-links a{font-size:16px!important}
 }
 html body .ks-nav,html body .ks-nav-logo{box-sizing:border-box!important}
+
+/* 08/12: cabeçalho NÃO acompanha a rolagem — fica no topo da página (absolute) */
+html body .ks-nav,html body .ks-nav-logo{position:absolute!important}
+html{scroll-padding-top:0!important}

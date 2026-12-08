@@ -410,3 +410,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 08/12: PUBLICADO — Perennia 360° no celular: caixa da foto mais alta (940/1400), foto menos deslocada e degradê começando mais embaixo; a sócia aparece inteira no sofá (cabecalho-fixo.css ?v=0812n).
 - 08/12: PUBLICADO — 360° no celular: texto subiu para cima do degradê da foto (perennia-inner margin-top -130px, degradê começando em 54%, sombra leve no texto). cabecalho-fixo.css ?v=0812o.
 - 08/12: PUBLICADO — cabeçalho em caixa flutuante (modelo Vallorus) em todas as páginas; perennia-karine.css ?v=0812y2, cabecalho-fixo.css ?v=0812p.
+- 08/12: PUBLICADO — cabeçalho não acompanha mais a rolagem (absolute no topo). perennia-karine.css ?v=0812y3, cabecalho-fixo.css ?v=0812q.
