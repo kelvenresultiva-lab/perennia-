@@ -46,3 +46,9 @@ html body .in-sec#compliance.cp-sec{padding:90px 0 110px!important}
 #compliance .cp2-card p{font-size:14px}
 }
 @media(min-width:1001px){#compliance .cp2-right{align-items:stretch}#compliance .cp2-list{grid-auto-rows:1fr}#compliance .cp2-card{align-items:center!important;align-content:center}}
+/* 08/12 — cartões no formato do modelo 30: ícone + título na mesma linha, texto embaixo */
+#compliance .cp2-card{grid-template-columns:44px 1fr!important;grid-template-rows:auto auto;row-gap:14px;align-items:center!important}
+#compliance .cp2-card>div{display:contents}
+#compliance .cp2-card h3{margin:0!important;font-size:19px}
+#compliance .cp2-card p{grid-column:1/-1;font-size:14.5px;line-height:1.6}
+@media(max-width:700px){#compliance .cp2-card h3{font-size:17px}#compliance .cp2-card p{font-size:14px}}
