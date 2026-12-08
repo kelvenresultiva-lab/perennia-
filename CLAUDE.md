@@ -446,3 +446,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 08/12: Expert com fundo branco (títulos escuros, dip/notch escondidos), mais folga entre texto do painel e cartão branco (padding 340px) e textos/elementos menores no celular.
 - 08/12: solucoes.html transições: notch verde do Advisor escondido (só o botão de rolar, como nas outras); Expert→rodapé com a "língua" (cp-dip) branca descendo no verde, rodapé com cantos arredondados e botão de rolar dourado escuro. Regras no fim de solucoes-expert.css.
 - 08/12: Expert no celular: texto do painel verde centralizado e 30px de folga até o selo (padding-bottom 112px).
+- 08/12: Expert ganhou fundo de quadradinhos bem leve (grade 64px em SVG com algumas células preenchidas, esmaecendo nas bordas via mask) no ::before da seção.
