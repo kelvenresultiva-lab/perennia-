@@ -161,3 +161,10 @@ html body:not(:has(.perennia-hero)) main{padding-top:64px!important}@media(max-w
 
 /* 08/12: sem o filete dourado sob o cabeçalho */
 html body .ks-nav:after{content:none!important;display:none!important}
+
+/* 08/12: heros das internas no CELULAR — a foto desce dentro da própria caixa (cabeças livres do cabeçalho) e se dissolve no verde em cima e embaixo, sem emenda */
+@media(max-width:700px){
+  html body .hero.perennia-hero.sb2-hero .perennia-visual{background-position:center 52px!important;margin-top:0!important;
+    -webkit-mask-image:linear-gradient(180deg,transparent 0,transparent 36px,#000 112px,#000 60%,rgba(0,0,0,.75) 74%,rgba(0,0,0,.35) 88%,transparent 100%);
+    mask-image:linear-gradient(180deg,transparent 0,transparent 36px,#000 112px,#000 60%,rgba(0,0,0,.75) 74%,rgba(0,0,0,.35) 88%,transparent 100%)}
+}
