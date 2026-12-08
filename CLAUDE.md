@@ -415,3 +415,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 08/12: PUBLICADO — texto das heros alinhado à caixa do cabeçalho (mesma linha do P). perennia-karine.css ?v=0812y5, cabecalho-fixo.css ?v=0812s.
 - 08/12: Método LEGACY (solucoes.html) no formato do modelo 27 — fundo verde-escuro #071A12, pill + título + 2 parágrafos centralizados, 4 pilares em grade (4 colunas; 2 até 1100px; 1 no celular), frase "Você contrata o que faz sentido" + botão abaixo. Estilos em solucoes-legacy.css (o carrossel lg-track/lg-dots saiu do HTML).
 
+- 08/12: Método LEGACY com fundo BRANCO (pedido); título verde-escuro/dourado, cartões dos pilares continuam verde-escuro. Bloco no fim de solucoes-legacy.css (?v=0812b).

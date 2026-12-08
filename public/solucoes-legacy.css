@@ -38,3 +38,14 @@ html body #metodo-legacy .lg-grid .lg-card .in-ico{margin-bottom:18px!important}
 #metodo-legacy .lg-foot{margin-top:40px}
 html body #metodo-legacy .lg-foot .lg-note{font-size:15.5px}
 }
+
+/* 08/12 — versão de fundo branco (pedido): cartões continuam verde-escuro */
+html body #metodo-legacy.lg-sec{background:#FFFFFF!important;color:#1F3A2C!important}
+html body #metodo-legacy .cp-dip path{fill:#FFFFFF!important}
+html body #metodo-legacy .lg-pill{background:#0F2E1F!important;color:#E6CF9E!important;box-shadow:none!important}
+html body #metodo-legacy .lg-h1{color:#0F2E1F!important}
+html body #metodo-legacy .lg-h1 em{color:#A9844B!important}
+#metodo-legacy .lg-head p{color:#4A5C52}
+html body #metodo-legacy .lg-grid .lg-card{box-shadow:0 0 0 1px rgba(15,46,31,.10),0 28px 46px -30px rgba(15,46,31,.55)!important}
+html body #metodo-legacy .lg-foot .lg-note{color:#5B6B62!important}
+html body #metodo-legacy .lg-foot .lg-note strong{color:#0F2E1F!important}
