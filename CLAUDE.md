@@ -412,3 +412,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 08/12: PUBLICADO — cabeçalho em caixa flutuante (modelo Vallorus) em todas as páginas; perennia-karine.css ?v=0812y2, cabecalho-fixo.css ?v=0812p.
 - 08/12: PUBLICADO — cabeçalho não acompanha mais a rolagem (absolute no topo). perennia-karine.css ?v=0812y3, cabecalho-fixo.css ?v=0812q.
 - 08/12: PUBLICADO — nome "Perennia / Consultoria empresarial" ao lado do P no cabeçalho. perennia-karine.css ?v=0812y4, cabecalho-fixo.css ?v=0812r.
+- 08/12: PUBLICADO — texto das heros alinhado à caixa do cabeçalho (mesma linha do P). perennia-karine.css ?v=0812y5, cabecalho-fixo.css ?v=0812s.
