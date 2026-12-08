@@ -1,0 +1,3 @@
+/* 08/12: Sobre — foto da hero mais baixa (cabeças livres do cabeçalho), alto fundido ao verde; em telas largas ancorada no topo */
+@media(min-width:701px){html body .sb2-hero .perennia-visual{top:70px!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 120px);mask-image:linear-gradient(180deg,transparent 0,#000 120px);background-position-y:0%!important}}
+@media(max-width:700px){html body .sb2-hero .perennia-visual{margin-top:40px!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 80px);mask-image:linear-gradient(180deg,transparent 0,#000 80px)}}
