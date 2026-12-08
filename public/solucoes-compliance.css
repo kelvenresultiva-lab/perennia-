@@ -167,3 +167,10 @@ html body #compliance .cp2-seal.cp2-seal-ring{width:128px!important;height:128px
 @media(max-width:700px){html body #compliance .cp2-seal.cp2-seal-ring{width:92px!important;height:92px!important;top:14px!important;left:-14px!important}#compliance .cp2-seal-ring img{width:19px!important}}
 html body #compliance .cp2-seal.cp2-seal-ring{box-shadow:0 0 0 2px #C9A86A,0 0 0 7px rgba(255,255,255,.92),0 20px 36px -12px rgba(0,0,0,.6)!important}
 html body #compliance .cp2-seal-ring text{fill:#FFFFFF!important;font-size:15px!important;font-weight:700!important;paint-order:stroke;stroke:rgba(255,255,255,.25);stroke-width:.3px}
+/* 08/12 — logo do tablet igual à do cabeçalho: P + "Perennia" / "CONSULTORIA EMPRESARIAL" */
+#compliance .cp2-brand{display:flex;align-items:center;gap:4px;margin:0 0 12px;min-width:0}
+#compliance .cp2-brand img{width:13px;height:auto;flex:none}
+#compliance .cp2-brand>span{display:flex;flex-direction:column;min-width:0;line-height:1.1}
+#compliance .cp2-brand b{font-size:9px;font-weight:600;color:#F3ECDD;letter-spacing:.01em}
+#compliance .cp2-brand small{font-size:3.6px;letter-spacing:.12em;text-transform:uppercase;color:#C9A86A;white-space:nowrap}
+@media(max-width:700px){#compliance .cp2-brand img{width:10px}#compliance .cp2-brand b{font-size:7px}#compliance .cp2-brand small{font-size:2.8px}}
