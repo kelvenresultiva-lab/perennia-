@@ -450,3 +450,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 08/12: quadradinhos do Expert mais suaves (preenchimento .014, linhas .03).
 - 09/12: Expert: painel verde mais escuro (#12382A→#05170E) e aba/tracinho dourados mais saturados (#F0D18A→#B5862F).
 - 09/12: quadradinhos do Expert ainda mais apagados (preenchimento .007, linhas .016).
+- 09/12: home (index.html): subtítulo da hero trocado para "Unimos inteligência contábil, tributária, societária e patrimonial...".
