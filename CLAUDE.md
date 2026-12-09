@@ -456,3 +456,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 09/12: hero da home ganhou brilho dourado (radial quente sobre o P e reflexo suave atrás do texto), computador e celular. Para tirar: apagar o último bloco de hero-foto.css.
 - 09/12: brilho dourado da hero só no desktop (tirado do celular, que voltou ao fundo anterior).
 - 09/12: brilho dourado da hero removido também do desktop (volta ao degradê preto).
+- 09/12: prévia do link da home (WhatsApp/redes) atualizada: assets/og-home-v2.jpg 1200x630 (foto nova do P + título), og:description/description com o novo subtítulo. Nome novo de arquivo para furar o cache do WhatsApp. Gerada com scratchpad/og.html + og.mjs (Edge headless).
