@@ -41,3 +41,6 @@ html body .hero.perennia-hero .perennia-visual{background-position:right center!
   background-image:linear-gradient(90deg,rgba(7,26,18,.88) 0%,rgba(7,26,18,.6) 30%,rgba(7,26,18,.1) 55%,rgba(7,26,18,0) 100%),linear-gradient(180deg,rgba(7,26,18,.45) 0%,rgba(7,26,18,0) 22%,rgba(7,26,18,0) 75%,rgba(7,26,18,.8) 100%),url("assets/hero-predios-p.webp")!important}
 @media(max-width:700px){html body .hero.perennia-hero .perennia-visual{background-position:center bottom!important;
   background-image:linear-gradient(180deg,rgba(7,26,18,.35) 0%,rgba(7,26,18,0) 25%,rgba(7,26,18,0) 80%,#071A12 100%),url("assets/hero-predios-p-mobile.webp")!important}}
+/* 09/12: desktop com mais degradê preto sobre a foto nova */
+@media(min-width:701px){html body .hero.perennia-hero .perennia-visual{
+  background-image:linear-gradient(90deg,rgba(3,5,4,.97) 0%,rgba(3,5,4,.88) 28%,rgba(3,5,4,.55) 50%,rgba(3,5,4,.22) 75%,rgba(3,5,4,.1) 100%),linear-gradient(180deg,rgba(3,5,4,.6) 0%,rgba(3,5,4,0) 25%,rgba(3,5,4,0) 70%,rgba(7,26,18,.9) 100%),url("assets/hero-predios-p.webp")!important}}
