@@ -453,3 +453,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 09/12: home (index.html): subtítulo da hero trocado para "Unimos inteligência contábil, tributária, societária e patrimonial...".
 - 09/12: hero da home com foto nova (prédios + P dourado na fachada): assets/hero-predios-p.webp (computador, posição à direita) e assets/hero-predios-p-mobile.webp (celular, P embaixo). Regras no fim de hero-foto.css; backup do CSS anterior no scratchpad.
 - 09/12: hero da home no desktop com degradê preto mais forte (esquerda .97→.1, topo .6).
+- 09/12: hero da home ganhou brilho dourado (radial quente sobre o P e reflexo suave atrás do texto), computador e celular. Para tirar: apagar o último bloco de hero-foto.css.
