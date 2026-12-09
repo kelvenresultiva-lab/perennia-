@@ -458,3 +458,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 09/12: brilho dourado da hero removido também do desktop (volta ao degradê preto).
 - 09/12: prévia do link da home (WhatsApp/redes) atualizada: assets/og-home-v2.jpg 1200x630 (foto nova do P + título), og:description/description com o novo subtítulo. Nome novo de arquivo para furar o cache do WhatsApp. Gerada com scratchpad/og.html + og.mjs (Edge headless).
 - 09/12: TESTE cabeçalho branco em todas as páginas: public/cabecalho-branco.css ligado no fim do <head> dos 5 HTML (caixa branca, links verde-escuro, sublinhado dourado, menu do celular branco). Para voltar: tirar o link desse arquivo.
+- 09/12: cabeçalho branco desfeito a pedido (link e arquivo cabecalho-branco.css removidos); volta ao verde.
