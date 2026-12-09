@@ -448,3 +448,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 08/12: Expert no celular: texto do painel verde centralizado e 30px de folga até o selo (padding-bottom 112px).
 - 08/12: Expert ganhou fundo de quadradinhos bem leve (grade 64px em SVG com algumas células preenchidas, esmaecendo nas bordas via mask) no ::before da seção.
 - 08/12: quadradinhos do Expert mais suaves (preenchimento .014, linhas .03).
+- 09/12: Expert: painel verde mais escuro (#12382A→#05170E) e aba/tracinho dourados mais saturados (#F0D18A→#B5862F).

@@ -97,3 +97,7 @@ html body section.in-sec#expert.ex-sec:before{content:""!important;display:block
 @media(max-width:900px){
 html body section.in-sec#expert.ex-sec:before{background-size:288px 192px!important;-webkit-mask-image:radial-gradient(ellipse 90% 70% at 50% 40%,#000 30%,transparent 90%);mask-image:radial-gradient(ellipse 90% 70% at 50% 40%,#000 30%,transparent 90%)}
 }
+/* verde mais escuro e dourado mais dourado (09/12) */
+#expert .exb-panel{background:radial-gradient(rgba(243,223,177,.09) 1px,transparent 1.4px) 0 0/14px 14px,linear-gradient(120deg,#12382A 0%,#0A2519 45%,#05170E 100%)!important}
+#expert .exb:after{background:linear-gradient(160deg,#F0D18A 0%,#D9AE52 45%,#B5862F 100%)!important}
+#expert .exb-panel:before{background:linear-gradient(90deg,#F0D18A,#D9AE52)!important}
