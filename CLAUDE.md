@@ -459,3 +459,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 09/12: prévia do link da home (WhatsApp/redes) atualizada: assets/og-home-v2.jpg 1200x630 (foto nova do P + título), og:description/description com o novo subtítulo. Nome novo de arquivo para furar o cache do WhatsApp. Gerada com scratchpad/og.html + og.mjs (Edge headless).
 - 09/12: TESTE cabeçalho branco em todas as páginas: public/cabecalho-branco.css ligado no fim do <head> dos 5 HTML (caixa branca, links verde-escuro, sublinhado dourado, menu do celular branco). Para voltar: tirar o link desse arquivo.
 - 09/12: cabeçalho branco desfeito a pedido (link e arquivo cabecalho-branco.css removidos); volta ao verde.
+- 09/12: hero da home VOLTOU à foto das sócias (perennia-hero.css original). hero-foto.css agora só esconde o selo giratório; versão prédios/P dourado guardada em scratchpad/bk-hero-foto-predios-0912.css. A prévia do WhatsApp (og-home-v2.jpg) ainda usa a foto do P.
