@@ -19,3 +19,10 @@ html body .hero.perennia-hero .hero-brand-t small{margin-top:6px;font:600 11px/1
   html body .hero.perennia-hero .hero-brand-t b{font-size:22px}
   html body .hero.perennia-hero .hero-brand-t small{font-size:9.5px;letter-spacing:.2em}
 }
+/* 10/12: "Perennia" maior na logo da hero */
+html body .hero.perennia-hero .hero-brand-t b{font-size:36px}
+html body .hero.perennia-hero .hero-brand img{height:66px}
+@media(max-width:700px){
+  html body .hero.perennia-hero .hero-brand-t b{font-size:29px}
+  html body .hero.perennia-hero .hero-brand img{height:54px}
+}
