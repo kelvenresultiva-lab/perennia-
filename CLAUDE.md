@@ -464,3 +464,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 10/12: hero da home: sócias menores (desktop scale .88 com fade à esquerda/topo; celular 84% com fade nas laterais) e P dourado grande e suave atrás delas (span.ph-bigp com perennia-p.webp, opacidade .3). Selo redondo segue escondido. Backups no scratchpad (bk-*-antes-bigp).
 - 10/12: desfeito o P grande atrás das sócias e a foto menor; hero da home voltou ao estado do commit b995df0 (foto das sócias com degradê suave no celular, sem selo).
 - 10/12: hero da home: P dourado (span.ph-sidep) AO LADO das sócias, entre o texto e a foto, só em telas >=1280px; foto delas scale .88 com fade à esquerda/topo nessas telas. Abaixo de 1280 e no celular a hero fica como antes.
+- 10/12: P ao lado desfeito; hero da home de volta ao normal (foto das sócias tamanho normal, sem P/selo), igual ao commit be7cd3b.
