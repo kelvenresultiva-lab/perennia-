@@ -1,0 +1,5 @@
+/* 20/12: Sobre e Soluções sem foto na hero, só o fundo verde (pedido do cliente) */
+html body .hero.perennia-hero.hv-hero .perennia-visual,
+html body .hero.perennia-hero.hv-hero .ks-seal{display:none!important}
+@media(max-width:760px){html body .hero.perennia-hero.hv-hero .perennia-inner{margin-top:0!important;padding-top:128px!important}
+html body .hero.perennia-hero.hv-hero{padding-bottom:70px!important}}
