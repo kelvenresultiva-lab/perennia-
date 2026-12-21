@@ -477,3 +477,5 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 20/12/2026 (4): Serviços especializados, topo "Conheça cada serviço especializado": removido o bloco .sv-top-vis (selo "Excelência e tradição" + quadro verde com a Patrícia recortada). Ficou só o texto. Backup: scratchpad/bk-diag/servicos-antes-tirar-vis.html.
 
 - 20/12/2026 (5): Home, hero: faixa de números no modelo da Assis Gestão (número grande + legenda, contagem ao aparecer) abaixo de Contábil/Tributário/... : "+1.000 Empresas atendidas pela nossa assessoria" e "100% Atendimento direto com as sócias" (dados informados pelo usuário). <ul class="hero-stats"> no index.html, estilos no fim do hero-foto.css (v=2012s), contagem em hero-stats.js (respeita reduced-motion). Backups: scratchpad/bk-diag/index-antes-stats.html e hero-foto-antes-stats.css.
+
+- 20/12/2026 (6): faixa de números MOVIDA da home para a hero do Sobre (pedido: "esse design na página de sobre"). Home voltou idêntica a antes de e964880 (index.html e hero-foto.css v=1012g). Sobre: <ul class="hero-stats"> após Contábil/Tributário/..., estilos no fim do hero-verde.css (v=2012c), contagem em hero-stats.js.

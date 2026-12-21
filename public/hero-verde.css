@@ -3,3 +3,13 @@ html body .hero.perennia-hero.hv-hero .perennia-visual,
 html body .hero.perennia-hero.hv-hero .ks-seal{display:none!important}
 @media(max-width:760px){html body .hero.perennia-hero.hv-hero .perennia-inner{margin-top:0!important;padding-top:128px!important}
 html body .hero.perennia-hero.hv-hero{padding-bottom:70px!important}}
+/* 20/12: faixa de números (modelo Assis Gestão) na hero do Sobre, com contagem (hero-stats.js) */
+html body .hero.perennia-hero .hero-stats{display:flex;gap:56px;margin:34px 0 0;padding:26px 0 0;border-top:1px solid rgba(216,190,142,.28);list-style:none}
+html body .hero.perennia-hero .hero-stats li{display:flex;flex-direction:column;gap:6px;min-width:0}
+html body .hero.perennia-hero .hero-stats b{font-size:clamp(40px,3.6vw,54px);line-height:1;font-weight:600;letter-spacing:-.02em;color:#D8BE8E;font-variant-numeric:tabular-nums}
+html body .hero.perennia-hero .hero-stats b em,html body .hero.perennia-hero .hero-stats b i{font-style:normal;color:#D8BE8E;text-decoration:none;border:0}
+html body .hero.perennia-hero .hero-stats span{font-size:14px;line-height:1.4;color:rgba(243,239,230,.78);max-width:190px}
+@media(max-width:760px){html body .hero.perennia-hero .hero-stats{justify-content:center;gap:28px;margin-top:26px;padding-top:22px;text-align:center}
+html body .hero.perennia-hero .hero-stats li{align-items:center}
+html body .hero.perennia-hero .hero-stats b{font-size:38px}
+html body .hero.perennia-hero .hero-stats span{font-size:13px;max-width:150px}}
