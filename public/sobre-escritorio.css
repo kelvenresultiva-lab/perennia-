@@ -7,15 +7,17 @@ html body section.es-sec{position:relative;padding:120px 0 110px;overflow:hidden
 .es-addr{display:flex;align-items:center;gap:18px;max-width:500px;margin:26px 0 0;padding:18px 24px;border:1px solid rgba(20,56,42,.2);border-radius:12px;background:rgba(255,255,255,.7);text-align:left;font-style:normal;font-size:16px;line-height:1.5;color:#14382A}
 .es-pin{flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:10px;background:linear-gradient(150deg,#1A4632,#0F2E1F)}
 .es-pin svg{width:26px;height:26px;fill:none;stroke:#E3C98F;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.es-strip{display:grid;grid-template-columns:repeat(4,min(33vw,620px));justify-content:center;gap:16px;margin:48px 0 44px}
-.es-pic{position:relative;margin:0;height:clamp(300px,27vw,440px);border-radius:16px;overflow:hidden;background:#DCD6C6}
+.es-strip{position:relative;display:flex;gap:16px;margin:48px 0 44px;overflow-x:auto;scrollbar-width:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.es-strip::-webkit-scrollbar{display:none}
+.es-strip.es-drag{cursor:grabbing}
+.es-strip:focus-visible{outline:2px solid #B8955F;outline-offset:4px}
+.es-pic{position:relative;flex:0 0 min(33vw,620px);margin:0;transition:filter .35s;height:clamp(300px,27vw,440px);border-radius:16px;overflow:hidden;background:#DCD6C6}
 .es-pic img{display:block;width:100%;height:100%;object-fit:cover}
-.es-pic:first-child,.es-pic:last-child{filter:brightness(.62)}
+.es-loop .es-pic{filter:brightness(.62)}
+.es-loop .es-pic.es-on{filter:none}
 @media(max-width:760px){html body section.es-sec{padding:84px 0 70px}
 .es-head>p{font-size:16px}
 .es-addr{padding:16px;gap:14px;font-size:14.5px}
-.es-strip{display:flex;justify-content:flex-start;gap:12px;margin:34px 0;padding:0 20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.es-strip::-webkit-scrollbar{display:none}
+.es-strip{gap:12px;margin:34px 0;scroll-snap-type:x mandatory}
 .es-pic{flex:0 0 84%;height:300px;scroll-snap-align:center}
-.es-pic:first-child{order:2}.es-pic:last-child{order:3}
-.es-pic:first-child,.es-pic:last-child{filter:none}}
+.es-loop .es-pic{filter:none}}
