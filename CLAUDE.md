@@ -493,3 +493,5 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 20/12/2026 (12): Perennia 360°: a foto da Joana de terno dourado (assets/socia-dourado-recorte.webp) saiu da seção "Seis dimensões" (removidos figure.dm2-solo, o selo dm2-seal e o fundo mobile dm2-bgm) e virou a foto da hero, no lugar da foto do sofá; selo da hero oculto. CSS novo p360-hero-joana.css (v=2012b). Para desfazer: restaurar perennia-360.html de scratchpad/bk-coer/360-antes-joana.html e tirar o link do CSS.
 
 - 20/12/2026 (13): DESFEITO o item 12 a pedido ("voltar à hero de antes"): Perennia 360° idêntica a antes de e89698b (hero com a foto do sofá, foto da Joana de terno dourado de volta na seção "Seis dimensões"); p360-hero-joana.css apagado.
+
+- 20/12/2026 (14): Perennia 360°, seção "Seis dimensões": removida a foto da Joana de terno dourado (figure.dm2-solo, selo dm2-seal e fundo mobile dm2-bgm). Hero continua com a foto do sofá. CSS novo p360-dimensoes.css (coluna do texto com altura automática no desktop).
