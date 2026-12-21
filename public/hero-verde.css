@@ -13,10 +13,10 @@ html body .hero.perennia-hero .hero-stats span{font-size:14px;line-height:1.4;co
 html body .hero.perennia-hero .hero-stats li{align-items:center}
 html body .hero.perennia-hero .hero-stats b{font-size:38px}
 html body .hero.perennia-hero .hero-stats span{font-size:13px;max-width:150px}}
-/* 20/12: Sobre, hero centralizada no desktop */
-@media(min-width:761px){html body .hero.perennia-hero.hv-hero:not(.sl-hero) .perennia-copy{margin:0 auto!important;max-width:760px!important;width:100%;text-align:center}
-html body .hero.perennia-hero.hv-hero:not(.sl-hero) .perennia-copy p{margin-left:auto!important;margin-right:auto!important;max-width:620px!important}
-html body .hero.perennia-hero.hv-hero:not(.sl-hero) .ks-trust,
-html body .hero.perennia-hero.hv-hero:not(.sl-hero) .hero-stats{justify-content:center}
-html body .hero.perennia-hero.hv-hero:not(.sl-hero) .hero-stats li{align-items:center}
-html body .hero.perennia-hero.hv-hero:not(.sl-hero) .hero-stats span{text-align:center}}
+/* 20/12: Sobre e Soluções, hero centralizada no desktop */
+@media(min-width:761px){html body .hero.perennia-hero.hv-hero .perennia-copy{margin:0 auto!important;max-width:760px!important;width:100%;text-align:center}
+html body .hero.perennia-hero.hv-hero .perennia-copy p{margin-left:auto!important;margin-right:auto!important;max-width:620px!important}
+html body .hero.perennia-hero.hv-hero .ks-trust,
+html body .hero.perennia-hero.hv-hero .hero-stats{justify-content:center}
+html body .hero.perennia-hero.hv-hero .hero-stats li{align-items:center}
+html body .hero.perennia-hero.hv-hero .hero-stats span{text-align:center}}

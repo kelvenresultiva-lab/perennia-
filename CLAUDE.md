@@ -481,3 +481,5 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 20/12/2026 (6): faixa de números MOVIDA da home para a hero do Sobre (pedido: "esse design na página de sobre"). Home voltou idêntica a antes de e964880 (index.html e hero-foto.css v=1012g). Sobre: <ul class="hero-stats"> após Contábil/Tributário/..., estilos no fim do hero-verde.css (v=2012c), contagem em hero-stats.js.
 
 - 20/12/2026 (7): Sobre, hero verde centralizada no desktop (>=761px): selo, título, texto (max 620), botão, áreas e números ao centro. Regras no fim do hero-verde.css (v=2012d), escopo .hv-hero:not(.sl-hero) — Soluções não muda.
+
+- 20/12/2026 (8): Soluções também com a hero verde centralizada no desktop (regras do hero-verde.css agora valem para .hv-hero nas duas páginas, v=2012e).
