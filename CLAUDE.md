@@ -483,3 +483,5 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 20/12/2026 (7): Sobre, hero verde centralizada no desktop (>=761px): selo, título, texto (max 620), botão, áreas e números ao centro. Regras no fim do hero-verde.css (v=2012d), escopo .hv-hero:not(.sl-hero) — Soluções não muda.
 
 - 20/12/2026 (8): Soluções também com a hero verde centralizada no desktop (regras do hero-verde.css agora valem para .hv-hero nas duas páginas, v=2012e).
+
+- 20/12/2026 (9): heros verdes de Sobre e Soluções no formato da referência (hero do Dr. Marco Antônio, sem foto): selo e título grande à esquerda, texto; à direita os números (Sobre) ou Contábil/Tributário/... (Soluções); linha fina; embaixo "Atendimento online e presencial para todo o Brasil, com sede em Contagem – MG" à esquerda e o botão dourado à direita. Substitui a versão centralizada. Novos .hv-line e p.hv-local no HTML; grid no hero-verde.css (v=2012h). No Sobre desktop o Contábil/Tributário/... fica oculto. Backups: scratchpad/bk-diag/antes-ref-*.

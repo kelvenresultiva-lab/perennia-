@@ -13,10 +13,21 @@ html body .hero.perennia-hero .hero-stats span{font-size:14px;line-height:1.4;co
 html body .hero.perennia-hero .hero-stats li{align-items:center}
 html body .hero.perennia-hero .hero-stats b{font-size:38px}
 html body .hero.perennia-hero .hero-stats span{font-size:13px;max-width:150px}}
-/* 20/12: Sobre e Soluções, hero centralizada no desktop */
-@media(min-width:761px){html body .hero.perennia-hero.hv-hero .perennia-copy{margin:0 auto!important;max-width:760px!important;width:100%;text-align:center}
-html body .hero.perennia-hero.hv-hero .perennia-copy p{margin-left:auto!important;margin-right:auto!important;max-width:620px!important}
-html body .hero.perennia-hero.hv-hero .ks-trust,
-html body .hero.perennia-hero.hv-hero .hero-stats{justify-content:center}
-html body .hero.perennia-hero.hv-hero .hero-stats li{align-items:center}
-html body .hero.perennia-hero.hv-hero .hero-stats span{text-align:center}}
+/* 20/12: heros verdes (Sobre e Soluções) no formato da referência: texto à esquerda, linha fina, local à esquerda e botão à direita */
+html body .hero.perennia-hero.hv-hero .hv-line{display:block;height:1px;background:rgba(243,239,230,.32)}
+html body .hero.perennia-hero.hv-hero .hv-local{margin:0;font-size:17px;line-height:1.45;color:rgba(243,239,230,.9)}
+html body .hero.perennia-hero.hv-hero .hv-local b{font-weight:600;color:#E3C98F;white-space:nowrap}
+@media(min-width:761px){
+html body .hero.perennia-hero.hv-hero .perennia-copy{display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:'k k' 'h h' 'p side' 'line line' 'loc cta';column-gap:48px;align-items:end;max-width:1160px!important;width:100%;margin:0 auto!important;text-align:left}
+html body .hero.perennia-hero.hv-hero .perennia-copy>.ks-kicker{grid-area:k;justify-self:start;align-self:start}
+html body .hero.perennia-hero.hv-hero .perennia-copy>h1{grid-area:h;font-size:clamp(48px,5vw,74px)!important;line-height:1.04!important;max-width:900px}
+html body .hero.perennia-hero.hv-hero .perennia-copy>p:not(.hv-local){grid-area:p;max-width:520px!important;margin:22px 0 0!important}
+html body .hero.perennia-hero.hv-hero .hv-line{grid-area:line;margin:46px 0 30px}
+html body .hero.perennia-hero.hv-hero .hv-local{grid-area:loc;align-self:center}
+html body .hero.perennia-hero.hv-hero .perennia-cta{grid-area:cta;margin:0!important;align-self:center}
+html body .hero.perennia-hero.hv-hero .hero-stats,html body .hero.perennia-hero.hv-hero.sl-hero .ks-trust{grid-area:side;align-self:end;justify-self:end;margin:0!important;padding:0!important;border:0!important}
+html body .hero.perennia-hero.hv-hero:not(.sl-hero) .ks-trust{display:none!important}
+html body .hero.perennia-hero.hv-hero .hero-stats{gap:44px;margin-top:34px!important}
+html body .hero.perennia-hero.hv-hero .hero-stats li{align-items:flex-start}}
+@media(max-width:760px){html body .hero.perennia-hero.hv-hero .hv-line{width:100%;margin:26px 0 20px}
+html body .hero.perennia-hero.hv-hero .hv-local{text-align:center;margin-bottom:22px;font-size:15px}}
