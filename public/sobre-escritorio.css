@@ -8,11 +8,11 @@ html body section.es-sec{position:relative;padding:120px 0 110px;overflow:hidden
 .es-pin{flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:10px;background:linear-gradient(150deg,#1A4632,#0F2E1F)}
 .es-pin svg{width:26px;height:26px;fill:none;stroke:#E3C98F;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .es-strip{display:grid;grid-template-columns:repeat(4,min(33vw,620px));justify-content:center;gap:16px;margin:48px 0 44px}
-.es-pic{position:relative;margin:0;height:clamp(300px,27vw,440px);border-radius:16px;overflow:hidden;background:#DCD6C6;cursor:pointer}
-.es-pic iframe{display:block;width:100%;height:100%;border:0;pointer-events:none}
-.es-pic.on iframe{pointer-events:auto}
+.es-pic{position:relative;margin:0;height:clamp(300px,27vw,440px);border-radius:16px;overflow:hidden;background:#DCD6C6}
+.es-pic img{display:block;width:100%;height:100%;object-fit:cover}
 .es-pic:first-child,.es-pic:last-child{filter:brightness(.62)}
-.es-pic.on{filter:none}
+.es-cred{margin:22px 0 0;padding:0 24px;font-size:11.5px;color:#6B776F}
+.es-cred a{color:inherit;text-decoration:underline}
 @media(max-width:760px){html body section.es-sec{padding:84px 0 70px}
 .es-head>p{font-size:16px}
 .es-addr{padding:16px;gap:14px;font-size:14.5px}
