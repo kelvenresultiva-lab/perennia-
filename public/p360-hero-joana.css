@@ -1,6 +1,0 @@
-/* 20/12: foto da Joana de terno dourado (recorte) saiu da seção "Seis dimensões" e foi para a hero da 360, no lugar da foto do sofá */
-html body .p3-hero.sb2-hero:not(.sv-hero) .perennia-visual{background-image:url("assets/socia-dourado-recorte.webp")!important;background-size:auto 86%!important;background-position:right 10% bottom!important;background-repeat:no-repeat!important}
-html body .p3-hero.sb2-hero:not(.sv-hero) .perennia-visual::before,html body .p3-hero.sb2-hero:not(.sv-hero) .perennia-visual::after{display:none!important}
-html body .p3-hero.sb2-hero:not(.sv-hero) .ks-seal{display:none!important}
-@media(min-width:901px){.dm2-left{height:auto!important;min-height:0!important}}
-@media(max-width:700px){html body .p3-hero.sb2-hero:not(.sv-hero) .perennia-visual{background-image:url("assets/socia-dourado-recorte.webp")!important;background-size:auto 88%!important;background-position:center bottom!important}}
