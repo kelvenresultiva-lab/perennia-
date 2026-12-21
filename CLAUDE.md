@@ -475,3 +475,5 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 20/12/2026 (3): Sobre e Soluções sem foto na hero, só fundo verde. Novo hero-verde.css (v=2012b) + classe hv-hero na section: esconde .perennia-visual e o selo; no celular tira o margin-top -34 e põe padding-top 128 para o título não ficar sob o cabeçalho. Para desfazer: remover a classe hv-hero e o link do CSS nas duas páginas.
 
 - 20/12/2026 (4): Serviços especializados, topo "Conheça cada serviço especializado": removido o bloco .sv-top-vis (selo "Excelência e tradição" + quadro verde com a Patrícia recortada). Ficou só o texto. Backup: scratchpad/bk-diag/servicos-antes-tirar-vis.html.
+
+- 20/12/2026 (5): Home, hero: faixa de números no modelo da Assis Gestão (número grande + legenda, contagem ao aparecer) abaixo de Contábil/Tributário/... : "+1.000 Empresas atendidas pela nossa assessoria" e "100% Atendimento direto com as sócias" (dados informados pelo usuário). <ul class="hero-stats"> no index.html, estilos no fim do hero-foto.css (v=2012s), contagem em hero-stats.js (respeita reduced-motion). Backups: scratchpad/bk-diag/index-antes-stats.html e hero-foto-antes-stats.css.
