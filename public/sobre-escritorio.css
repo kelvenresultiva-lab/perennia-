@@ -11,8 +11,6 @@ html body section.es-sec{position:relative;padding:120px 0 110px;overflow:hidden
 .es-pic{position:relative;margin:0;height:clamp(300px,27vw,440px);border-radius:16px;overflow:hidden;background:#DCD6C6}
 .es-pic img{display:block;width:100%;height:100%;object-fit:cover}
 .es-pic:first-child,.es-pic:last-child{filter:brightness(.62)}
-.es-cred{margin:22px 0 0;padding:0 24px;font-size:11.5px;color:#6B776F}
-.es-cred a{color:inherit;text-decoration:underline}
 @media(max-width:760px){html body section.es-sec{padding:84px 0 70px}
 .es-head>p{font-size:16px}
 .es-addr{padding:16px;gap:14px;font-size:14.5px}

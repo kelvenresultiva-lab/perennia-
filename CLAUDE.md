@@ -501,3 +501,5 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 21/12/2026 (2): Sobre, Nosso escritório: os 4 quadros agora são só o prédio em ângulos diferentes (esquerda, direita, fachada de frente, entrada com letreiro), todos Street View incorporado. Saíram a praça e o mapa (o botão continua abrindo o Google Maps).
 
 - 21/12/2026 (3): Sobre, Nosso escritório: Street View trocado por 4 fotos sem botões (assets/escritorio-esquerda, -frente, -entrada, -direita.jpg). Origem: Mapillary, kaart_1 para Kaart, 22/05/2021, licença CC BY-SA 4.0; a linha de crédito .es-cred é OBRIGATÓRIA enquanto essas fotos estiverem no ar. Lente corrigida e recortadas. CSS sobre-escritorio.css v=2112b. Se vierem fotos próprias da cliente, trocar os arquivos e tirar o crédito.
+
+- 21/12/2026 (4): Sobre, Nosso escritório: as 4 fotos agora são as enviadas pelo usuário (assets/escritorio-predio-1 a 4.webp; parecem geradas/melhoradas por IA a partir do prédio real). As fotos do Mapillary e a linha de crédito .es-cred saíram juntas. CSS v=2112c. Backup: scratchpad/bk-coer/sobre-mapillary.html.
