@@ -509,3 +509,11 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 21/12/2026 (6): Sobre: Nosso escritório com fundo branco; Perguntas frequentes com fundo verde (barras brancas, texto verde); rodapé branco usando a classe já existente ks-footer-cream com fundo #fff. Só na Sobre; as outras páginas seguem com rodapé verde. Regras no fim de sobre-escritorio.css (v=2112e). Backup: scratchpad/bk-coer/sobre-antes-cores.html.
 
 - **21/12/2026 (Sobre):** removido, a pedido do usuário, o card final "Ficou alguma dúvida? / Ainda está com dúvidas sobre a gestão da sua empresa?" (seção #fale-conosco). As perguntas vão direto para o rodapé branco; a setinha do FAQ aponta para #contatos.
+
+- **21/12/2026 (otimizações do PDF da Joana):** estilos novos só em novas.css (prefixo nx-).
+  - Rodapé de todas as páginas: CNPJ 44.002.888/0001-77 (informado pela Joana em 09/12), Política de Privacidade, Reforma Tributária e Perennia Insights.
+  - Inicial: seções #desafios (6 cartões que levam às soluções) e #reforma (faixa verde), entre o vídeo e o Perennia 360°.
+  - Páginas novas: reforma-tributaria.html, insights.html, 3 artigos insights-*.html e politica-de-privacidade.html. Textos técnicos e jurídicos precisam da revisão da Joana. Não citar alíquota da CBS nem data do split payment sem fonte oficial.
+  - perennia-360.html: Mapa Perennia 360° visual, marcado como exemplo ilustrativo.
+  - SEO: canonical, dados estruturados, sitemap.xml e robots.txt, todos com perenniaconsultoria.vercel.app. Ao ligar o perennia.com.br, trocar esse endereço em todos os .html, no sitemap.xml e no robots.txt.
+  - medicao.js: medição de contatos desligada até preencher GA4_ID; com o ID, pede autorização e registra o evento contato_whatsapp.
