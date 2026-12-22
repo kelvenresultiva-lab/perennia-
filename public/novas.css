@@ -91,3 +91,7 @@ html body .hero.perennia-hero.hv-hero.nx-hero .ks-trust{display:none!important}
 @media(min-width:701px){.nx-g2{grid-template-columns:1fr 1fr}}
 html body section.nx-ref{padding-bottom:170px}@media(max-width:700px){html body section.nx-ref{padding-bottom:84px}}
 html body .nx-hero a.perennia-cta{text-decoration:none!important}
+/* 22/12: inicial no celular, desafios e faixa da Reforma centralizados */
+@media(max-width:700px){#desafios .nx-card{align-items:center;text-align:center}#desafios .nx-go{justify-content:center}
+#reforma .nx-list{text-align:center}#reforma .nx-list li{justify-content:center;text-wrap:balance}#reforma .nx-list li:before{display:none}
+#reforma .nx-btn{position:relative;justify-content:center;padding:0 58px}#reforma .nx-btn i{position:absolute;right:12px;top:50%;transform:translateY(-50%)}}

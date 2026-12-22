@@ -517,3 +517,5 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
   - perennia-360.html: Mapa Perennia 360° visual, marcado como exemplo ilustrativo.
   - SEO: canonical, dados estruturados, sitemap.xml e robots.txt, todos com perenniaconsultoria.vercel.app. Ao ligar o perennia.com.br, trocar esse endereço em todos os .html, no sitemap.xml e no robots.txt.
   - medicao.js: medição de contatos desligada até preencher GA4_ID; com o ID, pede autorização e registra o evento contato_whatsapp.
+
+- **22/12/2026 (inicial, celular):** seções #desafios e #reforma centralizadas até 700px (fim do novas.css). O computador não mudou.
