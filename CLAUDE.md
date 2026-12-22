@@ -507,3 +507,5 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 21/12/2026 (5): Sobre, Nosso escritório: a faixa de fotos rola para os lados em volta contínua. Computador: arrastar com o mouse, clicar na foto escura da ponta, trackpad ou setas do teclado (par de fotos centralizado). Celular: deslizar (uma foto centralizada). Novo sobre-escritorio.js (clona as fotos antes e depois); CSS e JS v=2112d. Backup: scratchpad/bk-coer/sobre-antes-rolar.html.
 
 - 21/12/2026 (6): Sobre: Nosso escritório com fundo branco; Perguntas frequentes com fundo verde (barras brancas, texto verde); rodapé branco usando a classe já existente ks-footer-cream com fundo #fff. Só na Sobre; as outras páginas seguem com rodapé verde. Regras no fim de sobre-escritorio.css (v=2112e). Backup: scratchpad/bk-coer/sobre-antes-cores.html.
+
+- **21/12/2026 (Sobre):** removido, a pedido do usuário, o card final "Ficou alguma dúvida? / Ainda está com dúvidas sobre a gestão da sua empresa?" (seção #fale-conosco). As perguntas vão direto para o rodapé branco; a setinha do FAQ aponta para #contatos.
