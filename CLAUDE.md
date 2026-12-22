@@ -521,3 +521,7 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - **22/12/2026 (inicial, celular):** seções #desafios e #reforma centralizadas até 700px (fim do novas.css). O computador não mudou.
 
 - **22/12/2026 (inicial):** faixa verde da Reforma (#reforma) removida, o usuário não gostou do design. A página reforma-tributaria.html continua, com acesso pelo cartão dos desafios, por Serviços e pelo rodapé.
+
+- **22/12/2026 (Hostinger):** site no ar em https://perenniaconsultoria.com.br (public_html, envio manual por zip). Lá, canonical, sitemap, robots e prévias usam esse domínio; aqui e na Vercel ainda usam perenniaconsultoria.vercel.app. O push no GitHub não atualiza a Hostinger.
+
+- **22/12/2026 (endereços sem .html na Hostinger):** em perenniaconsultoria.com.br as páginas abrem como /sobre, /solucoes, /insights etc.; os antigos com .html redirecionam (301). Os arquivos em public/ continuam com .html. Para atualizar a Hostinger: `node empacotar-hostinger.mjs <pasta-nova>`, zipar o conteúdo da pasta (com o .htaccess) e, em public_html, Extrair para → "Aqui, atualizando arquivos existentes".
