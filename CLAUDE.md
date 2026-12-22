@@ -519,3 +519,5 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
   - medicao.js: medição de contatos desligada até preencher GA4_ID; com o ID, pede autorização e registra o evento contato_whatsapp.
 
 - **22/12/2026 (inicial, celular):** seções #desafios e #reforma centralizadas até 700px (fim do novas.css). O computador não mudou.
+
+- **22/12/2026 (inicial):** faixa verde da Reforma (#reforma) removida, o usuário não gostou do design. A página reforma-tributaria.html continua, com acesso pelo cartão dos desafios, por Serviços e pelo rodapé.
