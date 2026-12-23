@@ -224,3 +224,5 @@ html body .ks-nav,html:not(.ks-rolou) body .ks-nav,html.ks-rolou body .ks-nav{pa
 /* 08/12: conteúdo das heros alinhado à caixa do cabeçalho — texto começa na mesma linha do P e termina na mesma linha do fim do menu */
 @media(min-width:901px){html body .hero.perennia-hero .perennia-inner{width:min(1240px,calc(100% - 48px))!important;max-width:none!important;margin-left:auto!important;margin-right:auto!important;padding-left:30px!important;padding-right:28px!important;box-sizing:border-box!important}}
 @media(min-width:701px) and (max-width:900px){html body .hero.perennia-hero .perennia-inner{width:calc(100% - 20px)!important;max-width:none!important;margin-left:auto!important;margin-right:auto!important;padding-left:16px!important;padding-right:16px!important;box-sizing:border-box!important}}
+/* 23/12: menu com Blog, Newsletter e Área VIP */
+@media(min-width:901px){html body .ks-nav-links a{white-space:nowrap}}

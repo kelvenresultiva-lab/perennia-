@@ -209,3 +209,7 @@ html body .ks-btn .ks-cta-icon,html body .perennia-cta .ks-cta-icon,html body a.
 
 /* 25/11: na foto da Sobre o selo (top 20%) cobria o rosto da sócia de amarelo: no computador ele desce para a parte de baixo da foto */
 @media(min-width:701px){.sb2-hero .ks-seal{top:auto!important;bottom:12%!important}}
+/* 23/12: "Nosso legado" acima dos números */
+html body .hero.perennia-hero.hv-hero .hero-stats-b{grid-area:side;align-self:center;justify-self:stretch}
+html body .hero.perennia-hero .hs-t{margin:0 0 22px!important;padding:0!important;font-size:13px!important;line-height:1.3!important;font-weight:600!important;letter-spacing:.2em!important;text-transform:uppercase;color:#E3CC99!important;max-width:none!important}
+@media(max-width:760px){html body .hero.perennia-hero.hv-hero .hero-stats-b{width:100%;margin-top:28px;padding-top:26px;border-top:1px solid rgba(216,190,142,.28);text-align:center}html body .hero.perennia-hero.hv-hero .hero-stats-b .hero-stats{margin-top:0!important;padding-top:0!important;border-top:0!important;gap:12px!important}html body .hero.perennia-hero.hv-hero .hero-stats-b .hero-stats li{flex:1 1 0}html body .hero.perennia-hero.hv-hero .hero-stats-b .hero-stats b{font-size:clamp(25px,7.6vw,32px)!important;white-space:nowrap}}

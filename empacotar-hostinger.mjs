@@ -5,6 +5,7 @@ import fs from 'node:fs';import {createHash} from 'node:crypto';import path from
 const DE=path.join(path.dirname(fileURLToPath(import.meta.url)),'public');const PARA=process.argv[2];
 if(!PARA||fs.existsSync(PARA))throw new Error('Informe uma pasta de saída que ainda não exista.');
 fs.cpSync(DE,PARA,{recursive:true});
+fs.cpSync(path.join(DE,'..','hostinger'),PARA,{recursive:true}); // arquivos que só funcionam na Hostinger (newsletter.php)
 const N='https://perenniaconsultoria.com.br/';
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 const paginas=fs.readdirSync(PARA).filter(f=>f.endsWith('.html')).map(f=>f.slice(0,-5)).sort((a,b)=>b.length-a.length);

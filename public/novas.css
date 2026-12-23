@@ -97,3 +97,34 @@ html body .nx-hero a.perennia-cta{text-decoration:none!important}
 #reforma .nx-btn{position:relative;justify-content:center;padding:0 58px}#reforma .nx-btn i{position:absolute;right:12px;top:50%;transform:translateY(-50%)}}
 /* 22/12: faixa da Reforma removida da inicial; respiro entre os desafios e o cartão do 360° */
 html body #desafios.nx-sec{padding-bottom:150px}@media(max-width:700px){html body #desafios.nx-sec{padding-bottom:80px}}
+/* 23/12: blog da Joana (tabelas, destaques, infográficos, PDF) e newsletter */
+.nx-art h3{margin:32px 0 10px;font:500 21px/1.3 "Rethink Sans",Arial,sans-serif;color:#1F5A3E}
+.nx-art .nx-dest{margin:28px 0;padding:4px 0 4px 22px;border-left:3px solid #C9A86A;font-size:1.1em;line-height:1.5;font-weight:500;color:#14301F}
+.nx-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 34px;padding:0 0 20px;border-bottom:1px solid rgba(15,46,31,.14);font-size:14.5px;color:#5B6B61}
+.nx-art a.nx-pdf{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;border:1px solid #B8955F;border-radius:8px;font-size:14.5px;font-weight:600;color:#14382A;text-decoration:none;transition:background .2s}
+.nx-art a.nx-pdf:hover{background:#F7F1E4}.nx-pdf svg{width:18px;height:18px;fill:none;stroke:#8C6B3C;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nx-tb{margin:24px 0 28px;overflow-x:auto;border:1px solid rgba(15,46,31,.14);border-radius:12px;background:#fff}
+.nx-tb table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.45;color:#2C4035}.nx-tb.w table{min-width:560px}
+.nx-tb th,.nx-tb td{padding:13px 16px;text-align:left;vertical-align:top}
+.nx-tb thead th{background:#14382A;color:#F3EFE6;font-size:14px;font-weight:600}
+.nx-tb tbody th{font-weight:500;color:#14301F}.nx-tb tbody tr+tr{border-top:1px solid rgba(15,46,31,.1)}.nx-tb .n{text-align:right;font-variant-numeric:tabular-nums}.nx-tb td.n{white-space:nowrap}
+.nx-inf{margin:30px 0;padding:30px 28px;border:1px solid rgba(184,149,95,.45);border-radius:16px;background:#FCFBF7}
+.nx-art .nx-inf h3{margin:0 0 6px;color:#14301F}.nx-inf p{margin:0 0 18px;font-size:15.5px;line-height:1.5}
+.nx-inf figcaption{margin-top:18px;font-size:14px;line-height:1.5;color:#5B6B61}
+.nx-bar{margin:0 0 16px}.nx-bar p{display:flex;justify-content:space-between;gap:12px;margin:0 0 6px}.nx-bar b{font-weight:600;color:#14301F}
+.nx-bar i{display:block;height:20px;border-radius:5px;background:#ECE8DD;overflow:hidden}.nx-bar u{display:block;height:100%;border-radius:5px}.nx-bar small,.nx-duo small{display:block;margin-top:5px;font-size:14px;color:#5B6B61}
+.nx-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px;padding-top:12px;border-top:1px solid rgba(15,46,31,.14)}.nx-duo b{display:block;font-size:25px;line-height:1.3;font-weight:600;color:#14301F}.nx-duo .o{color:#8C6B3C}
+.nx-pilha{display:flex;height:32px;border-radius:5px;overflow:hidden}
+.nx-art .nx-leg{margin:16px 0 0;padding:0;list-style:none}.nx-leg li{display:flex;justify-content:space-between;gap:12px;font-size:15.5px;line-height:1.5}.nx-leg b{font-weight:600;color:#14301F;white-space:nowrap}.nx-leg u{display:inline-block;width:11px;height:11px;margin-right:10px;border-radius:3px}
+@media(min-width:761px){html body .hero.perennia-hero.hv-hero.nx-hero-l .perennia-copy>h1{font-size:clamp(34px,3.5vw,50px)!important;line-height:1.12!important}}
+@media(max-width:760px){html body .hero.perennia-hero.hv-hero.nx-hero-l .perennia-copy>h1{font-size:clamp(27px,7.6vw,34px)!important;line-height:1.16!important}}
+section.nx-news{scroll-margin-top:90px}
+.nx-form{display:grid;gap:16px}
+.nx-form label{display:grid;gap:7px;font-size:14.5px;font-weight:500;color:#F3EFE6}.nx-form small{font-size:13px;font-weight:400;color:rgba(237,230,214,.75)}
+.nx-form input[type=email],.nx-form input[type=tel],.nx-form input[type=text]{width:100%;min-height:52px;padding:0 16px;border:1px solid rgba(216,190,142,.5);border-radius:9px;background:#F8F5EE;color:#14301F;font:400 16px "Rethink Sans",Arial,sans-serif}
+.nx-form input:focus-visible{outline:2px solid #E3CC99;outline-offset:2px}
+.nx-form .nx-ok{display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.5;font-weight:400;text-align:left}.nx-form .nx-ok input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:#C9A86A}.nx-form .nx-ok a{color:#E6CF9E}
+.nx-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.nx-form .nx-btn{margin-top:4px;border:0;cursor:pointer;font-family:inherit;justify-content:space-between}.nx-form .nx-btn:disabled{opacity:.6;cursor:default}
+.nx-form .nx-msg{margin:0;font-size:15px;line-height:1.5;color:#F3EFE6}.nx-form .nx-msg:empty{display:none}.nx-form .nx-msg.e{color:#FFD2C2}
+@media(max-width:700px){.nx-form label{text-align:left}.nx-tb table{font-size:14.5px}.nx-tb th,.nx-tb td{padding:11px 12px}.nx-inf{padding:24px 18px}.nx-top{justify-content:center;text-align:center;flex-direction:column}}
