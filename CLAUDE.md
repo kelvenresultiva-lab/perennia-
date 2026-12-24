@@ -545,3 +545,7 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - Capas em `public/assets/blog/<slug>.jpg` (900x600), feitas só com fotos que o site já tinha (8 dos serviços, 3 das sócias). A mesma foto vai no cartão (`span.nx-foto`), no começo do artigo (`figure.nx-capa`), na prévia do link (og:image) e nos dados do Google.
 - Celular: no blog, um cartão grande a cada cinco e os outros com a foto ao lado; cartões sem link (Área VIP e Reforma) centralizados; títulos das heros sem palavra solta; seta de voltar à direita no blog e nos artigos. Tudo no fim de `novas.css` (v=2412b).
 - Painel: "Foto da capa" com a galeria de `assets/blog` ou foto enviada (vira JPG 1200x800 em `painel-perennia/fotos/`, servida em `/artigo-foto/perennia-<slug>.jpg`). Sem escolha, usa a capa de um artigo do mesmo tema. Foto nova na galeria: basta colocar um JPG em `assets/blog/`.
+
+## Capas do blog por tema (24/12/2026)
+- As 11 capas de `public/assets/blog/` agora mostram o assunto de cada artigo (Congresso, fábrica, relógio, calendário, etiquetas, moedas, balança, gráficos, reais, donos de negócio, três gerações). São da Unsplash (licença gratuita, uso comercial), aprovadas pelo cliente antes de baixar. Mesmos nomes de arquivo, 900x600.
+- O enquadramento de cada foto no celular fica no fim de `novas.css` (v=2412c), por `img[src*="..."]`. Artigo novo: escolher foto do TEMA do artigo, não foto genérica de escritório.

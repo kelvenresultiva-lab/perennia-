@@ -168,3 +168,6 @@ html body .nx-hero .perennia-copy>p{text-wrap:balance}html body .nx-hero-l .pere
 html body:has(.nx-art) .pp-home,html body:has(.nx-foto) .pp-home{left:auto;right:14px}
 }
 @media(max-width:700px){html body #desafios.nx-sec{padding-top:14px}#trajetoria h3{text-wrap:balance}#trajetoria p{text-wrap:pretty}}
+/* 24/12: enquadramento das capas por tema */
+.nx-foto img[src*="sucessao-empresarial"],.nx-capa img[src*="sucessao-empresarial"],.nx-foto img[src*="simples-nacional-hibrido"],.nx-capa img[src*="simples-nacional-hibrido"]{object-position:50% 12%}
+@media(max-width:700px){.nx-foto img[src*="custo-de-um-empregado"]{object-position:27% 50%}.nx-foto img[src*="simples-nacional-hibrido"]{object-position:22% 12%}.nx-foto img[src*="formacao-de-precos"]{object-position:44% 50%}.nx-foto img[src*="lucro-presumido-majoracao"]{object-position:92% 50%}}
