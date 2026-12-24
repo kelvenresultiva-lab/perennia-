@@ -5,7 +5,7 @@ import fs from 'node:fs';import {createHash} from 'node:crypto';import path from
 const DE=path.join(path.dirname(fileURLToPath(import.meta.url)),'public');const PARA=process.argv[2];
 if(!PARA||fs.existsSync(PARA))throw new Error('Informe uma pasta de saída que ainda não exista.');
 fs.cpSync(DE,PARA,{recursive:true});
-fs.cpSync(path.join(DE,'..','hostinger'),PARA,{recursive:true}); // arquivos que só funcionam na Hostinger (newsletter.php)
+fs.cpSync(path.join(DE,'..','hostinger'),PARA,{recursive:true}); // arquivos que só funcionam na Hostinger (newsletter.php, blog.php e painel/)
 const N='https://perenniaconsultoria.com.br/';
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 const paginas=fs.readdirSync(PARA).filter(f=>f.endsWith('.html')).map(f=>f.slice(0,-5)).sort((a,b)=>b.length-a.length);
@@ -44,7 +44,7 @@ for(const f of fs.readdirSync(PARA).filter(f=>f.endsWith('.css')&&!usados.has(f)
 // ---------- segurança ----------
 const CSP=["default-src 'self'","script-src 'self' "+[...inline].join(' ')+" https://www.googletagmanager.com","style-src 'self' 'unsafe-inline'","img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com","font-src 'self'","connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com","object-src 'none'","base-uri 'self'","form-action 'self'","frame-ancestors 'self'","upgrade-insecure-requests"].join('; ');
 fs.writeFileSync(path.join(PARA,'.htaccess'),`Options -Indexes -MultiViews
-DirectoryIndex index.html
+DirectoryIndex index.html index.php
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\\.(.+)$ [NC]
@@ -54,6 +54,11 @@ RewriteCond %{THE_REQUEST} \\s/index\\.html[\\s?]
 RewriteRule ^index\\.html$ / [R=301,L]
 RewriteCond %{THE_REQUEST} \\s/[^/?\\s]+\\.html[\\s?]
 RewriteRule ^([^/]+)\\.html$ /$1 [R=301,L]
+# blog: junta os artigos do site com os publicados no painel
+RewriteRule ^insights$ blog.php [L]
+RewriteRule ^insights-([a-z0-9-]+)$ blog.php?a=$1 [L]
+RewriteRule ^artigo-pdf/perennia-([a-z0-9-]+)\\.pdf$ blog.php?pdf=$1 [L]
+RewriteRule ^sitemap\\.xml$ blog.php?mapa=1 [L]
 # /sobre abre sobre.html
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{DOCUMENT_ROOT}/$1.html -f
