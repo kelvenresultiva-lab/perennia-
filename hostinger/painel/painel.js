@@ -27,6 +27,8 @@
     if (ed.textContent.trim() && !confirm('Trocar o texto atual pelo do Word?')) return; diz('Lendo o Word…'); trava(true);
     try { const d = new FormData(); d.set('acao', 'word'); d.set('word', a); const r = await env(d); if (!r.ok) diz(r.erro, true); else { ed.innerHTML = r.corpo; if (r.titulo && !f.elements.titulo.value) f.elements.titulo.value = r.titulo; suja(); diz('Texto do Word carregado. Confira antes de publicar.' + (r.imagens ? ' As imagens do Word não vieram.' : '')) } } catch { diz('Não consegui ler o arquivo. Confira a internet e tente de novo.', true) } trava(false) });
   q('label[for=word]').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); q('#word').click() } });
+  const fe = f.elements.foto_env, fp = q('#fp'); fe.addEventListener('change', () => { const a = fe.files[0]; fp.hidden = true; if (!a) return; f.querySelectorAll('.ga input').forEach(i => { i.checked = false }); const l = new FileReader(); l.onload = () => { fp.src = l.result; fp.hidden = false }; l.readAsDataURL(a) });
+  q('.ga').addEventListener('change', () => { fe.value = ''; fp.hidden = true });
   f.addEventListener('submit', e => { corpo.value = ed.innerHTML; if (e.submitter?.value !== 'previa') e.preventDefault() });
   f.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', async () => {
     if (!f.elements.titulo.value.trim()) { diz('Escreva o título.', true); f.elements.titulo.focus(); return }

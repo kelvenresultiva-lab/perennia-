@@ -540,3 +540,8 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - Primeiro acesso ou perda de todos os acessos: link único em `painel-perennia/convite.txt` (vale 7 dias). Se vencer sem uso, apagar `convite.txt` e abrir o painel gera outro.
 - `blog.php` entrega o blog, os artigos, os PDFs do painel e o sitemap. Artigo editado no painel vale por cima do `insights-<slug>.html`: antes de mudar um artigo no código, ver se ele já foi editado lá.
 - O modelo dos artigos novos sai de `insights-planejamento-empresarial-2027.html` e `insights.html`: se mudar a estrutura dessas páginas, testar o painel de novo.
+
+## Blog com fotos e textos no celular (24/12/2026)
+- Capas em `public/assets/blog/<slug>.jpg` (900x600), feitas só com fotos que o site já tinha (8 dos serviços, 3 das sócias). A mesma foto vai no cartão (`span.nx-foto`), no começo do artigo (`figure.nx-capa`), na prévia do link (og:image) e nos dados do Google.
+- Celular: no blog, um cartão grande a cada cinco e os outros com a foto ao lado; cartões sem link (Área VIP e Reforma) centralizados; títulos das heros sem palavra solta; seta de voltar à direita no blog e nos artigos. Tudo no fim de `novas.css` (v=2412b).
+- Painel: "Foto da capa" com a galeria de `assets/blog` ou foto enviada (vira JPG 1200x800 em `painel-perennia/fotos/`, servida em `/artigo-foto/perennia-<slug>.jpg`). Sem escolha, usa a capa de um artigo do mesmo tema. Foto nova na galeria: basta colocar um JPG em `assets/blog/`.

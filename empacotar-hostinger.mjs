@@ -58,6 +58,7 @@ RewriteRule ^([^/]+)\\.html$ /$1 [R=301,L]
 RewriteRule ^insights$ blog.php [L]
 RewriteRule ^insights-([a-z0-9-]+)$ blog.php?a=$1 [L]
 RewriteRule ^artigo-pdf/perennia-([a-z0-9-]+)\\.pdf$ blog.php?pdf=$1 [L]
+RewriteRule ^artigo-foto/perennia-([a-z0-9-]+)\\.jpg$ blog.php?foto=$1 [L]
 RewriteRule ^sitemap\\.xml$ blog.php?mapa=1 [L]
 # /sobre abre sobre.html
 RewriteCond %{REQUEST_FILENAME} !-d

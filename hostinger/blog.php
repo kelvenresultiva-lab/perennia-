@@ -12,6 +12,11 @@ if ($pdf !== '') {
   $a = artigo($pdf); if (!$a || $a['fixo'] || $a['status'] !== 'publicado' || !is_file(arq_pdf($pdf))) $nada();
   header('Content-Type: application/pdf'); header('Content-Length: ' . filesize(arq_pdf($pdf))); header('Content-Disposition: inline; filename="perennia-' . $pdf . '.pdf"'); readfile(arq_pdf($pdf)); exit;
 }
+$foto = is_string($_GET['foto'] ?? null) ? $_GET['foto'] : '';
+if ($foto !== '') {
+  $a = artigo($foto); if (!$a || $a['fixo'] || $a['status'] !== 'publicado' || !is_file(arq_foto($foto))) $nada();
+  header('Cache-Control: public, max-age=31536000'); header('Content-Type: image/jpeg'); header('Content-Length: ' . filesize(arq_foto($foto))); readfile(arq_foto($foto)); exit;
+}
 if ($s !== '') {
   if (!slug_ok($s)) $nada(); $j = ler_json(arq_json($s));
   if ($j && ($j['status'] ?? '') !== 'publicado') $nada();
