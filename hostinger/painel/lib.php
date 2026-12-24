@@ -178,9 +178,14 @@ function prepara_foto(string $arq): string {
 // ---------- páginas ----------
 function troca(string $re, string $novo, string $h): string { $r = preg_replace_callback($re, fn() => $novo, $h, 1, $n); if ($r === null || !$n) throw new RuntimeException('Modelo mudou: ' . $re); return $r; }
 function icone(string $tema): string { foreach (cartoes_fixos() as $c) if (txt(acha('~<small>(.*?)</small>~s', $c)) === $tema && ($i = acha('~<svg viewBox="0 0 24 24">(.*?)</svg>~s', $c))) return $i; return '<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>'; }
+function minutos(array $a): int { return max(1, (int)round(count(preg_split('/\s+/u', txt(str_replace('<', ' <', $a['corpo']))) ?: []) / 200)); }
+function linha_meta(array $a): string { // autor, data curta e tempo de leitura, igual aos cartões do site
+  $m = ['jan.','fev.','mar.','abr.','mai.','jun.','jul.','ago.','set.','out.','nov.','dez.']; [$y, $b, $c] = array_map('intval', explode('-', $a['data']));
+  return '<span class="nx-meta"><b>' . e($a['autor']) . '</b><time datetime="' . e($a['data']) . '">' . "$c {$m[$b - 1]} $y" . '</time><span>' . minutos($a) . ' min de leitura</span></span>';
+}
 function cartao(array $a): string {
   if (!empty($a['fixo']) && isset(cartoes_fixos()[$a['slug']])) return cartoes_fixos()[$a['slug']];
-  return '<a class="nx-card" href="insights-' . $a['slug'] . '">' . (($f = foto_url($a)) !== '' ? '<span class="nx-foto"><img src="' . e($f) . '" alt="" width="900" height="600" loading="lazy" decoding="async"></span>' : '') . '<span class="nx-ico" aria-hidden="true"><svg viewBox="0 0 24 24">' . icone($a['tema']) . '</svg></span><small>' . e($a['tema']) . '</small><h3>' . e($a['titulo']) . '</h3><p>' . e($a['resumo']) . '</p><span class="nx-go">Ler artigo</span></a>';
+  return '<a class="nx-card" href="insights-' . $a['slug'] . '">' . (($f = foto_url($a)) !== '' ? '<span class="nx-foto"><img src="' . e($f) . '" alt="" width="900" height="600" loading="lazy" decoding="async"></span>' : '') . '<span class="nx-ico" aria-hidden="true"><svg viewBox="0 0 24 24">' . icone($a['tema']) . '</svg></span><small>' . e($a['tema']) . '</small><h3>' . e($a['titulo']) . '</h3><p>' . preg_replace('~R\$ (?=\d)~', "R$\u{00A0}", e($a['resumo'])) . '</p>' . linha_meta($a) . '<span class="nx-go">Ler artigo</span></a>';
 }
 function dados_ld(string $h, callable $f): string { return (string)preg_replace_callback('~(<script type="application/ld\+json">)(.*?)(</script>)~s', function ($m) use ($f) { $g = json_decode($m[2], true); if (!is_array($g)) return $m[0]; return $m[1] . json_encode($f($g), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) . $m[3]; }, $h, 1); }
 function mais_lendo(string $h, string $s): string { $c = []; foreach (artigos(true) as $k => $a) if ($k !== $s && count($c) < 2) $c[] = cartao($a); return troca('~(?<=<div class="nx-grid nx-g2">).*?(?=</div></div></div></section>)~s', implode("\n", $c), $h); }
@@ -201,7 +206,7 @@ function pagina_artigo(array $a): string {
   if (!$mesmo) { $p = explode(': ', $a['titulo'], 2); $h = troca('~(?<=<h1>).*?(?=</h1>)~s', count($p) === 2 ? e($p[0]) . ':<br><em>' . e($p[1]) . '</em>' : e($a['titulo']), $h); }
   $h = troca('~(?<=</h1>)<p>.*?</p>~s', '<p>' . e($lead) . '</p>', $h);
   $h = troca('~(?<=<p class="hv-local">).*?(?=</p>)~s', 'Por <b>' . e($a['autor']) . '</b><br>' . data_br($a['data']), $h);
-  $min = max(1, (int)round(count(preg_split('/\s+/u', txt(str_replace('<', ' <', $a['corpo']))) ?: []) / 200));
+  $min = minutos($a);
   $baixar = '<a class="nx-pdf" href="' . e($a['pdf']) . '" download="perennia-' . $s . '.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11M5 20h14"/></svg>Baixar em PDF</a>';
   $h = troca('~(?<=<article class="nx-art">).*?(?=<div class="nx-src">)~s', ($foto !== '' ? '<figure class="nx-capa"><img src="' . e($foto) . '" alt="" width="900" height="600" decoding="async"></figure>' : '') . '<div class="nx-top"><span>Leitura de ' . $min . ' minuto' . ($min > 1 ? 's' : '') . "</span>$baixar</div>\n" . preg_replace('~R\$ (?=\d)~', "R$\u{00A0}", $a['corpo']) . "\n", $h);
   if (!$proprio) $h = troca('~(?<=<div class="nx-src">).*?(?=</div>)~s', 'Conteúdo publicado em ' . data_br($a['data']) . '. Conteúdo informativo, que não substitui a análise do caso concreto.', $h);

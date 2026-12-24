@@ -549,3 +549,8 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 ## Capas do blog por tema (24/12/2026)
 - As 11 capas de `public/assets/blog/` agora mostram o assunto de cada artigo (Congresso, fábrica, relógio, calendário, etiquetas, moedas, balança, gráficos, reais, donos de negócio, três gerações). São da Unsplash (licença gratuita, uso comercial), aprovadas pelo cliente antes de baixar. Mesmos nomes de arquivo, 900x600.
 - O enquadramento de cada foto no celular fica no fim de `novas.css` (v=2412c), por `img[src*="..."]`. Artigo novo: escolher foto do TEMA do artigo, não foto genérica de escritório.
+
+## Página do blog em formato de revista (24/12/2026)
+- `insights.html`: topo mais baixo (`nb-hero`), título com texto de apoio, barra de assuntos + busca (`blog.js`), primeiro artigo grande, 4 recentes ao lado e os demais em três colunas; no celular, um grande e a lista com foto pequena à direita. Estilos no fim de `novas.css` (v=2412d).
+- Todo cartão tem `span.nx-meta` (autor, data curta e minutos de leitura). O PHP gera igual em `linha_meta()`; se mudar um, mudar o outro. `div.nx-grid` e `a.nx-card` não podem mudar de nome: o painel procura por eles.
+- Os assuntos do filtro são grupos definidos em `blog.js` pelo tema do artigo; tema novo que não casar com nenhum grupo aparece só em "Todos" e na busca.
