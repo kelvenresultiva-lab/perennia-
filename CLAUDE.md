@@ -554,3 +554,8 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - `insights.html`: topo mais baixo (`nb-hero`), título com texto de apoio, barra de assuntos + busca (`blog.js`), primeiro artigo grande, 4 recentes ao lado e os demais em três colunas; no celular, um grande e a lista com foto pequena à direita. Estilos no fim de `novas.css` (v=2412d).
 - Todo cartão tem `span.nx-meta` (autor, data curta e minutos de leitura). O PHP gera igual em `linha_meta()`; se mudar um, mudar o outro. `div.nx-grid` e `a.nx-card` não podem mudar de nome: o painel procura por eles.
 - Os assuntos do filtro são grupos definidos em `blog.js` pelo tema do artigo; tema novo que não casar com nenhum grupo aparece só em "Todos" e na busca.
+
+## 24/12/2026: e-mail no Google Workspace
+- Dominio verificado e Gmail ativado. DNS na Hostinger: MX @ 1 smtp.google.com; SPF v=spf1 include:_spf.google.com ~all; TXT google-site-verification; DKIM google._domainkey (autenticacao iniciada).
+- MX antigos da Hostinger removidos (nao havia caixa de e-mail la). Copia do DNS anterior: dns-antes-do-google-24-12-2026.txt.
+- NAO usar "Redefinir registros DNS" nem criar e-mail na Hostinger: derruba o Gmail. ALIAS @ e CNAME www sao do site, nao mexer.
