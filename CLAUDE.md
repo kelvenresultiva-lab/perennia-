@@ -559,3 +559,7 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - Dominio verificado e Gmail ativado. DNS na Hostinger: MX @ 1 smtp.google.com; SPF v=spf1 include:_spf.google.com ~all; TXT google-site-verification; DKIM google._domainkey (autenticacao iniciada).
 - MX antigos da Hostinger removidos (nao havia caixa de e-mail la). Copia do DNS anterior: dns-antes-do-google-24-12-2026.txt.
 - NAO usar "Redefinir registros DNS" nem criar e-mail na Hostinger: derruba o Gmail. ALIAS @ e CNAME www sao do site, nao mexer.
+
+## Pedidos da Joana de 24/12 (aplicados em 27/12/2026)
+- Instagram do rodapé de todas as páginas (e dados do Google) agora é o da empresa: @perennia.oficial. O perfil pessoal da Joana saiu do site todo, inclusive do cartão dela na Sobre.
+- `area-vip.html`: não dizer que está "em construção". O botão ACESSAR ÁREA VIP abre a janela "Acesso restrito a clientes Perennia" (`#vip-dialog`, atributo `data-abre` no `script.js`). Quando a plataforma for escolhida, trocar esse botão pelo link de entrada.

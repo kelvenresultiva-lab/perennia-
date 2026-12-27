@@ -76,3 +76,5 @@ $$('[data-perennia-video]').forEach(b=>b.addEventListener('click',()=>openDialog
   function req(){if(!tick){tick=true;requestAnimationFrame(upd)}}
   window.addEventListener('scroll',req,{passive:true});window.addEventListener('resize',req);upd();
 })();
+// data-abre="#id" abre a janela indicada (ex.: aviso de acesso restrito da Área VIP)
+$$('[data-abre]').forEach(b=>b.addEventListener('click',()=>openDialog($(b.dataset.abre))));
