@@ -216,3 +216,16 @@ a.nx-card:has(.nx-foto):hover h3{text-decoration-color:#B8955F}
 }
 @media(min-width:761px){html body .hero.perennia-hero.hv-hero.nb-hero{min-height:0!important;height:auto!important;aspect-ratio:auto!important}html body .hero.perennia-hero.hv-hero.nb-hero .perennia-inner{padding-top:146px!important;padding-bottom:58px!important}}
 .nx-card .nx-foto{background:#E7EAE4}
+/* 28/12: página do Método LEGACY (briefing da Joana), com as peças que já existiam */
+.nx-let{font:600 21px/1 "Rethink Sans",Arial,sans-serif;color:#E6CF9E}
+.lgy-intro .nx-lead{text-wrap:pretty}.lgy-intro .nx-end{max-width:860px;margin:0 auto}
+#metodologia.nx-sec,#escopo.nx-sec,#entregas.nx-sec,#jornada.nx-sec{padding-bottom:30px}
+.lgy-map{margin-top:0}.lgy-map .nx-map-b{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.nx-map.lgy-map th[scope=col],.lgy-map td{text-align:left}.lgy-map td{padding:15px 6px;line-height:1.4}
+.lgy-map td .nx-d{width:12px;height:12px;margin-right:9px;vertical-align:-1px}
+.lgy-quem{font-size:16.5px;color:#4A5D52}.lgy-quem strong{color:#14301F;font-weight:600}
+.lgy-btn{margin-top:30px}
+#entregas .nx-note{margin-top:22px}
+@media(max-width:700px){.lgy-map table,.lgy-map tbody{display:block}.lgy-map thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.lgy-map .nx-map-b{grid-template-columns:1fr}.lgy-map tbody tr{display:grid;gap:3px;padding:14px 0}.nx-map.lgy-map tbody tr:first-child{border-top:0}.nx-map.lgy-map tbody th,.lgy-map td{padding:0;font-size:15.5px}.nx-map.lgy-map tbody th{font-weight:600}
+#metodologia .nx-card,#escopo .nx-card,#diferenca .nx-card{align-items:center;text-align:center}.lgy-quem{font-size:16px}}
+@media(max-width:700px){html body section.nx-ref#seu-legado{padding-bottom:150px}}

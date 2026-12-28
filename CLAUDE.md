@@ -566,3 +566,9 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 
 ## Assinatura de e-mail (28/12/2026)
 - `assets/assinatura-logo.png` (360x300, fundo branco) é a logo usada na assinatura do Gmail da Joana. Não apagar nem renomear: os e-mails já enviados buscam essa imagem no domínio.
+
+## Método LEGACY vira serviço mensal (28/12/2026, briefing em PDF da Joana)
+- `metodo-legacy.html` deixou de ser redirecionamento: página própria com hero, metodologia (6 letras), escopo, Mapa de Conformidade (dados fictícios), jornada mensal, diferença para o 360° e encerramento. Usa só peças `nx-` que já existiam; ajustes no fim de `novas.css`.
+- Os "quatro pilares" saíram do site. A estrada dourada da inicial e de Soluções agora mostra a jornada mensal: Receber, Validar, Priorizar, Acompanhar. Perguntas da Sobre e do 360° e links do rodapé atualizados.
+- Não publicar preço nem prometer certificação, regularidade integral ou auditoria independente formal.
+- `empacotar-hostinger.mjs`: `assinatura-logo.png` fica sempre no pacote (é usada pelo Gmail, não pelas páginas).

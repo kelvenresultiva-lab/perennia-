@@ -89,7 +89,7 @@ Header set Cache-Control "no-cache"
 `);
 // tira imagens que nenhuma página usa e confere se falta alguma
 const todos=walk(PARA);const txt=todos.filter(f=>/\.(html|css|js)$/.test(f)).map(f=>fs.readFileSync(f,'utf8')).join('\n');
-for(const f of todos)if(/[\\/]assets[\\/]/.test(f)&&!txt.includes(path.basename(f)))fs.unlinkSync(f);
+for(const f of todos)if(/[\\/]assets[\\/]/.test(f)&&!f.endsWith('assinatura-logo.png')&&!txt.includes(path.basename(f)))fs.unlinkSync(f);
 let falta=0;for(const m of txt.replace(/<!--[\s\S]*?-->|\/\*[\s\S]*?\*\//g,'').matchAll(/assets\/[\w\/.-]+\.\w+/g))if(!fs.existsSync(path.join(PARA,m[0]))){falta++;console.log('falta',m[0])}
 const resto=[...new Set([...txt.matchAll(/[\w./:-]*\.html[^\s<]{0,12}/g)].map(m=>m[0]))];
 console.log('arquivos',walk(PARA).length,'| faltando',falta,'| .html que restou:',resto.join(' , ')||'nenhum','| vercel:',txt.includes('vercel.app'));
