@@ -563,3 +563,6 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 ## Pedidos da Joana de 24/12 (aplicados em 27/12/2026)
 - Instagram do rodapé de todas as páginas (e dados do Google) agora é o da empresa: @perennia.oficial. O perfil pessoal da Joana saiu do site todo, inclusive do cartão dela na Sobre.
 - `area-vip.html`: não dizer que está "em construção". O botão ACESSAR ÁREA VIP abre a janela "Acesso restrito a clientes Perennia" (`#vip-dialog`, atributo `data-abre` no `script.js`). Quando a plataforma for escolhida, trocar esse botão pelo link de entrada.
+
+## Assinatura de e-mail (28/12/2026)
+- `assets/assinatura-logo.png` (360x300, fundo branco) é a logo usada na assinatura do Gmail da Joana. Não apagar nem renomear: os e-mails já enviados buscam essa imagem no domínio.
