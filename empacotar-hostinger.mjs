@@ -49,6 +49,9 @@ DirectoryIndex index.html index.php
 RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\\.(.+)$ [NC]
 RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+# páginas que foram reunidas em Soluções (29/12/2026)
+RewriteRule ^perennia-360(\\.html)?$ /solucoes#o-que-e [R=301,L,NE]
+RewriteRule ^servicos-especializados(\\.html)?$ /solucoes#portfolio [R=301,L,NE]
 # endereços antigos com .html vão para o novo
 RewriteCond %{THE_REQUEST} \\s/index\\.html[\\s?]
 RewriteRule ^index\\.html$ / [R=301,L]

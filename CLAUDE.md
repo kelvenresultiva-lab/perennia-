@@ -572,3 +572,9 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - Os "quatro pilares" saíram do site. A estrada dourada da inicial e de Soluções agora mostra a jornada mensal: Receber, Validar, Priorizar, Acompanhar. Perguntas da Sobre e do 360° e links do rodapé atualizados.
 - Não publicar preço nem prometer certificação, regularidade integral ou auditoria independente formal.
 - `empacotar-hostinger.mjs`: `assinatura-logo.png` fica sempre no pacote (é usada pelo Gmail, não pelas páginas).
+
+## Página única de Soluções (29/12/2026)
+- A pedido do Kelven, Perennia 360°, Soluções e Serviços especializados viraram uma página só: `solucoes.html`. Menu e rodapé têm apenas "Soluções".
+- Ordem: abertura, o que é o 360°, dimensões, entregas, Método LEGACY, Gestão, Compliance, Advisor, Expert, 12 serviços, como contratar, perguntas. Cada seção manteve o próprio desenho.
+- `perennia-360.html` e `servicos-especializados.html` só redirecionam (na Hostinger, 301 no .htaccess). Links antigos com # continuam valendo: as âncoras são as mesmas.
+- A abertura fica DENTRO do <main>: a curva de baixo depende de `.sb2-hero~.in-sheet>.in-sec:first-child`.
