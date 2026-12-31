@@ -229,3 +229,8 @@ a.nx-card:has(.nx-foto):hover h3{text-decoration-color:#B8955F}
 @media(max-width:700px){.lgy-map table,.lgy-map tbody{display:block}.lgy-map thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.lgy-map .nx-map-b{grid-template-columns:1fr}.lgy-map tbody tr{display:grid;gap:3px;padding:14px 0}.nx-map.lgy-map tbody tr:first-child{border-top:0}.nx-map.lgy-map tbody th,.lgy-map td{padding:0;font-size:15.5px}.nx-map.lgy-map tbody th{font-weight:600}
 #metodologia .nx-card,#escopo .nx-card,#diferenca .nx-card{align-items:center;text-align:center}.lgy-quem{font-size:16px}}
 @media(max-width:700px){html body section.nx-ref#seu-legado{padding-bottom:150px}}
+/* 31/12: resumo no topo do artigo e autora no fim */
+.nx-art .nx-resumo{margin:0 0 34px;padding:24px 26px;border:1px solid rgba(31,90,62,.28);border-left:4px solid #1F5A3E;border-radius:12px;background:#fff}
+.nx-art .nx-resumo p{margin:0;font-size:17px;line-height:1.65;color:#2C4035}.nx-art .nx-resumo p:first-child{margin-bottom:6px}.nx-art .nx-resumo strong{color:#1F5A3E}
+.nx-art .nx-autor{margin-top:26px;padding:22px 0 0;border-top:1px solid rgba(15,46,31,.14)}.nx-art .nx-autor p{margin:0 0 6px;font-size:15.5px;line-height:1.6}.nx-art .nx-autor b{font-weight:600;color:#14301F}
+@media(max-width:700px){.nx-art .nx-resumo{margin-bottom:28px;padding:20px 18px}.nx-art .nx-resumo p{font-size:16.5px}.nx-art .nx-autor a{display:inline-block;padding:8px 0}}

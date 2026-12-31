@@ -703,3 +703,13 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 31/12: hero das páginas de serviço com textos maiores e escala única (título ~66px, frase dourada ~30px, texto ~19px em 1440; celular também maior). 360° acompanha no texto, etiqueta e lista; título dela igual. Regra no fim de solucoes-gestao-nova.css. Não publicado.
 - 31/12: abertura (abaixo da hero) da Office com a Patrícia de amarelo e da InHouse com foto de banco assets/svc/inhouse-abertura.webp (Unsplash 1768876798766), sem plaquinha; Joana sozinha só na Executa. Script aberturas-office-inhouse.mjs. Não publicado.
 - 31/12: Compliance, Mapa LEGACY no celular (≤700px) com situação em etiqueta colorida e bloco final verde. Só CSS, computador igual. Não publicado.
+- 31/12/2026: PUBLICADO no GitHub/Vercel (9a52e39) e no domínio (pacote host21) tudo o que estava pendente até aqui: etapas no celular (Expert, Executa, Office, Advisor), hero com textos maiores, aberturas de Office e InHouse, mapa do Compliance no celular. As notas acima que dizem "Não publicado" valem só até esta linha. Conteúdo conferido contra o Word de serviços e o PDF do Método LEGACY.
+
+## Busca no Google e nas IAs (31/12/2026)
+- Os 11 artigos têm quadro "Em resumo" (`div.nx-resumo`) no topo e "Perguntas frequentes" (h2/h3/p comuns) no fim do corpo: a Joana edita tudo no painel. As respostas saem só do próprio artigo. Depois de `.nx-src` vêm as fontes oficiais e `div.nx-autor` (só nos textos da Joana; o PHP tira nos demais).
+- Conteúdo em `gerador-blog/conteudo.mjs`; rodar `node gerador-blog/otimizar-busca.mjs` e `node gerador-blog/conferir.mjs`. Ele parte de `gerador-blog/antes/`: se um artigo, a inicial, a lista, o sitemap ou o novas.css mudar por outro caminho, NÃO rodar de novo sem atualizar essa pasta, senão a mudança se perde.
+- `lib.php`: aceita `nx-resumo` e ligações para solucoes, reforma-tributaria, metodo-legacy e sobre.
+- O Google aposentou o resultado de FAQ em 05/2026 e não usa llms.txt; por isso não há FAQPage nos artigos, e o `public/llms.txt` serve só a outras IAs (atualizar à mão).
+- Search Console: em 31/12 a conta do Kelven não tinha acesso à propriedade. Do nosso computador, o domínio responde 403 a quem se apresenta como Googlebot/bingbot (a Hostinger bloqueia robô falso pelo IP). Falta confirmar com a inspeção de URL do Search Console que o Googlebot de verdade entra.
+- Situação: publicado no GitHub e na Vercel em 31/12; falta a Hostinger (domínio próprio).
+- 31/12: abertura da Office com foto de banco assets/svc/office-abertura.webp (Unsplash 1713947506934) no lugar da Patrícia, sem plaquinha. Script office-abertura.mjs. Falta a Hostinger.

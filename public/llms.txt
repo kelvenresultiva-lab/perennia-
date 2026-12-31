@@ -1,0 +1,27 @@
+# Perennia Consultoria Empresarial
+
+> Consultoria empresarial contábil, tributária, societária e patrimonial, com sede em Contagem, Minas Gerais, e atendimento online e presencial para todo o Brasil. Sócias: Joana Teixeira e Patrícia Teixeira.
+
+Os artigos são informativos e não substituem a análise do caso concreto.
+
+## Páginas principais
+
+- [Sobre a Perennia](https://perenniaconsultoria.com.br/sobre): história, sócias, formação e trajetória
+- [Soluções](https://perenniaconsultoria.com.br/solucoes): frentes de atuação e serviços especializados
+- [Método Legacy](https://perenniaconsultoria.com.br/metodo-legacy): método de trabalho da consultoria
+- [Reforma Tributária](https://perenniaconsultoria.com.br/reforma-tributaria): preparação de empresas para o novo modelo
+
+## Artigos
+
+- [Todos os artigos](https://perenniaconsultoria.com.br/insights): lista completa e atualizada
+- [Reforma Tributária em 2027: o que muda na prática e como sua empresa deve se preparar](https://perenniaconsultoria.com.br/insights-reforma-tributaria-2027): CBS, IBS, créditos, Simples Híbrido, preços, contratos e caixa: o que muda em 2027 e um checklist para preparar a sua empresa.
+- [Fim da escala 6x1: como a nova jornada de trabalho impacta os custos, a produtividade e a gestão das empresas](https://perenniaconsultoria.com.br/insights-fim-escala-6x1-jornada-5x2): Entenda o fim da escala 6x1, as novas jornadas de 42 e 40 horas e os impactos nos custos, na produtividade e na lucratividade das empresas.
+- [Reforma Tributária e escala 5x2: como proteger a margem de lucro em 2027](https://perenniaconsultoria.com.br/insights-reforma-tributaria-e-escala-5x2): Tributação e jornada mudam ao mesmo tempo. Veja como isso afeta a margem de lucro e cinco decisões para proteger a rentabilidade em 2027.
+- [Simples Nacional Híbrido: quando vale a pena optar?](https://perenniaconsultoria.com.br/insights-simples-nacional-hibrido): Recolher CBS e IBS dentro ou fora do DAS? Compare os dois modelos, veja o peso do perfil dos clientes e os prazos de opção.
+- [Lucro Presumido mais caro: entenda a majoração de 20% e seus impactos na sua empresa](https://perenniaconsultoria.com.br/insights-lucro-presumido-majoracao-2027): A LC 239/2026 elevou a base do IRPJ e da CSLL no Lucro Presumido. Veja quem é atingido, quando começa e quanto pode custar.
+- [O Lucro Real pode ser melhor para sua empresa. Mas você conhece seus números?](https://perenniaconsultoria.com.br/insights-lucro-real-ou-presumido): Com a CBS e a majoração do Lucro Presumido, a escolha do regime muda. Veja a comparação com números e o que é preciso conhecer.
+- [Formação de preços em 2027: sua empresa está vendendo com lucro?](https://perenniaconsultoria.com.br/insights-formacao-de-precos-2027): Margem, markup, créditos e custos: como calcular um preço que preserve o lucro da empresa em 2027, com exemplos numéricos.
+- [Sua empresa conhece o verdadeiro custo de um empregado?](https://perenniaconsultoria.com.br/insights-custo-de-um-empregado): Um salário de R$ 3.000 pode custar mais de R$ 5.400 por mês. Veja o que entra na conta e como calcular a hora produtiva.
+- [Planejamento empresarial 2027: os indicadores que todo empresário precisa acompanhar](https://perenniaconsultoria.com.br/insights-planejamento-empresarial-2027): Receita, margem, ponto de equilíbrio, carga tributária, capital de giro: os dez indicadores para acompanhar a empresa em 2027.
+- [Recuperação de créditos tributários: como saber se a empresa pagou a mais](https://perenniaconsultoria.com.br/insights-recuperacao-de-creditos-tributarios): Entenda o que são créditos tributários, o prazo para pedir e os cuidados para não transformar oportunidade em risco.
+- [Sucessão empresarial: por que começar antes de precisar](https://perenniaconsultoria.com.br/insights-sucessao-empresarial): Preparar a continuidade do negócio leva tempo. Conheça as etapas que ajudam a empresa familiar a passar por essa mudança.

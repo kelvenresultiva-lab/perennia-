@@ -91,7 +91,7 @@ function no_limpo(DOMNode $n, bool $fig): string {
   if (!$n instanceof DOMElement) return '';
   $t = strtolower($n->tagName);
   if (in_array($t, ['script','style','iframe','object','embed','svg','math','template','noscript','form','input','button','select','textarea','link','meta','title','head'], true)) return '';
-  $cls = implode(' ', array_filter(preg_split('/\s+/', $n->getAttribute('class')) ?: [], fn($c) => in_array($c, ['nx-dest','nx-tb','nx-inf','nx-pilha','nx-leg','nx-bar','nx-duo','w','n','o'], true)));
+  $cls = implode(' ', array_filter(preg_split('/\s+/', $n->getAttribute('class')) ?: [], fn($c) => in_array($c, ['nx-dest','nx-resumo','nx-tb','nx-inf','nx-pilha','nx-leg','nx-bar','nx-duo','w','n','o'], true)));
   $dentro = $fig || $t === 'figure';
   $f = ''; foreach (iterator_to_array($n->childNodes) as $c) $f .= no_limpo($c, $dentro);
   $t = ['h1' => 'h2', 'h4' => 'h3', 'h5' => 'h3', 'h6' => 'h3', 'blockquote' => 'p'][$t] ?? $t;
@@ -105,7 +105,7 @@ function no_limpo(DOMNode $n, bool $fig): string {
     case 'strong': case 'em': case 'small': case 'b': case 'i': return $vazio && !$fig ? $f : ($bloco ? $f : "<$t$c>$f</$t>");
     case 'span': return $fig ? "<span>$f</span>" : ($peso && !$vazio && !$bloco ? "<strong>$f</strong>" : $f);
     case 'u': return $fig && preg_match('/^(flex:[\d.]+;|width:[\d.]+%;)?background:#[0-9A-Fa-f]{6}$/', $n->getAttribute('style'), $m) ? '<u style="' . $m[0] . '">' . $f . '</u>' : $f;
-    case 'a': $u = trim($n->getAttribute('href')); return !$vazio && !$bloco && preg_match('~^(https?://|mailto:|insights-[a-z0-9-]+$)~i', $u) ? '<a href="' . e($u) . '"' . (preg_match('~^https?://(?!perenniaconsultoria\.com\.br)~i', $u) ? ' rel="noopener"' : '') . ">$f</a>" : $f;
+    case 'a': $u = trim($n->getAttribute('href')); return !$vazio && !$bloco && preg_match('~^(https?://|mailto:|insights-[a-z0-9-]+$|(?:solucoes|reforma-tributaria|metodo-legacy|sobre)(?:#[a-z0-9-]+)?$)~i', $u) ? '<a href="' . e($u) . '"' . (preg_match('~^https?://(?!perenniaconsultoria\.com\.br)~i', $u) ? ' rel="noopener"' : '') . ">$f</a>" : $f;
     case 'p': return $vazio ? '' : ($bloco ? $f : "<p$c>" . trim($f) . "</p>\n");
     case 'h2': case 'h3': return $vazio ? '' : "<$t>" . trim(strip_tags($f, '<em><br>')) . "</$t>\n";
     case 'ul': case 'ol': return $vazio ? '' : "<$t$c>" . trim($f) . "</$t>\n";
@@ -197,7 +197,7 @@ function pagina_artigo(array $a): string {
   $h = troca('~<title>.*?</title>~s', '<title>' . e($tit) . '</title>', $h);
   foreach (['name="description"' => $a['resumo'], 'property="og:title"' => $tit, 'property="og:description"' => $a['resumo'], 'property="og:url"' => $u] as $k => $v) $h = troca('~(?<=' . $k . ' content=")[^"]*~', e($v), $h);
   $h = troca('~(?<=rel="canonical" href=")[^"]*~', $u, $h);
-  $autor = $a['autor'] === 'Perennia' ? ['@id' => SITE . '#empresa'] : ['@type' => 'Person', 'name' => $a['autor'], 'url' => SITE . 'sobre', 'worksFor' => ['@id' => SITE . '#empresa']];
+  $autor = $a['autor'] === 'Perennia' ? ['@id' => SITE . '#empresa'] : ['@type' => 'Person', 'name' => $a['autor'], 'url' => SITE . 'sobre', 'worksFor' => ['@id' => SITE . '#empresa']] + ($a['autor'] === 'Joana Teixeira' ? ['@id' => SITE . 'sobre#joana-teixeira', 'jobTitle' => 'Sócia da Perennia Consultoria Empresarial'] : []);
   $h = dados_ld($h, function ($g) use ($a, $u, $autor, $fabs) { foreach ($g['@graph'] ?? [] as $i => $n) {
     if (($n['@type'] ?? '') === 'BlogPosting') $g['@graph'][$i] = ['headline' => $a['titulo'], 'description' => $a['resumo'], 'url' => $u, 'mainEntityOfPage' => $u, 'datePublished' => $a['data'], 'dateModified' => max($a['data'], substr((string)($a['alterado'] ?? ''), 0, 10)), 'articleSection' => $a['tema'], 'author' => $autor, 'image' => $fabs, 'encoding' => ['@type' => 'MediaObject', 'contentUrl' => SITE . $a['pdf'], 'encodingFormat' => 'application/pdf']] + $n;
     if (($n['@type'] ?? '') === 'BreadcrumbList') $g['@graph'][$i]['itemListElement'][2] = ['@type' => 'ListItem', 'position' => 3, 'name' => $a['titulo'], 'item' => $u]; } return $g; });
@@ -210,6 +210,7 @@ function pagina_artigo(array $a): string {
   $baixar = '<a class="nx-pdf" href="' . e($a['pdf']) . '" download="perennia-' . $s . '.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11M5 20h14"/></svg>Baixar em PDF</a>';
   $h = troca('~(?<=<article class="nx-art">).*?(?=<div class="nx-src">)~s', ($foto !== '' ? '<figure class="nx-capa"><img src="' . e($foto) . '" alt="" width="900" height="600" decoding="async"></figure>' : '') . '<div class="nx-top"><span>Leitura de ' . $min . ' minuto' . ($min > 1 ? 's' : '') . "</span>$baixar</div>\n" . preg_replace('~R\$ (?=\d)~', "R$\u{00A0}", $a['corpo']) . "\n", $h);
   if (!$proprio) $h = troca('~(?<=<div class="nx-src">).*?(?=</div>)~s', 'Conteúdo publicado em ' . data_br($a['data']) . '. Conteúdo informativo, que não substitui a análise do caso concreto.', $h);
+  if ($a['autor'] !== 'Joana Teixeira') $h = (string)preg_replace('~<div class="nx-autor">.*?</div>~s', '', $h); // a apresentação da autora só vale nos textos dela
   return mais_lendo($h, $s);
 }
 function pagina_blog(): string {
