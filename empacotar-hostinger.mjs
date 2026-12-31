@@ -29,6 +29,8 @@ for(const f of fs.readdirSync(PARA).filter(f=>f.endsWith('.js')))grava(f,versao(
 const HERO={'index':'perennia-hero'};
 const inline=new Set();const usados=new Set();
 for(const p of paginas){let h=ler(p+'.html');
+  // o CSS dentro de <noscript> fica lá, embutido: não pode entrar no CSS único nem receber o link dele
+  h=h.replace(/(<noscript>)<link rel="stylesheet" href="([\w-]+\.css)(?:\?[^"]*)?">(<\/noscript>)/g,(m,i,c,z)=>i+'<style>'+versao(enxuga(ler(c),c))+'</style>'+z);
   const re=/<link rel="stylesheet" href="([\w-]+\.css)(?:\?[^"]*)?">\s*/g;const lista=[...h.matchAll(re)].map(m=>m[1]);
   if(lista.length){const css=versao(lista.map(f=>enxuga(ler(f),f)).join('\n'));const nome='site-'+hash(css)+'.css';usados.add(nome);grava(nome,css);let primeiro=true;
     const fonte='assets/rethink-sans.woff2';let extra='<link rel="preload" href="'+fonte+'" as="font" type="font/woff2" crossorigin>';
@@ -37,6 +39,7 @@ for(const p of paginas){let h=ler(p+'.html');
     let i=0;h=h.replace(re,()=>++i===lista.length?extra+'<link rel="stylesheet" href="'+nome+'">\n':'');}
   h=versao(h).replace(/(<script\b[^>]*\bsrc=")([\w-]+\.js)(?:\?[^"]*)?"/g,(m,a,f)=>a+f+'?v='+hash(ler(f))+'"');
   if(/\son[a-z]+\s*=\s*["']/i.test(h.replace(/<script[\s\S]*?<\/script>/g,''))||/javascript:/i.test(h))throw new Error('Código dentro de atributo em '+p+': a proteção CSP bloquearia');
+  if(lista.length&&!/<link rel="stylesheet"/.test(h.replace(/<noscript>[\s\S]*?<\/noscript>/g,'')))throw new Error('Página sem CSS: '+p);
   grava(p+'.html',h);
   for(const m of h.matchAll(/<script(?![^>]*\bsrc=)(?![^>]*ld\+json)[^>]*>([\s\S]*?)<\/script>/g))inline.add("'sha256-"+createHash('sha256').update(m[1].replace(/\r\n/g,'\n')).digest('base64')+"'");
 }
