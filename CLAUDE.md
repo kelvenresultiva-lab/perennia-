@@ -694,3 +694,8 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 31/12: InHouse, "Como funciona: cinco etapas" em fundo branco (sem ge-verde) com o quadriculado da Office, por pedido do usuário.
 - 31/12: "Nossos serviços" (#solucoes) também com o pé da hero em recorte (gr-), por pedido do usuário; só a 360° segue com a curva. Script recorte-hero-lista.mjs, rodar por último.
 - 31/12: seta da hero (.in-hero-cue) e respiro do conteúdo acompanham a altura do recorte nas oito páginas (≥1200px); antes a seta encostava no recorte em telas largas.
+- 31/12/2026: PUBLICADO no GitHub/Vercel e no domínio (pacote host19): novo design de Advisor, Executa, Office, InHouse e recorte da hero na lista de serviços.
+- 31/12: Expert, #expert-etapas no celular (≤700px) em cards brancos com número ao lado, fio dourado e quadriculado, sem a palavra EXPERT; computador igual. Só CSS.
+- 31/12: Expert, números dos passos no celular menores (38px) e claros; o usuário achou o medalhão de 60px pesado.
+- 31/12: Office e Advisor, números das etapas no celular também menores (38px) e leves.
+- 31/12/2026: PUBLICADO no GitHub/Vercel e no domínio (pacote host20): etapas de Expert, Office e Advisor no celular com números menores.

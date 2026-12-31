@@ -387,3 +387,33 @@ html body .ih-rec .gd-txt .ge-h{margin-top:22px}
 /* 31/12: seta da hero sempre abaixo do recorte, que cresce com a tela (antes encostava em monitores largos) */
 @media(min-width:1200px){html body :is(#quem-gestao,#quem-advisor,#quem-expert,#quem-executa,#quem-compliance,#quem-office,#quem-inhouse,#solucoes){padding-top:calc(clamp(70px,6.25vw,120px) + clamp(82px,8vw - 34px,120px))!important}
 html body :is(#quem-gestao,#quem-advisor,#quem-expert,#quem-executa,#quem-compliance,#quem-office,#quem-inhouse,#solucoes)>.in-hero-cue{top:calc(clamp(70px,6.25vw,120px) + 14px)}}
+/* 31/12: Expert, três passos no celular: cards brancos com número ao lado, ligados por fio dourado (computador não muda) */
+@media(max-width:700px){
+html body #expert-etapas{position:relative;isolation:isolate;padding-bottom:76px}
+#expert-etapas:after{display:none}
+#expert-etapas:before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:480px;background:url("assets/quadriculado.svg") 50% -28px/960px 480px repeat-x;-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 55%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 55%,transparent);pointer-events:none}
+html body #expert-etapas .kr-centro{margin-bottom:36px}
+html body #expert-etapas .ge-h em{display:block}
+html body #expert-etapas .kr-centro .ge-p{text-wrap:balance}
+html body #expert-etapas .ge-etapas{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+html body #expert-etapas .ge-etapas li,html body #expert-etapas .ge-etapas li:last-child{padding:24px 20px 26px 98px;border:1px solid #CBD8D0;border-radius:20px;background:#fff;box-shadow:0 20px 34px -24px rgba(11,38,24,.4);text-align:left}
+html body #expert-etapas .ge-etapas li+li:before{display:block;left:50px;right:auto;top:-21px;bottom:auto;width:1px;height:20px;background:#B8955F}
+html body #expert-etapas .ge-n{left:20px;top:24px;width:60px;height:60px;box-sizing:border-box;transform:none;border:1px solid #B8955F;background:linear-gradient(150deg,#1F5A3E,#0B2618);color:#EBD5A8;font-size:26px;font-weight:400;box-shadow:inset 0 0 0 4px #133828,inset 0 0 0 5px rgba(216,190,142,.32)}
+html body #expert-etapas .ge-etapas h3{margin:0;font-size:19px;line-height:1.3;font-weight:600;text-align:left}
+html body #expert-etapas .ge-etapas p{margin:10px 0 0;font-size:16px;line-height:1.55;text-align:left;text-wrap:pretty}
+}
+@media(max-width:350px){html body #expert-etapas .ge-etapas li,html body #expert-etapas .ge-etapas li:last-child{padding-left:84px;padding-right:16px}html body #expert-etapas .ge-n{left:14px;width:56px;height:56px}html body #expert-etapas .ge-etapas li+li:before{left:42px}}
+.nq{white-space:nowrap}
+/* 31/12: Expert no celular: números menores e mais leves, por pedido do usuário */
+@media(max-width:700px){
+html body #expert-etapas .ge-etapas li,html body #expert-etapas .ge-etapas li:last-child{padding:22px 20px 24px 74px}
+html body #expert-etapas .ge-n{left:20px;top:21px;width:38px;height:38px;border:1px solid #CBD8D0;background:#EEF4F0;color:#14402B;font-size:16px;font-weight:500;box-shadow:none}
+html body #expert-etapas .ge-etapas li+li:before{left:38px;background:#CBD8D0}
+}
+/* 31/12: Office e Advisor no celular: números menores e mais leves, como no Expert, em versão para fundo verde */
+@media(max-width:700px){
+html body #office-etapas .ge-etapas li,html body #office-etapas .ge-etapas li:last-child,html body #advisor-etapas .av-etapas li{padding:22px 20px 24px 74px}
+html body #office-etapas .ge-n,html body #advisor-etapas .av-med{left:20px;top:21px;width:38px;height:38px;border:1px solid rgba(216,190,142,.38);background:rgba(216,190,142,.1);color:#EBD5A8;font-size:16px;font-weight:500;box-shadow:none}
+html body #advisor-etapas .av-med:after{display:none}
+html body #office-etapas .ge-etapas li+li:before{left:38px;background:rgba(216,190,142,.45)}
+}
