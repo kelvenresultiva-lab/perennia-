@@ -1,0 +1,280 @@
+/* 30/12: ficha Perennia Gestão redesenhada (prefixo gn-). Uma ideia só: a estrutura da empresa. Organograma no escopo, escada nas etapas. */
+[data-view="gestao"] .ge-h em{font-style:normal!important}
+.gn-abre,.gn-cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:88px}
+.gn-abre{align-items:start}
+html body .gn-abre .ge-h{font-size:clamp(34px,4.2vw,60px);line-height:1.08}
+.gn-abre .ge-p:first-child{margin-top:8px!important}
+.gn-cab{align-items:end;margin-bottom:56px}
+html body .gn-cab .ge-p{margin:0}
+/* organograma */
+.gn-org{--l:#B8955F}
+.gn-raiz{position:relative;display:flex;align-items:center;gap:12px;width:max-content;margin:0 auto 88px;padding:14px 28px 14px 20px;border-radius:14px;background:linear-gradient(135deg,#1A4632,#0F2E1F);color:#F3EFE6;font-size:19px;line-height:1.3;font-weight:500}
+.gn-raiz img{width:26px;height:26px;object-fit:contain}
+.gn-raiz:after{content:"";position:absolute;left:50%;top:100%;width:1px;height:44px;background:var(--l)}
+.gn-ramos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+html body .gn-ramos .gn-card{display:block;padding:32px 26px 30px;text-align:left}
+.gn-card:before{content:"";position:absolute;left:-11px;right:-11px;top:-45px;height:1px;background:var(--l)}
+.gn-card:first-child:before{left:50%}.gn-card:last-child:before{right:50%}
+.gn-card:after{content:"";position:absolute;left:50%;top:-45px;width:1px;height:44px;background:var(--l)}
+html body .gn-card small{margin:0 0 8px;font-size:15px;line-height:1.3;font-weight:500;letter-spacing:0;text-transform:none;color:#8C6B3C}
+html body .gn-card h3{margin:0;font-size:22px;line-height:1.25;text-align:left}
+html body .gn-card p{margin:12px 0 0;font-size:16px;line-height:1.6;color:#465A4E;text-align:left;text-wrap:pretty}
+.gn-card ul{margin:20px 0 0;padding:0;list-style:none}
+.gn-card li{padding:11px 0;border-top:1px solid #E8E0CF;font-size:16px;line-height:1.45;color:#14301F}
+.gn-card li:last-child{padding-bottom:0}
+/* escada */
+.gn-passos{background:linear-gradient(180deg,#0F2E1F,#0B2618)}
+.gn-topo{max-width:560px}
+.gn-escada{--d:64px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;margin:-96px 0 0;padding:0;list-style:none}
+.gn-escada li{position:relative;padding:28px 34px 0 0;border-top:1px solid #D8BE8E}
+.gn-escada li+li{padding-left:28px;padding-right:20px}
+.gn-escada li:nth-child(1){margin-top:calc(var(--d)*3)}.gn-escada li:nth-child(2){margin-top:calc(var(--d)*2)}.gn-escada li:nth-child(3){margin-top:var(--d)}
+.gn-escada li+li:before{content:"";position:absolute;left:0;top:-1px;width:1px;height:calc(var(--d) + 1px);background:#D8BE8E}
+.gn-n{display:block;font-size:44px;line-height:1;font-weight:300;letter-spacing:-.02em;color:#D8BE8E}
+.gn-escada h3{margin:20px 0 0;font-size:21px;line-height:1.3;font-weight:500;color:#F3EFE6;text-wrap:balance}
+.gn-escada p{margin:12px 0 0;font-size:16px;line-height:1.6;color:#C6D1CA;text-wrap:pretty}
+/* entregas */
+.gn-ent{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:88px;align-items:stretch}
+.gn-foto{display:block;width:100%;height:100%;min-height:0;object-fit:cover;object-position:62% 50%;border-radius:26px}
+.gn-lista{margin:36px 0 0;padding:0;list-style:none}
+.gn-lista li{padding:15px 0;border-top:1px solid #E4DCCB;font-size:18px;line-height:1.4;color:#14301F}
+.gn-lista li:last-child{border-bottom:1px solid #E4DCCB}
+/* experiência */
+#gestao-experiencia .ge-marcos dt{background:none;color:#8C6B3C;-webkit-text-fill-color:#8C6B3C;font-size:52px}
+/* responsabilidades */
+.gn-papeis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:88px}
+.gn-papeis dl{margin:0;border-bottom:1px solid #D8CBB1}
+.gn-papeis dl>div{padding:28px 0 30px;border-top:1px solid #D8CBB1}
+.gn-papeis dt{font-size:21px;line-height:1.3;font-weight:500;color:#14301F}
+.gn-papeis dd{margin:10px 0 0;font-size:17px;line-height:1.6;color:#465A4E}
+@media(max-width:1000px){
+.gn-abre,.gn-cab,.gn-ent,.gn-papeis{grid-template-columns:minmax(0,1fr);gap:32px}.gn-cab{gap:18px}
+.gn-foto{height:380px}
+/* organograma vira árvore: tronco à esquerda */
+.gn-raiz{margin:0 0 28px}.gn-raiz:after{display:none}
+.gn-ramos{position:relative;grid-template-columns:minmax(0,1fr);gap:18px;padding-left:30px}
+.gn-card:before,.gn-card:first-child:before,.gn-card:last-child:before{left:-15px;right:auto;top:56px;width:14px;height:1px}
+.gn-card:after{left:-15px;top:-30px;width:1px;height:calc(100% + 30px)}
+.gn-card:last-child:after{height:87px}
+.gn-escada{grid-template-columns:minmax(0,1fr);margin:44px 0 0}
+.gn-escada li,.gn-escada li+li,.gn-escada li:nth-child(n){margin:0;padding:26px 0 34px}
+.gn-escada li:last-child{padding-bottom:0}
+.gn-escada li+li:before{display:none}
+}
+@media(max-width:700px){html body .gn-ramos .gn-card{padding:26px 22px}.gn-foto{height:260px;border-radius:20px}.gn-cab{margin-bottom:36px}#gestao-experiencia .ge-marcos dt{font-size:44px}}
+@media(min-width:1001px){#gestao-experiencia .ge-cab{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+/* 30/12: só verde ou branco (sem creme), por pedido do usuário. Alterna: abertura branca, escopo verde, etapas brancas, entregas verdes, experiência e responsabilidades brancas */
+#gestao-escopo,#gestao-entregas{background:linear-gradient(180deg,#0F2E1F,#0B2618)}
+html body #gestao-escopo .ge-h,html body #gestao-entregas .ge-h{color:#fff}
+html body #gestao-escopo .ge-h em,html body #gestao-entregas .ge-h em{color:#D8BE8E}
+html body #gestao-escopo .gn-cab .ge-p,html body #gestao-entregas .ge-p{color:#C6D1CA}
+#gestao-escopo .gn-org{--l:#D8BE8E}
+#gestao-escopo .gn-raiz{background:#fff;color:#14301F}
+#gestao-escopo .gn-card{border-color:#fff;box-shadow:none}
+.gn-card li{border-top-color:#DCE4DF}
+#gestao-etapas{background:#fff}
+html body #gestao-etapas .ge-h{color:#14301F}html body #gestao-etapas .ge-h em{color:#8C6B3C}html body #gestao-etapas .ge-p{color:#465A4E}
+#gestao-etapas .gn-escada li{border-top-color:#1F5A3E}#gestao-etapas .gn-escada li+li:before{background:#1F5A3E}
+#gestao-etapas .gn-n{color:#8C6B3C}#gestao-etapas .gn-escada h3{color:#14301F}#gestao-etapas .gn-escada p{color:#465A4E}
+#gestao-entregas .gn-lista li{border-color:rgba(255,255,255,.18);color:#fff}
+#gestao-experiencia{background:#fff}#gestao-experiencia .ge-marcos>div:before{box-shadow:0 0 0 6px #fff}
+[data-view="gestao"] .ge-papeis{padding-top:0}
+[data-view="gestao"] .ge-quem,.gn-papeis dl,.gn-papeis dl>div{border-color:#CBD6CF}
+/* 30/12: "O que estruturamos" em fundo branco, por pedido do usuário */
+#gestao-escopo{background:#fff;padding-top:24px}
+html body #gestao-escopo .ge-h{color:#14301F}html body #gestao-escopo .ge-h em{color:#8C6B3C}html body #gestao-escopo .gn-cab .ge-p{color:#465A4E}
+#gestao-escopo .gn-org{--l:#1F5A3E}
+#gestao-escopo .gn-raiz{background:linear-gradient(135deg,#1A4632,#0F2E1F);color:#fff}
+#gestao-escopo .gn-card{border-color:#CBD6CF;box-shadow:0 14px 34px -18px rgba(15,46,31,.22)}
+#gestao-etapas{padding-top:24px}
+/* 30/12: abertura da Gestão no card da referência (prefixo ga-) */
+#quem-gestao{overflow:hidden}
+.ga-w{position:relative;width:min(1080px,calc(100% - 180px))}
+.ga-riscos{position:absolute;left:calc(50% - 50vw);top:-60px;width:0;height:0}
+.ga-riscos:before,.ga-riscos:after{content:"";position:absolute;border:1px solid rgba(184,149,95,.45);border-radius:22px}
+.ga-riscos:before{left:-90px;top:0;width:146px;height:270px}
+.ga-riscos:after{left:-90px;top:116px;width:226px;height:266px}
+.ga-card{position:relative;display:grid;grid-template-columns:minmax(0,.98fr) minmax(0,1fr);gap:0 52px;padding:44px 60px 148px 0;border:1px solid #DCE4DF;border-radius:26px;background:#fff;box-shadow:0 40px 80px -48px rgba(15,46,31,.38)}
+.ga-fig{position:relative;z-index:1;height:560px;margin:0 0 0 -40px}
+.ga-foto{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 16%;border-radius:20px}
+.ga-selo{position:absolute;right:-54px;top:-28px;width:108px;height:108px;border-radius:50%;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 12px 30px -12px rgba(15,46,31,.35),inset 0 0 0 1px rgba(255,255,255,.9)}
+.ga-selo svg{display:block;width:100%;height:100%;animation:ga-gira 40s linear infinite}
+.ga-selo text{font:600 11px/1 "Rethink Sans",Arial,sans-serif;fill:#8C6B3C}
+@keyframes ga-gira{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.ga-selo svg{animation:none}}
+.ga-placa{position:absolute;left:-72px;bottom:64px;display:flex;align-items:center;gap:14px;padding:14px 26px 14px 16px;border-radius:14px;background:#fff;box-shadow:0 18px 40px -16px rgba(11,38,24,.42);font-size:15px;line-height:1.4;color:#465A4E}
+.ga-placa img{box-sizing:border-box;width:44px;height:44px;padding:9px;object-fit:contain;border-radius:50%;background:#0F2E1F}
+.ga-placa b{display:block;font-size:17px;font-weight:600;color:#8C6B3C}
+.ga-txt{position:relative;z-index:1;align-self:center;padding-top:56px}
+.ga-tag{display:inline-flex;align-items:center;gap:9px;padding:10px 20px 10px 16px;border:1px solid #DCE4DF;border-radius:99px;background:#fff;font-size:15px;line-height:1.3;color:#14301F}
+.ga-tag svg{width:13px;height:13px;fill:#B8955F}
+html body .ga-txt .ge-h{margin:22px 0 24px;padding-bottom:24px;border-bottom:1px solid #D8BE8E;font-size:clamp(30px,2.8vw,40px);line-height:1.14}
+[data-view="gestao"] .ga-txt .ge-h em{display:block;font-style:italic!important;font-weight:500}
+.ga-txt p,.ga-txt li{margin:0;font-size:17px;line-height:1.6;color:#2F4539;text-align:left;text-wrap:pretty}
+.ga-txt ul{margin:16px 0;padding:0;list-style:none}
+.ga-txt li{position:relative;padding:2px 0 2px 18px}
+.ga-txt li:before{content:"";position:absolute;left:2px;top:14px;width:6px;height:6px;border-radius:50%;background:#B8955F}
+.ga-palavra{position:absolute;inset:auto 0 0;height:122px;overflow:hidden;border-radius:0 0 26px 26px;text-align:center;pointer-events:none}
+.ga-palavra span{display:block;font:500 188px/1 "Rethink Sans",Arial,sans-serif;letter-spacing:.05em;margin-right:-.05em;color:transparent;background:linear-gradient(90deg,rgba(184,149,95,.05),rgba(184,149,95,.38) 30%,rgba(184,149,95,.38) 70%,rgba(184,149,95,.05));-webkit-background-clip:text;background-clip:text}
+.ga-quem{display:grid;grid-template-columns:minmax(0,.98fr) minmax(0,1fr);gap:0 52px;margin-top:56px;padding-right:60px}
+.ga-quem h3{margin:0;font-size:21px;line-height:1.4;font-weight:500;color:#14301F}
+.ga-quem p{margin:0;font-size:17px;line-height:1.6;color:#465A4E;text-wrap:pretty}
+@media(max-width:1100px){.ga-w{width:min(720px,calc(100% - 40px))}.ga-riscos{display:none}
+.ga-card{grid-template-columns:minmax(0,1fr);padding:18px 18px 96px}.ga-fig{height:520px;margin:0}.ga-foto{border-radius:14px}.ga-selo{right:14px;top:auto;bottom:-46px;width:96px;height:96px}.ga-placa{left:14px;bottom:14px}
+.ga-txt{padding:38px 22px 0}.ga-palavra{height:70px}.ga-palavra span{font-size:min(21vw,120px)}
+.ga-quem{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:40px;padding:0 0 0 2px}}
+@media(max-width:700px){.ga-card{padding:12px 12px 74px;border-radius:22px}.ga-fig{height:400px}.ga-txt{padding:36px 10px 0}html body .ga-txt .ge-h{font-size:29px}.ga-palavra{height:48px;border-radius:0 0 22px 22px}.ga-placa{padding:10px 18px 10px 11px}.ga-selo{width:84px;height:84px;bottom:-42px}}
+.ga-riscos:before{width:122px}.ga-riscos:after{width:186px}
+.ga-palavra{height:142px}.ga-palavra span{padding-top:20px}
+@media(max-width:1100px){.ga-palavra{height:84px}.ga-palavra span{padding-top:14px}}
+@media(max-width:700px){.ga-palavra{height:60px}.ga-palavra span{padding-top:12px}}
+/* 30/12: pé da hero em recorte (prefixo gr-) */
+html body #quem-gestao .gr-rec{height:clamp(70px,6.25vw,120px)!important}
+#quem-gestao .gr-m{display:none!important}
+@media(max-width:700px){#quem-gestao .gr-d{display:none!important}html body #quem-gestao .gr-m{display:block!important;height:48px!important}}
+/* 30/12: cabeçalho do escopo centralizado (título em cima, subtítulo embaixo); linhas do organograma com espessura igual */
+#gestao-escopo .gn-cab{display:block;max-width:760px;margin:0 auto 48px}
+html body #gestao-escopo .gn-cab .ge-h{text-align:center}
+html body #gestao-escopo .gn-cab .ge-p{max-width:none;margin:18px auto 0;text-align:center;text-wrap:balance}
+@media(min-width:1001px){#gestao-escopo .ge-h em{display:block}
+.gn-raiz:after{width:2px;margin-left:-1px}.gn-card:after{width:2px;margin-left:-1px}.gn-card:before{height:2px}}
+@media(max-width:1000px){#gestao-escopo .gn-raiz{margin:0 auto 28px 0}}
+/* 30/12: listas alinhadas entre os cards do organograma (cards brancos; verde testado e recusado) */
+@media(min-width:1001px){#gestao-escopo .gn-ramos{grid-template-rows:repeat(4,auto) 1fr;row-gap:0}
+html body #gestao-escopo .gn-card{display:grid;grid-row:span 5;grid-template-rows:subgrid;align-content:start}}
+/* 30/12: cards do organograma mais largos e mais baixos; ícone e área na mesma linha */
+@media(min-width:1001px){
+#gestao-escopo .gn-org{--w:min(1400px,calc(100vw - 72px));width:var(--w);margin-left:calc(50% - var(--w)/2)}
+#gestao-escopo .gn-raiz{margin-bottom:72px}#gestao-escopo .gn-raiz:after{height:36px}
+#gestao-escopo .gn-card:before,#gestao-escopo .gn-card:after{top:-37px}#gestao-escopo .gn-card:after{height:36px}
+#gestao-escopo .gn-ramos{grid-template-rows:repeat(3,auto) 1fr}
+html body #gestao-escopo .gn-card{grid-row:span 4;grid-template-columns:auto minmax(0,1fr);column-gap:16px;padding:24px 26px 22px}
+#gestao-escopo .gn-card .nx-ico{width:44px;height:44px;margin:0;box-shadow:0 0 0 5px rgba(20,56,42,.08)}
+html body #gestao-escopo .gn-card small{align-self:center;margin:0}
+#gestao-escopo .gn-card h3,#gestao-escopo .gn-card p,#gestao-escopo .gn-card ul{grid-column:1/-1}
+html body #gestao-escopo .gn-card h3{margin-top:18px}
+html body #gestao-escopo .gn-card p{margin-top:8px;line-height:1.5}
+#gestao-escopo .gn-card ul{margin-top:14px}
+#gestao-escopo .gn-card li{padding:9px 0;line-height:1.4;text-wrap:pretty}
+}
+/* 30/12: quatro etapas em fundo verde, por pedido do usuário; emenda sem degrau com as entregas (também verdes) */
+#gestao-etapas{padding-top:110px;background:linear-gradient(180deg,#123826,#0B2618)}
+#gestao-entregas{background:#0B2618;padding-top:0}
+#gestao-entregas .gn-ent{padding-top:110px;border-top:1px solid rgba(216,190,142,.3)}
+html body #gestao-etapas .ge-h{color:#fff}html body #gestao-etapas .ge-h em{color:#D8BE8E}html body #gestao-etapas .ge-p{color:#C6D1CA}
+#gestao-etapas .gn-escada li{border-top-color:#D8BE8E}#gestao-etapas .gn-escada li+li:before{background:#D8BE8E}
+#gestao-etapas .gn-n{color:#D8BE8E}#gestao-etapas .gn-escada h3{color:#fff}#gestao-etapas .gn-escada p{color:#C6D1CA}
+@media(max-width:700px){#gestao-etapas{padding-top:72px}#gestao-entregas .gn-ent{padding-top:72px}}
+/* 30/12: "O que você recebe" em fundo branco, alternando com as etapas verdes */
+#gestao-entregas{background:#fff;padding-top:120px}
+#gestao-entregas .gn-ent{padding-top:0;border-top:0}
+html body #gestao-entregas .ge-h{color:#14301F}html body #gestao-entregas .ge-h em{color:#8C6B3C}html body #gestao-entregas .ge-p{color:#465A4E}
+#gestao-entregas .gn-lista li{border-color:#CBD6CF;color:#14301F}
+#gestao-experiencia{padding-top:24px}
+@media(max-width:700px){#gestao-entregas{padding-top:72px}#gestao-entregas .gn-ent{padding-top:0}}
+/* 30/12: "O que você recebe" no desenho da referência (gd-): lista com ícones, duas fotos e selo */
+#gestao-entregas{position:relative;overflow:hidden;padding-bottom:110px}
+#gestao-entregas:before{content:"";position:absolute;left:0;top:40px;width:190px;height:420px;background:radial-gradient(circle,rgba(184,149,95,.6) 1.1px,transparent 1.5px) 0 0/13px 13px;-webkit-mask:radial-gradient(ellipse at 0 50%,#000,transparent 70%);mask:radial-gradient(ellipse at 0 50%,#000,transparent 70%)}
+.gd-w{position:relative;display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1fr);gap:112px;align-items:center}
+html body #gestao-entregas .ge-h{margin:20px 0 22px;padding-bottom:22px;border-bottom:1px solid #D8BE8E}
+[data-view="gestao"] #gestao-entregas .ge-h em{font-style:italic!important;font-weight:500}
+.gd-lista{margin:20px 0 0;padding:0;list-style:none}
+.gd-lista li{display:flex;align-items:center;gap:18px;padding:10px 0;font-size:18px;line-height:1.35;font-weight:500;color:#14301F}
+.gd-lista li+li{border-top:1px solid #DCE4DF}
+.gd-lista i{flex:none;display:grid;place-items:center;width:42px;height:42px;margin:4px;border-radius:50%;background:linear-gradient(150deg,#1F5A3E,#0F2E1F);color:#E3CB9C;box-shadow:0 0 0 3px #fff,0 0 0 4px #B8955F}
+.gd-lista svg{width:21px;height:21px}
+.gd-fotos{position:relative;height:640px}
+.gd-fotos:before{content:"";position:absolute;right:-26px;top:-26px;width:210px;height:170px;border-radius:22px;background:linear-gradient(150deg,#1F5A3E,#0F2E1F)}
+.gd-fotos img{display:block;object-fit:cover}
+.gd-g{position:absolute;inset:0;width:100%;height:100%;border-radius:22px;box-shadow:0 0 0 6px #fff}
+.gd-p{position:absolute;left:-64px;bottom:56px;width:248px;height:304px;border:8px solid #fff;border-radius:22px;box-sizing:border-box;box-shadow:0 24px 44px -22px rgba(11,38,24,.5)}
+.gd-selo{position:absolute;right:-30px;bottom:48px;display:flex;align-items:center;gap:14px;padding:13px 30px 13px 14px;border-radius:99px;background:#fff;box-shadow:0 20px 44px -16px rgba(11,38,24,.5)}
+.gd-selo img{box-sizing:border-box;width:48px;height:48px;padding:10px;object-fit:contain;border-radius:50%;background:#0F2E1F}
+.gd-selo p{margin:0;font-size:15px;line-height:1.4;color:#465A4E}.gd-selo b{display:block;font-size:19px;line-height:1.25;font-weight:600;color:#8C6B3C}
+@media(max-width:1100px){.gd-w{grid-template-columns:minmax(0,1fr);gap:64px}.gd-fotos{height:600px;margin:0 26px 0 0}.gd-p{left:0;bottom:-28px}.gd-selo{right:-14px}}
+@media(max-width:700px){#gestao-entregas{padding-bottom:88px}#gestao-entregas:before{display:none}.gd-w{gap:52px}.gd-lista li{font-size:17px;gap:14px}.gd-fotos{height:430px;margin:0 12px 0 0}.gd-fotos:before{right:-12px;top:-12px;width:130px;height:110px}.gd-p{width:148px;height:182px;border-width:6px;bottom:-34px}.gd-selo{right:-4px;bottom:22px;gap:10px;padding:9px 18px 9px 10px}.gd-selo img{width:38px;height:38px;padding:8px}.gd-selo p{font-size:13px}.gd-selo b{font-size:16px}}
+@media(max-width:1340px){#gestao-entregas:before{display:none}}
+@media(max-width:700px){.gd-p{width:132px;height:166px;bottom:-44px}.gd-selo{bottom:auto;top:22px;right:-4px}}
+/* 30/12: abertura com as duas sócias juntas */
+.ga-foto{object-position:50% 0}
+@media(max-width:700px){.ga-fig{height:350px}}
+@media(max-width:700px){.ga-placa{bottom:52px}}
+/* 30/12: quatro etapas em cards brancos sobre o verde, no desenho da referência (gt-) */
+#gestao-etapas{position:relative;overflow:hidden;padding-bottom:120px}
+#gestao-etapas .ge-w{position:relative}
+#gestao-etapas:before{content:"";position:absolute;left:0;top:0;width:260px;height:460px;background:radial-gradient(circle,rgba(216,190,142,.5) 1.1px,transparent 1.5px) 0 0/13px 13px;-webkit-mask:radial-gradient(ellipse at 0 40%,#000,transparent 70%);mask:radial-gradient(ellipse at 0 40%,#000,transparent 70%)}
+.gt-topo{display:flex;flex-direction:column;align-items:center;text-align:center}
+#gestao-etapas .ga-tag{border-color:rgba(216,190,142,.4);background:rgba(255,255,255,.07);color:#fff}
+html body #gestao-etapas .ge-h{margin:22px 0 0;text-align:center}
+[data-view="gestao"] #gestao-etapas .ge-h em{display:block;font-style:italic!important;font-weight:500}
+.gt-topo .ge-h:after{content:"";display:block;width:220px;height:1px;margin:24px auto 0;background:linear-gradient(90deg,transparent,#D8BE8E,transparent)}
+html body #gestao-etapas .gt-topo .ge-p{margin:20px auto 0;max-width:none;text-align:center}
+.gt-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;width:min(1320px,calc(100vw - 72px));margin:60px 0 0 50%;padding:0;list-style:none;transform:translateX(-50%)}
+.gt-cards li{position:relative;padding:36px 28px 34px;border:1px solid #DCE4DF;border-radius:20px;background:linear-gradient(170deg,#fff 55%,#F3F6F4);box-shadow:0 26px 44px -26px rgba(0,0,0,.6)}
+.gt-cards li:before{content:"";position:absolute;left:28px;top:-3px;width:68px;height:5px;border-radius:5px;background:#C9A468}
+.gt-cab{display:flex;align-items:center;justify-content:space-between}
+.gt-cab i{display:grid;place-items:center;width:46px;height:46px;margin:4px;border-radius:50%;background:linear-gradient(150deg,#1F5A3E,#0F2E1F);color:#E3CB9C;box-shadow:0 0 0 3px #fff,0 0 0 4px #B8955F}
+.gt-cab svg{width:23px;height:23px}
+.gt-cab b{font-size:44px;line-height:1;font-weight:400;color:#C9A97A}
+#gestao-etapas .gt-cards h3{margin:24px 0 0;font-size:21px;line-height:1.3;font-weight:600;color:#14301F;text-wrap:balance}
+#gestao-etapas .gt-cards p{margin:12px 0 0;font-size:16px;line-height:1.55;color:#465A4E;text-align:left;text-wrap:pretty}
+@media(min-width:1101px){.gt-cards{grid-template-rows:auto auto auto}.gt-cards li{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}}
+@media(max-width:1100px){.gt-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px;width:min(720px,calc(100vw - 40px))}}
+@media(max-width:700px){#gestao-etapas{padding-bottom:80px}#gestao-etapas:before{display:none}.gt-cards{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:44px}.gt-cards li{padding:28px 24px}.gt-cards li:before{left:24px}#gestao-etapas .gt-cards h3{margin-top:18px}}
+/* 30/12: Advisor, "Como funciona o aconselhamento" (av-): medalhões com ícone e cards ligados por linha dourada */
+.av-etapas{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto;gap:0 22px;width:min(1320px,calc(100vw - 72px));margin:100px 0 0 50%;padding:0;list-style:none;transform:translateX(-50%)}
+.av-etapas li{position:relative;display:grid;grid-row:span 2;grid-template-rows:subgrid;align-content:start;padding:68px 28px 34px;border:1px solid rgba(216,190,142,.3);border-radius:20px;background:linear-gradient(170deg,#1B4A35,#12352A 60%,#0F2E1F);box-shadow:0 28px 46px -28px rgba(0,0,0,.7);text-align:center}
+.av-etapas li+li:before{content:"";position:absolute;z-index:-1;right:calc(50% + 46px);top:-1px;width:calc(100% + 22px - 92px);height:1px;background:#D8BE8E}
+.av-med{position:absolute;left:50%;top:-42px;display:grid;place-items:center;width:84px;height:84px;margin-left:-42px;box-sizing:border-box;border:1px solid #D8BE8E;border-radius:50%;background:linear-gradient(150deg,#1F5A3E,#0B2618);color:#E3CB9C;font-style:normal;box-shadow:0 0 0 7px #133828,0 16px 30px -12px rgba(0,0,0,.7)}
+.av-med svg{width:36px;height:36px}
+.av-med b{position:absolute;right:-5px;bottom:-3px;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#D8BE8E;color:#0F2E1F;font-size:14px;line-height:1;font-weight:600;box-shadow:0 0 0 4px #15402D}
+html body #advisor-etapas .av-etapas h3{margin:0;font-size:21px;line-height:1.3;font-weight:600;color:#fff;text-align:center;text-wrap:balance}
+html body #advisor-etapas .av-etapas p{margin:12px 0 0;font-size:16px;line-height:1.55;color:#C6D1CA;text-align:center;text-wrap:pretty}
+@media(max-width:1100px){.av-etapas{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;gap:76px 20px;width:min(720px,calc(100vw - 40px))}.av-etapas li{display:block}.av-etapas li:before{display:none}}
+@media(max-width:700px){.av-etapas{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:44px}.av-etapas li{padding:24px 22px 26px 104px;text-align:left}.av-med{left:22px;top:24px;width:60px;height:60px;margin:0;box-shadow:none}.av-med svg{width:27px;height:27px}.av-med b{width:24px;height:24px;font-size:13px;box-shadow:0 0 0 3px #1B4A35}html body #advisor-etapas .av-etapas h3{font-size:19px}html body #advisor-etapas .av-etapas h3,html body #advisor-etapas .av-etapas p{text-align:left}}
+.av-etapas li+li:before{z-index:0}.av-med{z-index:1}
+/* 30/12: Advisor com número no medalhão (o usuário preferiu número a ícone) */
+.av-med{font:400 36px/1 "Rethink Sans",Arial,sans-serif;font-variant-numeric:lining-nums;color:#EBD5A8}
+.av-med:after{content:"";position:absolute;inset:6px;border:1px solid rgba(216,190,142,.32);border-radius:50%}
+@media(max-width:700px){.av-med{font-size:26px}.av-med:after{inset:4px}}
+/* 31/12: InHouse, Advisor e Office com o card do organograma da Gestão (cx-) */
+.cx-cards{display:grid;gap:22px 20px;width:min(1400px,calc(100vw - 72px));margin:0 0 0 50%;transform:translateX(-50%)}
+.cx-card{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;align-content:start;padding:26px 26px 24px;border:1px solid #CBD6CF;border-radius:16px;background:#fff;box-shadow:0 14px 34px -18px rgba(15,46,31,.24);text-align:left}
+.cx-card i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:linear-gradient(150deg,#1F5A3E,#0F2E1F);color:#E3CB9C;box-shadow:0 0 0 5px rgba(20,56,42,.08)}
+.cx-card svg{width:21px;height:21px}
+html body .cx-card small{align-self:center;margin:0;font-size:15px;line-height:1.3;font-weight:500;letter-spacing:0;text-transform:none;color:#8C6B3C}
+.cx-card h3,.cx-card p,.cx-card ul{grid-column:1/-1}
+html body .ge-sec .cx-card h3{margin:18px 0 0;font-size:22px;line-height:1.25;font-weight:500;color:#14301F;text-align:left;text-wrap:balance}
+html body .ge-sec .cx-card p{margin:8px 0 0;font-size:16px;line-height:1.5;color:#465A4E;text-align:left;text-wrap:pretty}
+.cx-card ul{margin:16px 0 0;padding:0;list-style:none}
+.cx-card li{padding:10px 0;border-top:1px solid #DCE4DF;font-size:16px;line-height:1.4;color:#14301F;text-wrap:pretty}
+.cx-card li:last-child{padding-bottom:0}
+@media(min-width:1001px){.cx-4{grid-template-columns:repeat(4,minmax(0,1fr))}.cx-5{grid-template-columns:repeat(6,minmax(0,1fr));width:min(1240px,calc(100vw - 72px))}.cx-5 .cx-card{grid-column:span 2}.cx-5 .cx-card:nth-child(4){grid-column:2/span 2}
+.cx-card{grid-row:span 4;grid-template-rows:subgrid;row-gap:0}.cx-5 .cx-card:nth-child(n+4){margin-top:22px}.cx-cards{row-gap:0}}
+@media(max-width:1000px) and (min-width:701px){.cx-cards{grid-template-columns:repeat(2,minmax(0,1fr));width:calc(100vw - 40px)}.cx-5 .cx-card:last-child{grid-column:1/-1}}
+@media(max-width:700px){.cx-cards{width:calc(100vw - 40px);gap:18px}.cx-card{padding:24px 22px 22px}}
+/* Expert e Executa: título ao lado do ícone; cabeçalhos centralizados como na Gestão */
+html body .ge-sec .cx-lado .cx-card h3{grid-column:2;align-self:center;margin:0}
+html body .ge-sec .cx-lado .cx-card p{margin-top:16px}
+@media(min-width:1001px){.cx-6{grid-template-columns:repeat(3,minmax(0,1fr));width:min(1240px,calc(100vw - 72px))}.cx-lado{row-gap:20px}.cx-lado .cx-card{grid-row:auto;grid-template-rows:none;margin-top:0!important}}
+@media(min-width:701px) and (max-width:1220px){.cx-4{grid-template-columns:repeat(2,minmax(0,1fr));width:min(860px,calc(100vw - 40px))}.cx-4 .cx-card:nth-child(n+3){margin-top:20px}}
+@media(min-width:701px) and (max-width:1000px){.cx-4 .cx-card:nth-child(n+3){margin-top:0}}
+#inhouse-escopo .ge-cab,#advisor-escopo .ge-cab,#office-escopo .ge-cab,#expert-servico .ge-cab,#executa .ge-cab{display:block;text-align:center}
+html body #inhouse-escopo .ge-h,html body #advisor-escopo .ge-h,html body #office-escopo .ge-h,html body #expert-servico .ge-h,html body #executa .ge-h{max-width:none;text-align:center}
+html body :is(#inhouse-escopo,#advisor-escopo,#office-escopo,#expert-servico,#executa) .ge-cab .ge-p{max-width:620px;margin:18px auto 0;text-align:center;text-wrap:balance}
+/* 31/12: Expert e Executa em páginas separadas */
+#executa-servico .ge-cab{display:block;text-align:center}
+html body #executa-servico .ge-h{max-width:none;text-align:center}
+html body #executa-servico .ge-cab .ge-p{max-width:620px;margin:18px auto 0;text-align:center;text-wrap:balance}
+.kr-abre .ge-p a{color:#14301F;font-weight:500;text-decoration:underline;text-decoration-color:#B8955F;text-underline-offset:4px}
+/* 31/12: aberturas das outras páginas no card da Gestão (ga-curto = sem a palavra ao fundo) */
+.ga-curto .ga-card{padding-bottom:44px}
+.ga-curto .ga-fig{height:auto;min-height:560px}.ga-curto .ga-foto{position:absolute;inset:0}
+.ga-curto .ga-txt{padding:44px 0 12px}
+.ga-curto .ga-txt .ge-h em{display:block;font-style:italic!important;font-weight:500}
+.ga-curto .ga-txt>p+p{margin-top:14px}
+.ga-curto .ga-txt a{color:#14301F;font-weight:500;text-decoration:underline;text-decoration-color:#B8955F;text-underline-offset:4px}
+.ga-curto .ge-quem{margin:24px 0 0;padding:20px 0 0;border-top:1px solid #DCE4DF}
+.ga-curto .ge-quem h3{margin:0 0 6px;font-size:18px;line-height:1.35;font-weight:600;color:#14301F}
+@media(max-width:1100px){.ga-curto .ga-card{padding-bottom:32px}.ga-curto .ga-fig{height:520px;min-height:0}.ga-curto .ga-txt{padding:58px 22px 0}}
+@media(max-width:700px){.ga-curto .ga-card{padding-bottom:26px}.ga-curto .ga-fig{height:400px}.ga-curto .ga-txt{padding:56px 10px 0}}
