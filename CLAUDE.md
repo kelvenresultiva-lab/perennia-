@@ -713,3 +713,4 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - Search Console: em 31/12 a conta do Kelven não tinha acesso à propriedade. Do nosso computador, o domínio responde 403 a quem se apresenta como Googlebot/bingbot (a Hostinger bloqueia robô falso pelo IP). Falta confirmar com a inspeção de URL do Search Console que o Googlebot de verdade entra.
 - Situação: publicado no GitHub, na Vercel e na Hostinger em 31/12 (pacote host23).
 - 31/12: abertura da Office com foto de banco assets/svc/office-abertura.webp (Unsplash 1713947506934) no lugar da Patrícia, sem plaquinha. Script office-abertura.mjs. Publicado (host23).
+- 31/12: prévia do link no WhatsApp DESLIGADA a pedido do usuário: regra no `.htaccess` (gerada pelo empacotador) responde 403 a quem se identifica como `WhatsApp`. As tags og continuam para as outras redes. Só vale na Hostinger. Para voltar, tirar as 3 linhas "^WhatsApp" do empacotador. Publicado (host24, só o .htaccess).

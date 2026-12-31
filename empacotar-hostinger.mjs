@@ -50,6 +50,9 @@ fs.writeFileSync(path.join(PARA,'.htaccess'),`Options -Indexes -MultiViews
 DirectoryIndex index.html index.php
 <IfModule mod_rewrite.c>
 RewriteEngine On
+# link enviado no WhatsApp aparece sem a prévia (foto e título), a pedido do cliente em 31/12/2026
+RewriteCond %{HTTP_USER_AGENT} ^WhatsApp [NC]
+RewriteRule ^ - [F,L]
 RewriteCond %{HTTP_HOST} ^www\\.(.+)$ [NC]
 RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
 # páginas que foram reunidas em Soluções (29/12/2026)
