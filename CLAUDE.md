@@ -711,5 +711,5 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - `lib.php`: aceita `nx-resumo` e ligações para solucoes, reforma-tributaria, metodo-legacy e sobre.
 - O Google aposentou o resultado de FAQ em 05/2026 e não usa llms.txt; por isso não há FAQPage nos artigos, e o `public/llms.txt` serve só a outras IAs (atualizar à mão).
 - Search Console: em 31/12 a conta do Kelven não tinha acesso à propriedade. Do nosso computador, o domínio responde 403 a quem se apresenta como Googlebot/bingbot (a Hostinger bloqueia robô falso pelo IP). Falta confirmar com a inspeção de URL do Search Console que o Googlebot de verdade entra.
-- Situação: publicado no GitHub e na Vercel em 31/12; falta a Hostinger (domínio próprio).
-- 31/12: abertura da Office com foto de banco assets/svc/office-abertura.webp (Unsplash 1713947506934) no lugar da Patrícia, sem plaquinha. Script office-abertura.mjs. Falta a Hostinger.
+- Situação: publicado no GitHub, na Vercel e na Hostinger em 31/12 (pacote host23).
+- 31/12: abertura da Office com foto de banco assets/svc/office-abertura.webp (Unsplash 1713947506934) no lugar da Patrícia, sem plaquinha. Script office-abertura.mjs. Publicado (host23).
