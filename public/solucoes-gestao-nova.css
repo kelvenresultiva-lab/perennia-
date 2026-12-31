@@ -129,9 +129,9 @@ html body .ga-txt .ge-h{margin:22px 0 24px;padding-bottom:24px;border-bottom:1px
 @media(max-width:1100px){.ga-palavra{height:84px}.ga-palavra span{padding-top:14px}}
 @media(max-width:700px){.ga-palavra{height:60px}.ga-palavra span{padding-top:12px}}
 /* 30/12: pé da hero em recorte (prefixo gr-) */
-html body #quem-gestao .gr-rec{height:clamp(70px,6.25vw,120px)!important}
-#quem-gestao .gr-m{display:none!important}
-@media(max-width:700px){#quem-gestao .gr-d{display:none!important}html body #quem-gestao .gr-m{display:block!important;height:48px!important}}
+html body :is(#quem-gestao,#quem-advisor,#quem-expert,#quem-executa,#quem-compliance,#quem-office,#quem-inhouse,#solucoes) .gr-rec{height:clamp(70px,6.25vw,120px)!important}
+:is(#quem-gestao,#quem-advisor,#quem-expert,#quem-executa,#quem-compliance,#quem-office,#quem-inhouse,#solucoes) .gr-m{display:none!important}
+@media(max-width:700px){:is(#quem-gestao,#quem-advisor,#quem-expert,#quem-executa,#quem-compliance,#quem-office,#quem-inhouse,#solucoes) .gr-d{display:none!important}html body :is(#quem-gestao,#quem-advisor,#quem-expert,#quem-executa,#quem-compliance,#quem-office,#quem-inhouse,#solucoes) .gr-m{display:block!important;height:48px!important}}
 /* 30/12: cabeçalho do escopo centralizado (título em cima, subtítulo embaixo); linhas do organograma com espessura igual */
 #gestao-escopo .gn-cab{display:block;max-width:760px;margin:0 auto 48px}
 html body #gestao-escopo .gn-cab .ge-h{text-align:center}
@@ -278,3 +278,112 @@ html body #executa-servico .ge-cab .ge-p{max-width:620px;margin:18px auto 0;text
 .ga-curto .ge-quem h3{margin:0 0 6px;font-size:18px;line-height:1.35;font-weight:600;color:#14301F}
 @media(max-width:1100px){.ga-curto .ga-card{padding-bottom:32px}.ga-curto .ga-fig{height:520px;min-height:0}.ga-curto .ga-txt{padding:58px 22px 0}}
 @media(max-width:700px){.ga-curto .ga-card{padding-bottom:26px}.ga-curto .ga-fig{height:400px}.ga-curto .ga-txt{padding:56px 10px 0}}
+/* 31/12: Advisor, marcos das sócias (am-) */
+.am-sec{overflow:hidden;padding:110px 0 100px;background:#06200F}
+.am-foto{position:absolute;top:0;right:0;width:min(860px,58%);height:620px;pointer-events:none;-webkit-mask-image:linear-gradient(#000 58%,transparent 98%);mask-image:linear-gradient(#000 58%,transparent 98%)}
+.am-foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 12%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%);mask-image:linear-gradient(90deg,transparent,#000 26%)}
+.am-w{position:relative;z-index:1}
+.am-cab{max-width:500px;min-height:330px}
+html body .am-cab .ge-h{margin:0;text-align:left}html body .am-cab .ge-h em{display:block}
+html body .am-cab .ge-p{max-width:400px;margin:24px 0 0;color:#D3DCD6}
+.am-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:0;padding:0;list-style:none}
+html body .am-link{margin:38px 0 0}html body .am-link a{color:#F3EFE6}
+@media(max-width:1100px){.am-sec{padding:0 0 76px}.am-foto{position:relative;display:block;width:100%;height:460px}.am-foto img{object-position:50% 20%;-webkit-mask-image:none;mask-image:none}.am-cab{max-width:none;min-height:0;margin:-34px 0 40px}html body .am-cab .ge-p{max-width:560px;margin-top:16px}}
+@media(max-width:800px){.am-foto{height:330px}.am-lista{grid-template-columns:minmax(0,1fr);gap:16px}}
+/* 31/12: Advisor, responsabilidades num card só */
+.ap-card{display:flex;align-items:center;gap:32px;box-sizing:border-box;max-width:900px;margin:0 auto;padding:38px 44px;border:1px solid #CBD6CF;border-radius:20px;background:#fff;box-shadow:0 26px 48px -34px rgba(11,38,24,.4)}
+.ap-card i{flex:none;display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:linear-gradient(150deg,#1F5A3E,#0B2618);color:#E3CB9C;box-shadow:0 0 0 6px #EEF3F0}
+.ap-card svg{width:32px;height:32px}
+html body .ap-card h3{margin:0;font-size:23px;line-height:1.3;font-weight:600;color:#14301F}
+html body .ap-card p{margin:8px 0 0;font-size:18px;line-height:1.6;color:#3F4D45;text-wrap:pretty}
+@media(max-width:700px){.ap-card{flex-direction:column;align-items:flex-start;gap:20px;padding:26px 22px 28px}.ap-card i{width:58px;height:58px}.ap-card svg{width:27px;height:27px}html body .ap-card h3{font-size:21px}html body .ap-card p{font-size:17px}}
+html body .ap-card p a{color:#14301F;font-weight:500;text-decoration:underline;text-decoration-color:#B8955F;text-underline-offset:4px}
+#quem-advisor .ga-fig:after{content:"";position:absolute;inset:0;border-radius:18px;background:linear-gradient(200deg,rgba(20,62,42,.42),rgba(20,62,42,.1) 38%,transparent 60%);pointer-events:none}#quem-advisor .ga-selo{z-index:2}
+/* 31/12: marcos do Advisor no card recortado da home */
+.am-lista li{--W:74px;--H:66px;position:relative;z-index:0;isolation:isolate;box-sizing:border-box;padding:100px 30px 118px;filter:drop-shadow(0 22px 26px rgba(0,0,0,.4))}
+.am-lista li:before,.am-lista li:after{content:"";position:absolute;z-index:-1;-webkit-mask:var(--am-notch);mask:var(--am-notch);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+--am-notch:
+    linear-gradient(#000,#000) 0 calc(var(--H) + var(--R) - 1px) / 100% calc(100% - var(--H) - var(--R) + 1px),
+    linear-gradient(#000,#000) calc(var(--R) - 1px) var(--H) / calc(100% - var(--R) + 1px) calc(var(--R) + 1px),
+    radial-gradient(circle at 100% 100%,#000 calc(var(--R) - .5px),transparent var(--R)) 0 var(--H) / var(--R) var(--R),
+    linear-gradient(#000,#000) calc(var(--W) + var(--R) - 1px) 0 / calc(100% - var(--W) - var(--R) + 1px) calc(var(--H) + 2px),
+    linear-gradient(#000,#000) var(--W) calc(var(--R) - 1px) / calc(var(--R) + 1px) calc(var(--H) - var(--R) + 2px),
+    radial-gradient(circle at 100% 100%,#000 calc(var(--R) - .5px),transparent var(--R)) var(--W) 0 / var(--R) var(--R),
+    radial-gradient(circle at 0 0,transparent calc(var(--C) - .5px),#000 var(--C)) calc(var(--W) - var(--C)) calc(var(--H) - var(--C)) / calc(var(--C) + 1px) calc(var(--C) + 1px)}
+.am-lista li:before{--R:14px;--C:14px;inset:0;border-radius:0 16px 16px 16px;background:#5F6B4C}
+.am-lista li:after{--R:13px;--C:15px;inset:1px;border-radius:0 15px 15px 15px;background:linear-gradient(180deg,#0B2217 0%,#0F2E1F 42%,#17452E 100%)}
+.am-ico{position:absolute;top:4px;left:4px;display:grid;place-items:center;width:58px;height:56px;border-radius:8px;background:linear-gradient(145deg,#FBF6EC,#E9D9B8);outline:1px solid rgba(216,190,142,.4);outline-offset:3px}
+.am-ico svg{width:28px;height:28px;fill:none;stroke:#14301F;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.am-seta{position:absolute;top:20px;right:20px;display:grid;place-items:center;box-sizing:border-box;width:64px;height:32px;border:1px solid rgba(243,235,218,.5);border-radius:999px;background:rgba(8,26,17,.55);color:#F3EBDA;transition:background .25s,color .25s,border-color .25s}
+.am-seta:after{content:"";position:absolute;inset:-7px}
+.am-seta svg{width:22px;height:14px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.am-lista li:hover .am-seta,.am-seta:focus-visible{background:linear-gradient(135deg,#DCC496,#B8955F);border-color:transparent;color:#14301F}
+html body .am-lista h3{margin:0;font-size:28px;line-height:1.2;font-weight:300;letter-spacing:-.02em;color:#F3EFE6}
+html body .am-lista h3:after{content:"";display:block;height:1px;margin:20px 0 0;background:linear-gradient(90deg,rgba(243,235,218,.45),rgba(243,235,218,.05))}
+html body .am-lista p{margin:18px 0 0;font-size:16.5px;line-height:1.6;color:#D5DDD7;text-wrap:pretty}
+.am-ano{position:absolute;right:24px;bottom:10px;font:200 104px/.8 "Rethink Sans",Arial,sans-serif;font-variant-numeric:lining-nums;letter-spacing:-.04em;background:linear-gradient(rgba(226,200,148,.9),rgba(226,200,148,.34));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:1100px) and (min-width:801px){.am-lista li{padding:96px 22px 100px}html body .am-lista h3{font-size:23px}.am-ano{font-size:80px;right:18px}}
+@media(max-width:800px){.am-lista li{padding:92px 24px 104px}.am-ano{font-size:92px;right:18px}}
+/* 31/12: Advisor, temas do conselho em fundo branco, emendando com a abertura */
+:is(#advisor-escopo,#office-escopo,#inhouse-escopo).ge-sec{background:#fff;padding-top:36px}
+@media(max-width:700px){:is(#advisor-escopo,#office-escopo,#inhouse-escopo).ge-sec{padding-top:8px}}
+/* 31/12: Advisor, "O que você recebe" claro (reaproveita gd-) */
+.av-rec .gd-w{grid-template-columns:minmax(0,.84fr) minmax(0,1fr);gap:108px}
+.av-rec .gd-fotos{height:500px}
+.av-rec .gd-p{width:220px;height:228px;bottom:-44px}
+@media(max-width:1100px){.av-rec .gd-w{grid-template-columns:minmax(0,1fr);gap:64px}.av-rec .gd-fotos{height:560px}.av-rec{padding-bottom:140px}}
+@media(max-width:700px){.av-rec .gd-w{gap:52px}.av-rec .gd-fotos{height:300px}.av-rec .gd-p{width:128px;height:134px;bottom:-52px}.av-rec{padding-bottom:116px}}
+html body .av-rec .gd-txt .ge-h{margin-top:22px}
+/* 31/12: Executa, cards dos 12 serviços: respiro entre os dois parágrafos */
+html body section#portfolio.ex-serv .sv-item .sv-obs{margin-top:10px!important}
+/* 31/12: Executa, "Projetos que executamos" em fundo verde (cards continuam brancos) */
+#executa-servico.ge-verde{background:radial-gradient(60% 70% at 50% 0,#17452F,transparent 75%),#0B2618}
+#executa-servico .cx-card{border-color:transparent;box-shadow:0 24px 40px -22px rgba(0,0,0,.6)}
+/* 31/12: Office, foto própria: não cortar as cabeças em tela média */
+@media(max-width:1100px){#office-experiencia .am-foto img{object-position:50% 3%}}
+/* 31/12: Office, "O que você recebe" claro, fotos à esquerda (gd-) */
+html body .of-rec .gd-txt .ge-h{margin-top:22px}
+.of-rec .gd-lista li{padding:7px 0}
+@media(min-width:1101px){.of-rec .gd-w{grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:120px}.of-rec .gd-fotos{order:-1;height:680px}
+.of-rec .gd-fotos:before{right:auto;left:-26px}.of-rec .gd-p{left:auto;right:-64px;width:240px;height:256px;bottom:52px}}
+@media(max-width:1100px){.of-rec{padding-bottom:140px}.of-rec .gd-g{object-position:50% 6%}.of-rec .gd-p{width:200px;height:214px}}
+@media(max-width:700px){.of-rec{padding-bottom:116px}.of-rec .gd-fotos{height:400px}.of-rec .gd-p{width:132px;height:140px;bottom:-52px}}
+/* 31/12: Office, fundo quadriculado no início de "O que estruturamos no seu escritório" (modelo enviado) */
+:is(#office-escopo,#inhouse-escopo).ge-sec{position:relative;isolation:isolate;padding-top:100px}
+:is(#office-escopo,#inhouse-escopo):before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:720px;background:url("assets/quadriculado.svg") 50% -28px/1440px 720px repeat-x;-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 55%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 55%,transparent);pointer-events:none}
+@media(max-width:700px){:is(#office-escopo,#inhouse-escopo).ge-sec{padding-top:56px}:is(#office-escopo,#inhouse-escopo):before{height:480px;background-size:960px 480px}}
+/* 31/12: Office, quatro etapas no celular: cards com número ao lado, ligados por fio dourado (computador não muda) */
+@media(max-width:700px){
+html body #office-etapas{padding-bottom:76px}
+#office-etapas:after{display:none}
+html body #office-etapas .kr-centro{margin-bottom:36px}
+html body #office-etapas .ge-h em{display:block}
+html body #office-etapas .ge-etapas{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+html body #office-etapas .ge-etapas li,html body #office-etapas .ge-etapas li:last-child{padding:24px 20px 26px 98px;border:1px solid rgba(216,190,142,.3);border-radius:20px;background:linear-gradient(170deg,#1B4A35,#12352A 60%,#0F2E1F);box-shadow:0 22px 34px -24px rgba(0,0,0,.7);text-align:left}
+html body #office-etapas .ge-etapas li+li:before{display:block;left:50px;right:auto;top:-21px;bottom:auto;width:1px;height:20px;background:#D8BE8E}
+html body #office-etapas .ge-n{left:20px;top:24px;width:60px;height:60px;box-sizing:border-box;transform:none;border:1px solid #D8BE8E;background:linear-gradient(150deg,#1F5A3E,#0B2618);color:#EBD5A8;font-size:26px;font-weight:400;box-shadow:inset 0 0 0 4px #133828,inset 0 0 0 5px rgba(216,190,142,.32)}
+html body #office-etapas .ge-etapas h3{margin:0;font-size:19px;line-height:1.3;font-weight:600;text-align:left}
+html body #office-etapas .ge-etapas p{margin:10px 0 0;font-size:16px;line-height:1.55;text-align:left;text-wrap:pretty}
+}
+@media(max-width:350px){html body #office-etapas .ge-etapas li,html body #office-etapas .ge-etapas li:last-child{padding-left:84px;padding-right:16px}html body #office-etapas .ge-n{left:14px;width:56px;height:56px}html body #office-etapas .ge-etapas li+li:before{left:42px}}
+/* 31/12: marcos das sócias (Office e Advisor) no celular: título em duas linhas, centralizado e fora da foto; textos dos cards proporcionais */
+@media(max-width:700px){
+.am-cab{margin:4px 0 34px;text-align:center}
+html body .am-cab .ge-h{font-size:clamp(22px,7.2vw,34px);line-height:1.22;text-align:center}
+html body .am-cab .ge-p{max-width:none;margin:14px auto 0;font-size:16px;line-height:1.55;text-align:center;text-wrap:balance}
+.am-lista li{padding:88px 24px 92px}
+html body .am-lista h3{font-size:24px}html body .am-lista h3:after{margin-top:16px}
+html body .am-lista p{margin-top:14px;font-size:16px;line-height:1.55}
+.am-ano{font-size:76px}
+html body .am-link{margin-top:32px;text-align:center}
+}
+/* 31/12: InHouse, "O que você recebe" em versão clara */
+html body .ih-rec .gd-txt .ge-h{margin-top:22px}
+.ih-rec .gd-lista li{padding:7px 0}
+.ih-rec .gd-p{width:216px;height:230px}
+@media(min-width:1101px){.ih-rec .gd-fotos{height:680px}}
+@media(max-width:1100px){.ih-rec{padding-bottom:140px}.ih-rec .gd-g{object-position:50% 20%}}
+@media(max-width:700px){.ih-rec{padding-bottom:116px}.ih-rec .gd-fotos{height:400px}.ih-rec .gd-p{width:128px;height:136px;bottom:-52px}}
+/* 31/12: seta da hero sempre abaixo do recorte, que cresce com a tela (antes encostava em monitores largos) */
+@media(min-width:1200px){html body :is(#quem-gestao,#quem-advisor,#quem-expert,#quem-executa,#quem-compliance,#quem-office,#quem-inhouse,#solucoes){padding-top:calc(clamp(70px,6.25vw,120px) + clamp(82px,8vw - 34px,120px))!important}
+html body :is(#quem-gestao,#quem-advisor,#quem-expert,#quem-executa,#quem-compliance,#quem-office,#quem-inhouse,#solucoes)>.in-hero-cue{top:calc(clamp(70px,6.25vw,120px) + 14px)}}
