@@ -698,4 +698,8 @@ Como funciona (22/11): etapas em círculos verdes com ícones dourados (document
 - 31/12: Expert, #expert-etapas no celular (≤700px) em cards brancos com número ao lado, fio dourado e quadriculado, sem a palavra EXPERT; computador igual. Só CSS.
 - 31/12: Expert, números dos passos no celular menores (38px) e claros; o usuário achou o medalhão de 60px pesado.
 - 31/12: Office e Advisor, números das etapas no celular também menores (38px) e leves.
-- 31/12/2026: PUBLICADO no GitHub/Vercel e no domínio (pacote host20): etapas de Expert, Office e Advisor no celular com números menores.
+- 31/12/2026: etapas de Expert, Office e Advisor no celular enviadas só ao GitHub/Vercel (e7551b0); o usuário pediu para NÃO subir na Hostinger ainda.
+- 31/12: Executa, #executa-etapas no celular com o mesmo desenho da Office (cards, número de 38px, fio), sem a palavra EXECUTA. Só CSS. Não publicado.
+- 31/12: hero das páginas de serviço com textos maiores e escala única (título ~66px, frase dourada ~30px, texto ~19px em 1440; celular também maior). 360° acompanha no texto, etiqueta e lista; título dela igual. Regra no fim de solucoes-gestao-nova.css. Não publicado.
+- 31/12: abertura (abaixo da hero) da Office com a Patrícia de amarelo e da InHouse com foto de banco assets/svc/inhouse-abertura.webp (Unsplash 1768876798766), sem plaquinha; Joana sozinha só na Executa. Script aberturas-office-inhouse.mjs. Não publicado.
+- 31/12: Compliance, Mapa LEGACY no celular (≤700px) com situação em etiqueta colorida e bloco final verde. Só CSS, computador igual. Não publicado.

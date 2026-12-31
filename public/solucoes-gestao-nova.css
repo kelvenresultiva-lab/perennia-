@@ -417,3 +417,61 @@ html body #office-etapas .ge-n,html body #advisor-etapas .av-med{left:20px;top:2
 html body #advisor-etapas .av-med:after{display:none}
 html body #office-etapas .ge-etapas li+li:before{left:38px;background:rgba(216,190,142,.45)}
 }
+/* 31/12: Executa, etapas no celular iguais às da Office: cards com número pequeno ao lado e fio entre eles (computador não muda) */
+@media(max-width:700px){
+html body #executa-etapas{padding-bottom:76px}
+#executa-etapas:after{display:none}
+html body #executa-etapas .kr-centro{margin-bottom:36px}
+html body #executa-etapas .ge-h em{display:block}
+html body #executa-etapas .kr-centro .ge-p{text-wrap:balance}
+html body #executa-etapas .ge-etapas{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+html body #executa-etapas .ge-etapas li,html body #executa-etapas .ge-etapas li:last-child{padding:22px 20px 24px 74px;border:1px solid rgba(216,190,142,.3);border-radius:20px;background:linear-gradient(170deg,#1B4A35,#12352A 60%,#0F2E1F);box-shadow:0 22px 34px -24px rgba(0,0,0,.7);text-align:left}
+html body #executa-etapas .ge-etapas li+li:before{display:block;left:38px;right:auto;top:-21px;bottom:auto;width:1px;height:20px;background:rgba(216,190,142,.45)}
+html body #executa-etapas .ge-n{left:20px;top:21px;width:38px;height:38px;box-sizing:border-box;transform:none;border:1px solid rgba(216,190,142,.38);background:rgba(216,190,142,.1);color:#EBD5A8;font-size:16px;font-weight:500;box-shadow:none}
+html body #executa-etapas .ge-etapas h3{margin:0;font-size:19px;line-height:1.3;font-weight:600;text-align:left}
+html body #executa-etapas .ge-etapas p{margin:10px 0 0;font-size:16px;line-height:1.55;text-align:left;text-wrap:pretty}
+}
+/* 31/12: hero das páginas de serviço com textos maiores, mesma escala em todas (regra única) */
+@media(min-width:761px){
+html body .hero.perennia-hero.hv-hero.sf-hero.nx-hero-l .perennia-copy>h1{font-size:clamp(44px,4.6vw,74px)!important;line-height:1.08!important;max-width:1000px!important}
+html body .hero.perennia-hero.hv-hero.sf-hero .perennia-copy>p:not(.hv-local){max-width:880px!important;font-size:clamp(17px,1.32vw,21px)!important;line-height:1.6!important}
+html body .sf-hero .perennia-copy .sf-tag{margin-bottom:16px;font-size:clamp(24px,2.1vw,33px);line-height:1.3}
+html body .hero.perennia-hero.hv-hero.sf-hero .ks-kicker{font-size:12.5px!important}
+html body .hero.perennia-hero.hv-hero.sf-hero .perennia-copy>.hv-local{font-size:clamp(17px,1.32vw,20px)!important;line-height:1.5!important}
+html body .sf-hero .sf-mig,html body .sf-hero .sf-mig *{font-size:15.5px}
+}
+@media(max-width:760px){
+html body .hero.perennia-hero.hv-hero.sf-hero.nx-hero-l .perennia-copy>h1{font-size:clamp(28px,9vw,44px)!important;line-height:1.12!important}
+html body .sf-hero .perennia-copy .sf-tag{font-size:clamp(20px,5.8vw,26px);line-height:1.32}
+html body .hero.perennia-hero.hv-hero.sf-hero .perennia-copy>p:not(.hv-local){font-size:17px!important;line-height:1.6!important}
+}
+html body .hero.perennia-hero.hv-hero.sf-hero .perennia-copy>p:not(.hv-local),html body .sf-hero .perennia-copy .sf-tag{text-wrap:balance!important}
+@media(min-width:761px){
+html body .hero.perennia-hero.sb2-hero#perennia-360 .perennia-copy>p{max-width:560px!important;font-size:clamp(17px,1.32vw,21px)!important;line-height:1.6!important}
+html body .hero.perennia-hero.sb2-hero#perennia-360 .ks-kicker{font-size:12.5px!important}
+html body .hero.perennia-hero.sb2-hero#perennia-360 .perennia-copy li{font-size:14.5px!important}
+}
+@media(min-width:761px) and (max-width:1200px){html body .hero.perennia-hero.sb2-hero#perennia-360 .perennia-copy>p{max-width:390px!important}}
+/* 31/12: Compliance, Mapa LEGACY no celular: situação em etiqueta colorida ao lado da frente; parte de baixo em verde (sem bege) */
+@media(max-width:700px){
+html body #recebe-compliance .lgy-map{border-color:rgba(15,46,31,.14);border-radius:20px}
+html body #recebe-compliance .nx-map-top{gap:5px;padding:22px 20px 20px}
+html body #recebe-compliance .nx-map-top b{font-size:20px;line-height:1.25}
+html body #recebe-compliance .nx-map-top span{font-size:14px}
+html body #recebe-compliance .nx-map-l{padding:6px 20px 10px}
+html body #recebe-compliance .lgy-map tbody tr{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 12px;padding:18px 0}
+html body #recebe-compliance .lgy-map tbody th{font-size:17px;line-height:1.3;font-weight:600}
+html body #recebe-compliance .lgy-map td:nth-child(2){display:inline-flex;align-items:center;gap:7px;padding:5px 11px 5px 9px;border-radius:99px;background:#EFF2F0;color:#45564C;font-size:13.5px;font-weight:600;line-height:1.3;white-space:nowrap}
+html body #recebe-compliance .lgy-map td:nth-child(2):has(.a){background:#FBF1D9;color:#6E4F10}
+html body #recebe-compliance .lgy-map td:nth-child(2):has(.p){background:#FBE9E4;color:#8A3620}
+html body #recebe-compliance .lgy-map td:nth-child(2):has(.c){background:#E2F1E8;color:#1B5A3B}
+html body #recebe-compliance .lgy-map td .nx-d{flex:none;width:8px;height:8px;margin:0;border:0;background:#8A978F}
+html body #recebe-compliance .lgy-map td .nx-d.a{background:#C99A2E}
+html body #recebe-compliance .lgy-map td .nx-d.p{background:#A84B32}
+html body #recebe-compliance .lgy-map td .nx-d.c{background:#2C7650}
+html body #recebe-compliance .lgy-map td:nth-child(3){grid-column:1/-1;font-size:16px;line-height:1.5;color:#4A5D52}
+html body #recebe-compliance .nx-map-r{padding:10px 20px 14px;background:linear-gradient(170deg,#1A4632,#0F2E1F)}
+html body #recebe-compliance .nx-map-r div{padding:18px 0;border-top-color:rgba(216,190,142,.24)}
+html body #recebe-compliance .nx-map-r h3{margin:0 0 5px;font-size:17.5px;color:#EBD5A8}
+html body #recebe-compliance .nx-map-r p{font-size:16px;line-height:1.5;color:#E3EAE5;text-wrap:pretty}
+}
