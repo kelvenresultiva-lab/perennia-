@@ -33,3 +33,19 @@ html body section#perguntas.ks-faq{background:radial-gradient(60% 45% at 12% 8%,
 #perguntas .ks-faq-item[open] summary{border-bottom:1px solid rgba(184,149,95,.4)!important}
 #perguntas .in-eyebrow{box-shadow:inset 0 0 0 1px rgba(216,190,142,.45)!important}
 html body #contatos.ks-footer-cream{background:#fff!important}
+
+/* 31/12: WhatsApp e e-mail ao lado do endereço (pedido do usuário) */
+html body .es-head:has(.es-cts){max-width:1180px}
+.es-cts{display:grid;grid-template-columns:456fr 230fr 414fr;gap:16px;width:100%;margin-top:26px}
+.es-cts .es-c{box-sizing:border-box;width:100%;max-width:none;min-width:0;margin:0;padding:18px 16px;gap:12px;font-size:15px;line-height:1.450;font-family:"Rethink Sans",Arial,sans-serif;font-weight:400;text-decoration:none;transition:border-color .2s}
+.es-cts button.es-c{cursor:pointer}
+.es-cts .es-c>span:last-child{min-width:0}
+.es-cts small{display:block;margin-bottom:2px;font-size:13.500px;font-weight:600;color:#7A5C2F}
+.es-cts .fc-wa{fill:#E3C98F;stroke:none}
+.es-cts button.es-c:hover,.es-cts a.es-c:hover{border-color:#B8955F}
+.es-cts .es-c:focus-visible{outline:2px solid #B8955F;outline-offset:3px}
+.es-cts .es-pin{width:46px;height:46px}.es-cts .es-pin svg{width:23px;height:23px}
+.es-cts .es-c>span:last-child{text-wrap:balance}
+.es-cts .es-mail{white-space:nowrap}
+@media(max-width:1200px){.es-cts{grid-template-columns:minmax(0,1fr) minmax(0,1.700fr);max-width:720px}.es-cts address{grid-column:1/-1}}
+@media(max-width:760px){.es-cts{grid-template-columns:minmax(0,1fr);gap:12px}.es-cts .es-c{padding:14px;font-size:14.500px}.es-cts .es-mail{font-size:min(14.500px,3vw)}}
